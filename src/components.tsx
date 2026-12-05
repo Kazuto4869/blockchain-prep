@@ -1,4 +1,4 @@
-import { useEffect, useRef, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import Markdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import type { Lang, Mcq, Written } from './data'
@@ -59,19 +59,78 @@ export function Pager({ previous, next, t }: { previous?: () => void; next?: () 
   </div>
 }
 
-export function Sidebar({ title, children }: { title: string; children: ReactNode }) {
+/** Collapsible panel: open on wide screens (>= openFrom px), a closed drawer on phones. */
+export function Sidebar({ title, children, className = '', openFrom = 768 }: {
+  title: ReactNode; children: ReactNode; className?: string; openFrom?: number
+}) {
   const ref = useRef<HTMLDetailsElement>(null)
   useEffect(() => {
-    const desktop = window.matchMedia?.('(min-width: 768px)')
+    const desktop = window.matchMedia?.(`(min-width: ${openFrom}px)`)
     if (!desktop) return
     const update = () => { if (ref.current) ref.current.open = desktop.matches }
     update()
     desktop.addEventListener('change', update)
     return () => desktop.removeEventListener('change', update)
-  }, [])
-  return <aside className="sidebar"><details ref={ref} open>
+  }, [openFrom])
+  return <aside className={('sidebar ' + className).trim()}><details ref={ref} open>
     <summary>{title}</summary><div className="sidebar-body">{children}</div>
   </details></aside>
+}
+
+export type BoardState = 'todo' | 'correct' | 'wrong' | 'done'
+export type BoardItem = { id: string; label: string; state: BoardState; bookmarked?: boolean; aria: string }
+export type BoardGroup = { key: string; title: string; items: BoardItem[] }
+
+/**
+ * Question board shown to the right of the question: one numbered box per question,
+ * grouped (by session or category). By default it lists only the questions not done yet
+ * (the current question always stays visible); clicking a box jumps to that question.
+ */
+export function QuestionBoard({ groups, currentId, pick, t }: {
+  groups: BoardGroup[]; currentId?: string; pick: (id: string) => void; t: T
+}) {
+  const [mode, setMode] = useState<'todo' | 'all'>('todo')
+  const scroller = useRef<HTMLDivElement>(null)
+  // Keep the current question's box in view inside the board (without scrolling the page).
+  useEffect(() => {
+    const box = scroller.current
+    const cell = box?.querySelector<HTMLElement>('[aria-current]')
+    if (!box || !cell) return
+    const top = cell.offsetTop // .board-scroll is position:relative, so this is relative to it
+    if (top < box.scrollTop || top + cell.offsetHeight > box.scrollTop + box.clientHeight)
+      box.scrollTop = top - box.clientHeight / 2 + cell.offsetHeight / 2
+  }, [currentId, mode])
+  const all = groups.flatMap(group => group.items)
+  const remaining = all.filter(item => item.state === 'todo').length
+  const shown = groups
+    .map(group => ({ ...group, items: group.items.filter(item => mode === 'all' || item.state === 'todo' || item.id === currentId) }))
+    .filter(group => group.items.length)
+  const title = <>{t('board')} <span className="board-count">{t('remaining')} {remaining}/{all.length}</span></>
+  return <Sidebar title={title} className="board" openFrom={1024}>
+    <div className="segmented" role="group" aria-label={t('board')}>
+      <button aria-pressed={mode === 'todo'} onClick={() => setMode('todo')}>{t('todo')}</button>
+      <button aria-pressed={mode === 'all'} onClick={() => setMode('all')}>{t('all')}</button>
+    </div>
+    <div className="board-scroll" ref={scroller}>
+      {remaining === 0 && mode === 'todo' && <p className="hint">{t('boardDone')}</p>}
+      {shown.map(group => <section className="board-group" key={group.key}>
+        <h3>{group.title}</h3>
+        <div className="board-grid">
+          {group.items.map(item => <button key={item.id} className="board-cell" data-state={item.state}
+            aria-current={item.id === currentId ? 'true' : undefined} aria-label={item.aria} title={item.aria}
+            onClick={() => pick(item.id)}>
+            {item.label}{item.bookmarked && <span className="cell-dot" aria-hidden="true" />}
+          </button>)}
+        </div>
+      </section>)}
+    </div>
+    <p className="legend">
+      <span><i className="swatch" aria-hidden="true" />{t('todo')}</span>
+      <span><i className="swatch" data-state="correct" aria-hidden="true" />{t('correct')}</span>
+      <span><i className="swatch" data-state="wrong" aria-hidden="true" />{t('incorrect')}</span>
+      <span><i className="swatch" data-state="done" aria-hidden="true" />{t('done')}</span>
+    </p>
+  </Sidebar>
 }
 
 export function Reference({ q, lang, t }: { q: Written; lang: Lang; t: T }) {

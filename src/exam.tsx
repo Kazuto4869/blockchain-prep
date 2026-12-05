@@ -62,7 +62,7 @@ export function ExamAttempt({ bank, store, lang, t, seconds }: PageProps & { sec
   return <>
     <div className="question-top"><h1>{t('mockExam')}</h1><p className="timer" aria-label={t('timer')}>{time}</p></div>
     <div className="split exam-layout">
-      <Sidebar title={t('navigator')}>
+      <Sidebar title={t('navigator')} className="exam-nav" openFrom={1024}>
         <div className="navigator">
           {items.map((item, position) => <button key={item.id}
             className={answered(attempt, item.id) ? 'answered' : ''}

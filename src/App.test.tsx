@@ -126,12 +126,29 @@ describe('review updates', () => {
   it('filters Session 1 to 40 questions and keeps changes in the hash URL', async () => {
     setEnglish()
     open('/study/mcq?session=1')
-    const jump = await screen.findByLabelText<HTMLSelectElement>('Jump to question')
-    expect(jump.options).toHaveLength(40)
+    await waitFor(() => expect(document.querySelectorAll('.board-cell')).toHaveLength(40))
     const session = screen.getByLabelText('Session', { selector: 'select' })
     fireEvent.change(session, { target: { value: '3' } })
     expect(location.hash).toContain('session=3')
-    expect(jump.options).toHaveLength(50)
+    await waitFor(() => expect(document.querySelectorAll('.board-cell')).toHaveLength(50))
+  })
+
+  it('question board jumps to a clicked question and hides answered ones in "Not done"', async () => {
+    setEnglish()
+    open('/study/mcq?session=1')
+    const target = bank.mcq.questions.filter(q => q.session === 1)[9]
+    fireEvent.click(await screen.findByRole('button', { name: `Session 1 · Question ${target.number} · Not done` }))
+    await screen.findByRole('heading', { name: target.question.en })
+    expect(location.hash).toContain('q=' + target.id)
+    const option = document.querySelector<HTMLButtonElement>('.options .option')!
+    fireEvent.click(option)
+    const cell = await screen.findByRole('button', { name: new RegExp(`^Session 1 · Question ${target.number} · (Correct|Incorrect)$`) })
+    expect(cell.getAttribute('data-state')).toMatch(/^(correct|wrong)$/)
+    // the current question stays on the board; another question moves it off the "Not done" list
+    fireEvent.click(screen.getByRole('button', { name: 'Session 1 · Question 1 · Not done' }))
+    await waitFor(() => expect(screen.queryByRole('button', { name: new RegExp(`^Session 1 · Question ${target.number} · `) })).toBeNull())
+    fireEvent.click(screen.getByRole('button', { name: 'All', pressed: false }))
+    expect(screen.getByRole('button', { name: new RegExp(`^Session 1 · Question ${target.number} · (Correct|Incorrect)$`) })).toBeTruthy()
   })
 })
 

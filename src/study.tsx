@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { shuffle } from './data/blockchain/integration/exam.mjs'
-import { McqOptions, Pager, Prose, QuestionFlags, Reference, Rubric, Sidebar } from './components'
+import { McqOptions, Pager, Prose, QuestionBoard, QuestionFlags, Reference, Rubric, Sidebar, type BoardState } from './components'
 import type { Banks, Lang } from './data'
 import { categoryKey, type T } from './i18n'
 import { emptyDraft, type McqEntry, type Storage } from './storage'
@@ -83,8 +83,8 @@ export function StudyMcq({ bank, store: { state, save }, lang, t }: PageProps) {
 
   return <>
     <h1>{t('mcq')}</h1>
-    <div className="split">
-      <Sidebar title={t('filters')}>
+    <div className="split study-layout">
+      <Sidebar title={t('filters')} className="filters">
         {retryIds && <button onClick={() => {
           const nextParams = new URLSearchParams(params)
           nextParams.delete('retry')
@@ -97,10 +97,6 @@ export function StudyMcq({ bank, store: { state, save }, lang, t }: PageProps) {
         <label>{t('search')}<input type="search" value={search} onChange={e => setSearch(e.target.value)} /></label>
         <label className="check"><input type="checkbox" checked={wrong} onChange={e => { setWrong(e.target.checked); setKeepFeedback('') }} />{t('onlyWrong')}</label>
         <label className="check"><input type="checkbox" checked={bookmarked} onChange={e => setBookmarked(e.target.checked)} />{t('onlyBookmarks')}</label>
-        <label>{t('jump')}<select disabled={!q} value={q?.id ?? ''} onChange={e => setCurrent(e.target.value)}>
-          {!q && <option value="">—</option>}
-          {questions.map(item => <option value={item.id} key={item.id}>{t('session')} {item.session} · {t('question')} {item.number}</option>)}
-        </select></label>
         <small>{questions.length} / {bank.mcq.questions.length}</small>
       </Sidebar>
       <article className="reading">
@@ -117,6 +113,21 @@ export function StudyMcq({ bank, store: { state, save }, lang, t }: PageProps) {
           <Pager previous={previous} next={next} t={t} />
         </>}
       </article>
+      <QuestionBoard t={t} currentId={q?.id} pick={setCurrent} groups={sessions
+        .map(value => ({
+          key: String(value),
+          title: t('session') + ' ' + value,
+          items: questions.filter(item => item.session === value).map(item => {
+            const done = progress[item.id]
+            const pickedId = done && !done.retry ? done.selected : null
+            const state: BoardState = !pickedId ? 'todo' : pickedId === item.correct_option ? 'correct' : 'wrong'
+            return {
+              id: item.id, label: String(item.number), state, bookmarked: bookmarks.includes(item.id),
+              aria: `${t('session')} ${item.session} · ${t('question')} ${item.number} · ${t(state === 'todo' ? 'todo' : state === 'correct' ? 'correct' : 'incorrect')}`,
+            }
+          }),
+        }))
+        .filter(group => group.items.length)} />
     </div>
   </>
 }
@@ -138,15 +149,12 @@ export function StudyWritten({ bank, store: { state, save }, lang, t }: PageProp
 
   return <>
     <h1>{t('written')}</h1>
-    <div className="split">
-      <Sidebar title={t('filters')}>
+    <div className="split study-layout">
+      <Sidebar title={t('filters')} className="filters">
         <label>{t('category')}<select value={category} onChange={e => { setCategory(e.target.value); move('') }}>
           <option value="">{t('all')}</option>
           {(['theory', 'application', 'smart_contract_design'] as const).map(value =>
             <option value={value} key={value}>{t(categoryKey(value))}</option>)}
-        </select></label>
-        <label>{t('jump')}<select value={q.id} onChange={e => move(e.target.value)}>
-          {questions.map(item => <option value={item.id} key={item.id}>{t('question')} {item.number}</option>)}
         </select></label>
         <small>{questions.length} / {bank.written.questions.length}</small>
       </Sidebar>
@@ -163,6 +171,17 @@ export function StudyWritten({ bank, store: { state, save }, lang, t }: PageProp
         <Pager previous={index > 0 ? () => move(questions[index - 1].id) : undefined}
           next={index < questions.length - 1 ? () => move(questions[index + 1].id) : undefined} t={t} />
       </article>
+      <QuestionBoard t={t} currentId={q.id} pick={move} groups={(['theory', 'application', 'smart_contract_design'] as const)
+        .map(value => ({
+          key: value,
+          title: t(categoryKey(value)),
+          items: questions.filter(item => item.category === value).map(item => {
+            const state: BoardState = drafts[item.id]?.text.trim() ? 'done' : 'todo'
+            return { id: item.id, label: String(item.number), state,
+              aria: `${t('question')} ${item.number} · ${t(state)}` }
+          }),
+        }))
+        .filter(group => group.items.length)} />
     </div>
   </>
 }
