@@ -15630,12 +15630,12 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "4 byte đầu của Keccak-256 trên chữ ký hàm dạng canonical, ví dụ transfer(address,uint256).",
-            "en": "It is the first 4 bytes of Keccak-256 applied to the canonical function signature, for example transfer(address,uint256)."
+            "vi": "32 byte (bằng độ dài đầy đủ của hash Keccak-256).",
+            "en": "32 bytes (the full length of a Keccak-256 hash)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 38: “Function selector được tạo như thế nào?”. Nó không trả lời yêu cầu hiện tại: “Function selector của hàm Solidity thường dài bao nhiêu?”. Điểm đúng cần chọn là: 4 byte (8 chữ số hex).",
-            "en": "This option describes the topic of Q38: “How is a function selector generated?”. It does not answer the current question: “How long is a Solidity function selector?”. The relevant answer is: 4 bytes (8 hexadecimal digits)."
+            "vi": "Sai. 32 byte là độ dài toàn bộ hash Keccak-256; selector chỉ lấy 4 byte đầu của hash chữ ký hàm, ví dụ 0xa9059cbb (slide Buổi 5, số 22).",
+            "en": "Incorrect. 32 bytes is the whole Keccak-256 hash; the selector keeps only its first 4 bytes, e.g. 0xa9059cbb (Session 5 slides, slide 22)."
           },
           "id": "C",
           "origin_question_id": "S05-Q38"
@@ -15675,7 +15675,11 @@
       },
       "number": 36,
       "editorial_status": "generated_distractors_unreviewed",
-      "answer_key_is_official": false
+      "answer_key_is_official": false,
+      "editorial_note": {
+        "vi": "Phương án C được thay vì phương án cũ chứa cả đáp án đúng.",
+        "en": "Option C replaced because the old one also contained the correct answer."
+      }
     },
     {
       "id": "S05-Q37",
@@ -33404,12 +33408,12 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "READ: eth_call, không đổi state và không gửi giao dịch on-chain. WRITE: ký/gửi giao dịch, tốn gas và có thể đổi state.",
-            "en": "READ: eth_call, which does not change state or submit an on-chain transaction. WRITE: signs and submits a transaction, consumes gas and may change state."
+            "vi": "eth_sendTransaction.",
+            "en": "eth_sendTransaction."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 11: “Phân biệt thao tác READ và WRITE trong DApp.”. Nó không trả lời yêu cầu hiện tại: “Thao tác READ của Web3 thường sử dụng lời gọi RPC nào?”. Điểm đúng cần chọn là: eth_call.",
-            "en": "This option describes the topic of Q11: “Distinguish READ and WRITE operations in a DApp.”. It does not answer the current question: “Which RPC call is commonly used for a Web3 READ operation?”. The relevant answer is: eth_call."
+            "vi": "Sai. eth_sendTransaction dùng cho thao tác WRITE: ví ký và gửi giao dịch lên mạng, tốn gas (slide Buổi 9, EIP-1193). Thao tác READ dùng eth_call, không cần ký và không tốn gas.",
+            "en": "Incorrect. eth_sendTransaction is the WRITE path: the wallet signs and broadcasts a transaction that costs gas (Session 9 slides, EIP-1193). READ uses eth_call, which needs no signature and no gas."
           },
           "id": "A",
           "origin_question_id": "S09-Q11"
@@ -33475,7 +33479,11 @@
       },
       "number": 41,
       "editorial_status": "generated_distractors_unreviewed",
-      "answer_key_is_official": false
+      "answer_key_is_official": false,
+      "editorial_note": {
+        "vi": "Phương án A được thay vì phương án cũ chứa cả đáp án đúng.",
+        "en": "Option A replaced because the old one also contained the correct answer."
+      }
     },
     {
       "id": "S09-Q42",

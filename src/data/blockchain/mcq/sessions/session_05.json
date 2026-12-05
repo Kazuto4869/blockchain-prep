@@ -3174,12 +3174,12 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "4 byte đầu của Keccak-256 trên chữ ký hàm dạng canonical, ví dụ transfer(address,uint256).",
-            "en": "It is the first 4 bytes of Keccak-256 applied to the canonical function signature, for example transfer(address,uint256)."
+            "vi": "32 byte (bằng độ dài đầy đủ của hash Keccak-256).",
+            "en": "32 bytes (the full length of a Keccak-256 hash)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 38: “Function selector được tạo như thế nào?”. Nó không trả lời yêu cầu hiện tại: “Function selector của hàm Solidity thường dài bao nhiêu?”. Điểm đúng cần chọn là: 4 byte (8 chữ số hex).",
-            "en": "This option describes the topic of Q38: “How is a function selector generated?”. It does not answer the current question: “How long is a Solidity function selector?”. The relevant answer is: 4 bytes (8 hexadecimal digits)."
+            "vi": "Sai. 32 byte là độ dài toàn bộ hash Keccak-256; selector chỉ lấy 4 byte đầu của hash chữ ký hàm, ví dụ 0xa9059cbb (slide Buổi 5, số 22).",
+            "en": "Incorrect. 32 bytes is the whole Keccak-256 hash; the selector keeps only its first 4 bytes, e.g. 0xa9059cbb (Session 5 slides, slide 22)."
           },
           "id": "C",
           "origin_question_id": "S05-Q38"
@@ -3219,7 +3219,11 @@
       },
       "number": 36,
       "editorial_status": "generated_distractors_unreviewed",
-      "answer_key_is_official": false
+      "answer_key_is_official": false,
+      "editorial_note": {
+        "vi": "Phương án C được thay vì phương án cũ chứa cả đáp án đúng.",
+        "en": "Option C replaced because the old one also contained the correct answer."
+      }
     },
     {
       "id": "S05-Q37",

@@ -298,3 +298,16 @@ describe('reset all questions', () => {
     expect(localStorage.getItem(storageKey('wrong-questions'))).toBeNull()
   })
 })
+
+describe('distractor quality', () => {
+  it('S09-Q41 and S05-Q36 have no wrong option that also states the correct answer', () => {
+    const norm = (s: string) => s.normalize('NFC').toLowerCase().replace(/[.;:,()]/g, ' ').replace(/\s+/g, ' ').trim()
+    for (const id of ['S09-Q41', 'S05-Q36']) {
+      const q = bank.mcqById.get(id)!
+      const correct = norm(q.options.find(o => o.id === q.correct_option)!.text.vi)
+      for (const o of q.options.filter(o => o.id !== q.correct_option)) {
+        expect(norm(o.text.vi).includes(correct)).toBe(false)
+      }
+    }
+  })
+})
