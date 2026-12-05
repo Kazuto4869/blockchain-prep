@@ -85,14 +85,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Cùng đầu vào luôn cho cùng đầu ra hash.",
-        "en": "The same input always produces the same hash output."
+        "vi": "Cùng đầu vào luôn cho cùng đầu ra hash.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 6.",
+        "en": "The same input always produces the same hash output.\n\nChecked against: Session 3 slides (Session03.pdf), slide 6."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 6",
+          "en": "Session 3 slides, slide 6"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -144,8 +148,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Hash block header phải nhỏ hơn hoặc bằng target.",
-            "en": "The block-header hash must be less than or equal to the target."
+            "vi": "Hash block header phải nhỏ hơn target: H(block‖nonce) < target.",
+            "en": "The block-header hash must be below the target: H(block‖nonce) < target."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 32: “Trong Proof of Work, thợ đào tìm nonce để hash của block thỏa điều kiện gì?”. Nó không trả lời yêu cầu hiện tại: “Trường prev-hash trong block dùng để làm gì?”. Điểm đúng cần chọn là: Lưu hash của block trước, liên kết block hiện tại với lịch sử.",
@@ -170,14 +174,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Lưu hash của block trước, liên kết block hiện tại với lịch sử.",
-        "en": "It stores the hash of the previous block and links the current block to the chain's history."
+        "vi": "Lưu hash của block trước, liên kết block hiện tại với lịch sử.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 4, 12.",
+        "en": "It stores the hash of the previous block and links the current block to the chain's history.\n\nChecked against: Session 3 slides (Session03.pdf), slide 4, 12."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 4, 12",
+          "en": "Session 3 slides, slide 4, 12"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -255,14 +263,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "H(left || right), băm phép nối hash của hai nút con; Bitcoin dùng double-SHA256.",
-        "en": "H(left || right): hash the concatenation of the two child hashes. Bitcoin uses double-SHA256."
+        "vi": "H(left || right), băm phép nối hash của hai nút con; Bitcoin dùng double-SHA256.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 16.",
+        "en": "H(left || right): hash the concatenation of the two child hashes. Bitcoin uses double-SHA256.\n\nChecked against: Session 3 slides (Session03.pdf), slide 16."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 16",
+          "en": "Session 3 slides, slide 16"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -340,14 +352,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Q = d·G, với d là private key, G là điểm sinh, Q là public key.",
-        "en": "Q = d·G, where d is the private key, G is the generator point and Q is the public key."
+        "vi": "Q = d·G, với d là private key, G là điểm sinh, Q là public key.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 22.",
+        "en": "Q = d·G, where d is the private key, G is the generator point and Q is the public key.\n\nChecked against: Session 3 slides (Session03.pdf), slide 22."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 22",
+          "en": "Session 3 slides, slide 22"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -425,14 +441,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Cặp (r, s); một số định dạng Ethereum có thêm thông tin recovery v.",
-        "en": "The pair (r, s). Some Ethereum formats also include recovery information v."
+        "vi": "Cặp (r, s); một số định dạng Ethereum có thêm thông tin recovery v.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 26.",
+        "en": "The pair (r, s). Some Ethereum formats also include recovery information v.\n\nChecked against: Session 3 slides (Session03.pdf), slide 26."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 26",
+          "en": "Session 3 slides, slide 26"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -510,14 +530,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Có thể suy ra nonce k và private key d từ hai chữ ký; khóa bị lộ.",
-        "en": "The nonce k and private key d may be recovered from the two signatures, exposing the private key."
+        "vi": "Có thể suy ra nonce k và private key d từ hai chữ ký; khóa bị lộ.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 28.",
+        "en": "The nonce k and private key d may be recovered from the two signatures, exposing the private key.\n\nChecked against: Session 3 slides (Session03.pdf), slide 28."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 28",
+          "en": "Session 3 slides, slide 28"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -595,14 +619,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Tính tuyến tính hỗ trợ tổng hợp khóa/chữ ký, multisig gọn và riêng tư hơn khi dùng giao thức thích hợp.",
-        "en": "Its linearity supports key and signature aggregation, enabling compact multisignature constructions and improved privacy when used with suitable protocols."
+        "vi": "Tính tuyến tính hỗ trợ tổng hợp khóa/chữ ký, multisig gọn và riêng tư hơn khi dùng giao thức thích hợp.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 32.",
+        "en": "Its linearity supports key and signature aggregation, enabling compact multisignature constructions and improved privacy when used with suitable protocols.\n\nChecked against: Session 3 slides (Session03.pdf), slide 32."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 32",
+          "en": "Session 3 slides, slide 32"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -680,14 +708,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "12 từ.",
-        "en": "12 words."
+        "vi": "12 từ.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 34.",
+        "en": "12 words.\n\nChecked against: Session 3 slides (Session03.pdf), slide 34."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 34",
+          "en": "Session 3 slides, slide 34"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -765,14 +797,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Dẫn xuất khóa phân cấp (HD) từ khóa cha và chain code bằng HMAC-SHA512.",
-        "en": "Hierarchical deterministic derivation from a parent key and chain code using HMAC-SHA512."
+        "vi": "Dẫn xuất khóa phân cấp (HD) từ khóa cha và chain code bằng HMAC-SHA512.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 35.",
+        "en": "Hierarchical deterministic derivation from a parent key and chain code using HMAC-SHA512.\n\nChecked against: Session 3 slides (Session03.pdf), slide 35."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 35",
+          "en": "Session 3 slides, slide 35"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -850,14 +886,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Băm Keccak-256 của public key không nén (64 byte tọa độ, bỏ 0x04), lấy 20 byte cuối, thêm 0x.",
-        "en": "Apply Keccak-256 to the uncompressed public key without the 0x04 prefix (the 64 coordinate bytes), take the last 20 bytes and prepend 0x."
+        "vi": "Băm Keccak-256 của public key không nén (64 byte tọa độ, bỏ 0x04), lấy 20 byte cuối, thêm 0x.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 38.",
+        "en": "Apply Keccak-256 to the uncompressed public key without the 0x04 prefix (the 64 coordinate bytes), take the last 20 bytes and prepend 0x.\n\nChecked against: Session 3 slides (Session03.pdf), slide 38."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 38",
+          "en": "Session 3 slides, slide 38"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -883,8 +923,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Hash block header phải nhỏ hơn hoặc bằng target.",
-            "en": "The block-header hash must be less than or equal to the target."
+            "vi": "Hash block header phải nhỏ hơn target: H(block‖nonce) < target.",
+            "en": "The block-header hash must be below the target: H(block‖nonce) < target."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 32: “Trong Proof of Work, thợ đào tìm nonce để hash của block thỏa điều kiện gì?”. Nó không trả lời yêu cầu hiện tại: “Kháng tiền ảnh (preimage resistance) là gì?”. Điểm đúng cần chọn là: Cho h = H(m), rất khó tìm m thỏa H(m) = h.",
@@ -935,14 +975,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Cho h = H(m), rất khó tìm m thỏa H(m) = h.",
-        "en": "Given h = H(m), it should be computationally infeasible to find an m such that H(m) = h."
+        "vi": "Cho h = H(m), rất khó tìm m thỏa H(m) = h.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 7.",
+        "en": "Given h = H(m), it should be computationally infeasible to find an m such that H(m) = h.\n\nChecked against: Session 3 slides (Session03.pdf), slide 7."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 7",
+          "en": "Session 3 slides, slide 7"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -968,8 +1012,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Hash block header phải nhỏ hơn hoặc bằng target.",
-            "en": "The block-header hash must be less than or equal to the target."
+            "vi": "Hash block header phải nhỏ hơn target: H(block‖nonce) < target.",
+            "en": "The block-header hash must be below the target: H(block‖nonce) < target."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 32: “Trong Proof of Work, thợ đào tìm nonce để hash của block thỏa điều kiện gì?”. Nó không trả lời yêu cầu hiện tại: “Điều gì xảy ra với liên kết block nếu dữ liệu của block k bị sửa?”. Điểm đúng cần chọn là: Hash block k thay đổi; prev-hash ở block k+1 không còn khớp, kéo theo chuỗi sau phải được tính lại.",
@@ -1020,14 +1064,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Hash block k thay đổi; prev-hash ở block k+1 không còn khớp, kéo theo chuỗi sau phải được tính lại.",
-        "en": "The hash of block k changes, so the prev-hash in block k+1 no longer matches. Subsequent blocks would also need to be recomputed."
+        "vi": "Hash block k thay đổi; prev-hash ở block k+1 không còn khớp, kéo theo chuỗi sau phải được tính lại.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 13.",
+        "en": "The hash of block k changes, so the prev-hash in block k+1 no longer matches. Subsequent blocks would also need to be recomputed.\n\nChecked against: Session 3 slides (Session03.pdf), slide 13."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 13",
+          "en": "Session 3 slides, slide 13"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1105,14 +1153,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Nhân đôi nút cuối rồi băm cặp với chính nó.",
-        "en": "It duplicates the final node and hashes the pair consisting of that node and itself."
+        "vi": "Nhân đôi nút cuối rồi băm cặp với chính nó.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 16.",
+        "en": "It duplicates the final node and hashes the pair consisting of that node and itself.\n\nChecked against: Session 3 slides (Session03.pdf), slide 16."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 16",
+          "en": "Session 3 slides, slide 16"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1190,14 +1242,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Elliptic Curve Discrete Logarithm Problem (ECDLP).",
-        "en": "The Elliptic Curve Discrete Logarithm Problem (ECDLP)."
+        "vi": "Elliptic Curve Discrete Logarithm Problem (ECDLP).\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 22.",
+        "en": "The Elliptic Curve Discrete Logarithm Problem (ECDLP).\n\nChecked against: Session 3 slides (Session03.pdf), slide 22."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 22",
+          "en": "Session 3 slides, slide 22"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1275,14 +1331,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Thông điệp hoặc hash của nó, chữ ký (r,s), public key Q và tham số đường cong.",
-        "en": "The message or its hash, signature (r,s), public key Q and the curve parameters."
+        "vi": "Thông điệp hoặc hash của nó, chữ ký (r,s), public key Q và tham số đường cong.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 27.",
+        "en": "The message or its hash, signature (r,s), public key Q and the curve parameters.\n\nChecked against: Session 3 slides (Session03.pdf), slide 27."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 27",
+          "en": "Session 3 slides, slide 27"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1360,14 +1420,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Sinh k tất định từ private key và hash thông điệp bằng HMAC theo RFC 6979.",
-        "en": "It deterministically derives k from the private key and message hash using HMAC, as specified by RFC 6979."
+        "vi": "Sinh k tất định từ private key và hash thông điệp bằng HMAC theo RFC 6979.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 29.",
+        "en": "It deterministically derives k from the private key and message hash using HMAC, as specified by RFC 6979.\n\nChecked against: Session 3 slides (Session03.pdf), slide 29."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 29",
+          "en": "Session 3 slides, slide 29"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1445,14 +1509,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Cho phép tổng hợp nhiều chữ ký thành một chữ ký gọn, tiết kiệm dữ liệu/xác minh cho validator.",
-        "en": "Multiple signatures can be aggregated into one compact signature, reducing data and verification overhead for validators."
+        "vi": "Cho phép tổng hợp nhiều chữ ký thành một chữ ký gọn, tiết kiệm dữ liệu/xác minh cho validator.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 32.",
+        "en": "Multiple signatures can be aggregated into one compact signature, reducing data and verification overhead for validators.\n\nChecked against: Session 3 slides (Session03.pdf), slide 32."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 32",
+          "en": "Session 3 slides, slide 32"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1530,14 +1598,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "24 từ.",
-        "en": "24 words."
+        "vi": "24 từ.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 34.",
+        "en": "24 words.\n\nChecked against: Session 3 slides (Session03.pdf), slide 34."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 34",
+          "en": "Session 3 slides, slide 34"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1615,14 +1687,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Dẫn xuất public key/địa chỉ con normal và theo dõi ví watch-only mà không cần private key.",
-        "en": "It can derive normal child public keys/addresses and support watch-only wallet monitoring without exposing private keys."
+        "vi": "Dẫn xuất public key/địa chỉ con normal và theo dõi ví watch-only mà không cần private key.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 35.",
+        "en": "It can derive normal child public keys/addresses and support watch-only wallet monitoring without exposing private keys.\n\nChecked against: Session 3 slides (Session03.pdf), slide 35."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 35",
+          "en": "Session 3 slides, slide 35"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1700,14 +1776,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Checksum phát hiện lỗi gõ địa chỉ dựa trên Keccak-256 của địa chỉ hex chữ thường.",
-        "en": "To provide a checksum that detects typing errors, based on Keccak-256 of the lowercase hexadecimal address."
+        "vi": "Checksum phát hiện lỗi gõ địa chỉ dựa trên Keccak-256 của địa chỉ hex chữ thường.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 38.",
+        "en": "To provide a checksum that detects typing errors, based on Keccak-256 of the lowercase hexadecimal address.\n\nChecked against: Session 3 slides (Session03.pdf), slide 38."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 38",
+          "en": "Session 3 slides, slide 38"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1785,14 +1865,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Kháng tiền ảnh thứ hai: biết m, khó tìm m' khác có cùng hash. Kháng va chạm: khó tìm bất kỳ cặp m, m' khác nhau có cùng hash.",
-        "en": "Second-preimage resistance: given m, it is hard to find a different m' with the same hash. Collision resistance: it is hard to find any two different inputs m and m' with the same hash."
+        "vi": "Kháng tiền ảnh thứ hai: biết m, khó tìm m' khác có cùng hash. Kháng va chạm: khó tìm bất kỳ cặp m, m' khác nhau có cùng hash.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 7.",
+        "en": "Second-preimage resistance: given m, it is hard to find a different m' with the same hash. Collision resistance: it is hard to find any two different inputs m and m' with the same hash.\n\nChecked against: Session 3 slides (Session03.pdf), slide 7."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 7",
+          "en": "Session 3 slides, slide 7"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1870,14 +1954,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Hash giúp phát hiện sửa đổi; PoW làm việc viết lại lịch sử tốn công tính toán và phải vượt chuỗi tích lũy work hợp lệ.",
-        "en": "Hashing detects modifications; PoW makes rewriting history computationally expensive and requires an attacker to exceed the accumulated work of the valid chain."
+        "vi": "Hash giúp phát hiện sửa đổi; PoW làm việc viết lại lịch sử tốn công tính toán và phải vượt chuỗi tích lũy work hợp lệ.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 12–13.",
+        "en": "Hashing detects modifications; PoW makes rewriting history computationally expensive and requires an attacker to exceed the accumulated work of the valid chain.\n\nChecked against: Session 3 slides (Session03.pdf), slide 12–13."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 12–13",
+          "en": "Session 3 slides, slide 12–13"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1955,14 +2043,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "3 sibling hash, vì log2(8)=3.",
-        "en": "3 sibling hashes, because log2(8) = 3."
+        "vi": "3 sibling hash, vì log2(8)=3.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 17.",
+        "en": "3 sibling hashes, because log2(8) = 3.\n\nChecked against: Session 3 slides (Session03.pdf), slide 17."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 17",
+          "en": "Session 3 slides, slide 17"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2040,14 +2132,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "secp256k1.",
-        "en": "secp256k1."
+        "vi": "secp256k1.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 23–24.",
+        "en": "secp256k1.\n\nChecked against: Session 3 slides (Session03.pdf), slide 23–24."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 23–24",
+          "en": "Session 3 slides, slide 23–24"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2125,14 +2221,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "s = k⁻¹(z + r·d) mod n; z là hash thông điệp, d khóa riêng, n bậc nhóm, k nonce bí mật.",
-        "en": "s = k⁻¹(z + r·d) mod n, where z is the message hash, d is the private key, n is the group order and k is the secret nonce."
+        "vi": "s = k⁻¹(z + r·d) mod n; z là hash thông điệp, d khóa riêng, n bậc nhóm, k nonce bí mật.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 26.",
+        "en": "s = k⁻¹(z + r·d) mod n, where z is the message hash, d is the private key, n is the group order and k is the secret nonce.\n\nChecked against: Session 3 slides (Session03.pdf), slide 26."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 26",
+          "en": "Session 3 slides, slide 26"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2210,14 +2310,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Cùng k tất định và cùng chữ ký (nếu cùng thuật toán/chuẩn hóa).",
-        "en": "The deterministic nonce k and resulting signature are the same, assuming the same algorithm and normalization rules."
+        "vi": "Cùng k tất định và cùng chữ ký (nếu cùng thuật toán/chuẩn hóa).\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 29, 45.",
+        "en": "The deterministic nonce k and resulting signature are the same, assuming the same algorithm and normalization rules.\n\nChecked against: Session 3 slides (Session03.pdf), slide 29, 45."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 29, 45",
+          "en": "Session 3 slides, slide 29, 45"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2295,14 +2399,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Nonce tất định, hiệu suất tốt và giảm phụ thuộc RNG khi ký (ví dụ Ed25519).",
-        "en": "Deterministic nonce generation, good performance and reduced dependence on an external random-number generator during signing (for example, Ed25519)."
+        "vi": "Nonce tất định, hiệu suất tốt và giảm phụ thuộc RNG khi ký (ví dụ Ed25519).\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 32.",
+        "en": "Deterministic nonce generation, good performance and reduced dependence on an external random-number generator during signing (for example, Ed25519).\n\nChecked against: Session 3 slides (Session03.pdf), slide 32."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 32",
+          "en": "Session 3 slides, slide 32"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2380,14 +2488,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "2.048 từ; 11 bit mỗi chỉ số.",
-        "en": "2,048 words; 11 bits per index."
+        "vi": "2.048 từ; 11 bit mỗi chỉ số.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 34.",
+        "en": "2,048 words; 11 bits per index.\n\nChecked against: Session 3 slides (Session03.pdf), slide 34."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 34",
+          "en": "Session 3 slides, slide 34"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2465,14 +2577,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Normal: xpub cha dẫn xuất public key con; hardened cần private key cha, không dẫn xuất được chỉ từ xpub.",
-        "en": "Normal derivation can derive child public keys from the parent xpub; hardened derivation requires the parent private key and cannot be derived from the xpub alone."
+        "vi": "Normal: xpub cha dẫn xuất public key con; hardened cần private key cha, không dẫn xuất được chỉ từ xpub.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 36.",
+        "en": "Normal derivation can derive child public keys from the parent xpub; hardened derivation requires the parent private key and cannot be derived from the xpub alone.\n\nChecked against: Session 3 slides (Session03.pdf), slide 36."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 36",
+          "en": "Session 3 slides, slide 36"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2550,14 +2666,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Taproot P2TR (SegWit v1, Bech32m).",
-        "en": "Taproot P2TR (SegWit version 1, Bech32m)."
+        "vi": "Taproot P2TR (SegWit v1, Bech32m).\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 39.",
+        "en": "Taproot P2TR (SegWit version 1, Bech32m).\n\nChecked against: Session 3 slides (Session03.pdf), slide 39."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 39",
+          "en": "Session 3 slides, slide 39"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2635,14 +2755,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Khoảng 2^128 phép thử theo birthday bound, vì xác suất va chạm tăng theo bình phương số mẫu.",
-        "en": "Approximately 2^128 trials by the birthday bound, because collision probability grows roughly with the square of the number of samples."
+        "vi": "Khoảng 2^128 phép thử theo birthday bound, vì xác suất va chạm tăng theo bình phương số mẫu.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 7–8.",
+        "en": "Approximately 2^128 trials by the birthday bound, because collision probability grows roughly with the square of the number of samples.\n\nChecked against: Session 3 slides (Session03.pdf), slide 7–8."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 7–8",
+          "en": "Session 3 slides, slide 7–8"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2672,8 +2796,8 @@
             "en": "The SPV wallet uses the txid, sibling hashes and the block header/Merkle root to prove that a transaction is included in a block without downloading the entire block."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 43: “Merkle Proof hỗ trợ ví SPV xác minh giao dịch như thế nào?”. Nó không trả lời yêu cầu hiện tại: “Trong Proof of Work, thợ đào tìm nonce để hash của block thỏa điều kiện gì?”. Điểm đúng cần chọn là: Hash block header phải nhỏ hơn hoặc bằng target.",
-            "en": "This option describes the topic of Q43: “How does a Merkle Proof help an SPV wallet verify a transaction?”. It does not answer the current question: “In Proof of Work, what condition must the miner's block hash satisfy?”. The relevant answer is: The block-header hash must be less than or equal to the target."
+            "vi": "Phương án này mô tả nội dung của câu 43: “Merkle Proof hỗ trợ ví SPV xác minh giao dịch như thế nào?”. Nó không trả lời yêu cầu hiện tại: “Trong Proof of Work, thợ đào tìm nonce để hash của block thỏa điều kiện gì?”. Điểm đúng cần chọn là: Hash block header phải nhỏ hơn target: H(block‖nonce) < target.",
+            "en": "This option describes the topic of Q43: “How does a Merkle Proof help an SPV wallet verify a transaction?”. It does not answer the current question: “In Proof of Work, what condition must the miner's block hash satisfy?”. The relevant answer is: The block-header hash must be below the target: H(block‖nonce) < target."
           },
           "id": "A",
           "origin_question_id": "S03-Q43"
@@ -2681,12 +2805,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Hash block header phải nhỏ hơn hoặc bằng target.",
-            "en": "The block-header hash must be less than or equal to the target."
+            "vi": "Hash block header phải nhỏ hơn target: H(block‖nonce) < target.",
+            "en": "The block-header hash must be below the target: H(block‖nonce) < target."
           },
           "analysis": {
-            "vi": "Đúng. Hash block header phải nhỏ hơn hoặc bằng target.",
-            "en": "Correct. The block-header hash must be less than or equal to the target."
+            "vi": "Đúng. Hash block header phải nhỏ hơn target: H(block‖nonce) < target.",
+            "en": "Correct. The block-header hash must be below the target: H(block‖nonce) < target."
           },
           "id": "B",
           "origin_question_id": null
@@ -2698,8 +2822,8 @@
             "en": "The hash of block k changes, so the prev-hash in block k+1 no longer matches. Subsequent blocks would also need to be recomputed."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 12: “Điều gì xảy ra với liên kết block nếu dữ liệu của block k bị sửa?”. Nó không trả lời yêu cầu hiện tại: “Trong Proof of Work, thợ đào tìm nonce để hash của block thỏa điều kiện gì?”. Điểm đúng cần chọn là: Hash block header phải nhỏ hơn hoặc bằng target.",
-            "en": "This option describes the topic of Q12: “What happens to the block linkage if data in block `k` is modified?”. It does not answer the current question: “In Proof of Work, what condition must the miner's block hash satisfy?”. The relevant answer is: The block-header hash must be less than or equal to the target."
+            "vi": "Phương án này mô tả nội dung của câu 12: “Điều gì xảy ra với liên kết block nếu dữ liệu của block k bị sửa?”. Nó không trả lời yêu cầu hiện tại: “Trong Proof of Work, thợ đào tìm nonce để hash của block thỏa điều kiện gì?”. Điểm đúng cần chọn là: Hash block header phải nhỏ hơn target: H(block‖nonce) < target.",
+            "en": "This option describes the topic of Q12: “What happens to the block linkage if data in block `k` is modified?”. It does not answer the current question: “In Proof of Work, what condition must the miner's block hash satisfy?”. The relevant answer is: The block-header hash must be below the target: H(block‖nonce) < target."
           },
           "id": "C",
           "origin_question_id": "S03-Q12"
@@ -2711,8 +2835,8 @@
             "en": "It stores the hash of the previous block and links the current block to the chain's history."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 2: “Trường prev-hash trong block dùng để làm gì?”. Nó không trả lời yêu cầu hiện tại: “Trong Proof of Work, thợ đào tìm nonce để hash của block thỏa điều kiện gì?”. Điểm đúng cần chọn là: Hash block header phải nhỏ hơn hoặc bằng target.",
-            "en": "This option describes the topic of Q2: “What is the purpose of the `prev-hash` field in a block?”. It does not answer the current question: “In Proof of Work, what condition must the miner's block hash satisfy?”. The relevant answer is: The block-header hash must be less than or equal to the target."
+            "vi": "Phương án này mô tả nội dung của câu 2: “Trường prev-hash trong block dùng để làm gì?”. Nó không trả lời yêu cầu hiện tại: “Trong Proof of Work, thợ đào tìm nonce để hash của block thỏa điều kiện gì?”. Điểm đúng cần chọn là: Hash block header phải nhỏ hơn target: H(block‖nonce) < target.",
+            "en": "This option describes the topic of Q2: “What is the purpose of the `prev-hash` field in a block?”. It does not answer the current question: “In Proof of Work, what condition must the miner's block hash satisfy?”. The relevant answer is: The block-header hash must be below the target: H(block‖nonce) < target."
           },
           "id": "D",
           "origin_question_id": "S03-Q02"
@@ -2720,14 +2844,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Hash block header phải nhỏ hơn hoặc bằng target.",
-        "en": "The block-header hash must be less than or equal to the target."
+        "vi": "Hash block header phải nhỏ hơn target: H(block‖nonce) < target.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 11.",
+        "en": "The block-header hash must be below the target: H(block‖nonce) < target.\n\nChecked against: Session 3 slides (Session03.pdf), slide 11."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 11",
+          "en": "Session 3 slides, slide 11"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2779,8 +2907,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Hash block header phải nhỏ hơn hoặc bằng target.",
-            "en": "The block-header hash must be less than or equal to the target."
+            "vi": "Hash block header phải nhỏ hơn target: H(block‖nonce) < target.",
+            "en": "The block-header hash must be below the target: H(block‖nonce) < target."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 32: “Trong Proof of Work, thợ đào tìm nonce để hash của block thỏa điều kiện gì?”. Nó không trả lời yêu cầu hiện tại: “Merkle Proof cho 1.024 giao dịch cần khoảng bao nhiêu sibling hash?”. Điểm đúng cần chọn là: 10 sibling hash, log2(1024)=10.",
@@ -2805,14 +2933,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "10 sibling hash, log2(1024)=10.",
-        "en": "10 sibling hashes, because log2(1024) = 10."
+        "vi": "10 sibling hash, log2(1024)=10.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 18.",
+        "en": "10 sibling hashes, because log2(1024) = 10.\n\nChecked against: Session 3 slides (Session03.pdf), slide 18."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 18",
+          "en": "Session 3 slides, slide 18"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2890,14 +3022,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "y² = x³ + 7 (mod p), p = 2^256 − 2^32 − 977.",
-        "en": "y² = x³ + 7 (mod p), where p = 2^256 − 2^32 − 977."
+        "vi": "y² = x³ + 7 (mod p), p = 2^256 − 2^32 − 977.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 23.",
+        "en": "y² = x³ + 7 (mod p), where p = 2^256 − 2^32 − 977.\n\nChecked against: Session 3 slides (Session03.pdf), slide 23."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 23",
+          "en": "Session 3 slides, slide 23"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2975,14 +3111,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Giảm signature malleability bằng cách yêu cầu s ở nửa dưới của miền giá trị (s ≤ n/2) với chữ ký giao dịch.",
-        "en": "It reduces signature malleability by requiring s to be in the lower half of its range (s ≤ n/2) for transaction signatures."
+        "vi": "Giảm signature malleability bằng cách yêu cầu s ở nửa dưới của miền giá trị (s ≤ n/2) với chữ ký giao dịch.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 26.",
+        "en": "It reduces signature malleability by requiring s to be in the lower half of its range (s ≤ n/2) for transaction signatures.\n\nChecked against: Session 3 slides (Session03.pdf), slide 26."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 26",
+          "en": "Session 3 slides, slide 26"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3060,14 +3200,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Hỗ trợ khôi phục public key/địa chỉ người ký; v còn mã hóa chain ID ở giao dịch legacy EIP-155.",
-        "en": "It helps recover the signer's public key/address; for legacy transactions, v also encodes the chain ID under EIP-155."
+        "vi": "Hỗ trợ khôi phục public key/địa chỉ người ký; v còn mã hóa chain ID ở giao dịch legacy EIP-155.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 30.",
+        "en": "It helps recover the signer's public key/address; for legacy transactions, v also encodes the chain ID under EIP-155.\n\nChecked against: Session 3 slides (Session03.pdf), slide 30."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 30",
+          "en": "Session 3 slides, slide 30"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3145,14 +3289,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Chứng minh người kiểm soát khóa riêng đã ủy quyền thông điệp và dữ liệu ký không bị sửa; không tự chứng minh danh tính pháp lý.",
-        "en": "It proves that the party controlling the private key authorized the signed message and that the signed data has not been altered. It does not, by itself, prove legal identity."
+        "vi": "Chứng minh người kiểm soát khóa riêng đã ủy quyền thông điệp và dữ liệu ký không bị sửa; không tự chứng minh danh tính pháp lý.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 31.",
+        "en": "It proves that the party controlling the private key authorized the signed message and that the signed data has not been altered. It does not, by itself, prove legal identity.\n\nChecked against: Session 3 slides (Session03.pdf), slide 31."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 31",
+          "en": "Session 3 slides, slide 31"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3230,14 +3378,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "PBKDF2-HMAC-SHA512, 2.048 vòng, password là mnemonic, salt là “mnemonic” + passphrase (chuẩn hóa NFKD).",
-        "en": "PBKDF2-HMAC-SHA512 with 2,048 iterations; the password is the mnemonic and the salt is mnemonic plus the passphrase (with NFKD normalization)."
+        "vi": "PBKDF2-HMAC-SHA512, 2.048 vòng, password là mnemonic, salt là “mnemonic” + passphrase (chuẩn hóa NFKD).\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 33–34.",
+        "en": "PBKDF2-HMAC-SHA512 with 2,048 iterations; the password is the mnemonic and the salt is mnemonic plus the passphrase (with NFKD normalization).\n\nChecked against: Session 3 slides (Session03.pdf), slide 33–34."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 33–34",
+          "en": "Session 3 slides, slide 33–34"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3315,14 +3467,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Với normal derivation, biết xpub cha tính được offset; khóa riêng con trừ offset suy ra khóa riêng cha.",
-        "en": "For normal derivation, the parent xpub reveals the derivation offset; subtracting that offset from the child private key can reveal the parent private key."
+        "vi": "Với normal derivation, biết xpub cha tính được offset; khóa riêng con trừ offset suy ra khóa riêng cha.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 36.",
+        "en": "For normal derivation, the parent xpub reveals the derivation offset; subtracting that offset from the child private key can reveal the parent private key.\n\nChecked against: Session 3 slides (Session03.pdf), slide 36."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 36",
+          "en": "Session 3 slides, slide 36"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3400,14 +3556,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Native SegWit v0 (P2WPKH hoặc P2WSH), Bech32.",
-        "en": "Native SegWit v0 (P2WPKH or P2WSH), using Bech32."
+        "vi": "Native SegWit v0 (P2WPKH hoặc P2WSH), Bech32.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 39.",
+        "en": "Native SegWit v0 (P2WPKH or P2WSH), using Bech32.\n\nChecked against: Session 3 slides (Session03.pdf), slide 39."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 39",
+          "en": "Session 3 slides, slide 39"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3485,14 +3645,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Thay đổi rất nhỏ đầu vào làm đầu ra thay đổi mạnh, gần một nửa bit với hash lý tưởng.",
-        "en": "A very small change in the input causes a large change in the output, affecting roughly half the output bits for an ideal hash function."
+        "vi": "Thay đổi rất nhỏ đầu vào làm đầu ra thay đổi mạnh, gần một nửa bit với hash lý tưởng.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 6, 9.",
+        "en": "A very small change in the input causes a large change in the output, affecting roughly half the output bits for an ideal hash function.\n\nChecked against: Session 3 slides (Session03.pdf), slide 6, 9."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 6, 9",
+          "en": "Session 3 slides, slide 6, 9"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3570,14 +3734,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Tránh hai giao dịch khác nhau có cùng định danh, bảo vệ liên kết và tính toàn vẹn dữ liệu.",
-        "en": "It prevents two different transactions from sharing the same identifier and protects data integrity and references between transactions."
+        "vi": "Tránh hai giao dịch khác nhau có cùng định danh, bảo vệ liên kết và tính toàn vẹn dữ liệu.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 11, 14.",
+        "en": "It prevents two different transactions from sharing the same identifier and protects data integrity and references between transactions.\n\nChecked against: Session 3 slides (Session03.pdf), slide 11, 14."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 11, 14",
+          "en": "Session 3 slides, slide 11, 14"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3655,14 +3823,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Ví SPV dùng txid, sibling hashes và block header/Merkle root để chứng minh giao dịch nằm trong block mà không tải toàn bộ block.",
-        "en": "The SPV wallet uses the txid, sibling hashes and the block header/Merkle root to prove that a transaction is included in a block without downloading the entire block."
+        "vi": "Ví SPV dùng txid, sibling hashes và block header/Merkle root để chứng minh giao dịch nằm trong block mà không tải toàn bộ block.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 19.",
+        "en": "The SPV wallet uses the txid, sibling hashes and the block header/Merkle root to prove that a transaction is included in a block without downloading the entire block.\n\nChecked against: Session 3 slides (Session03.pdf), slide 19."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 19",
+          "en": "Session 3 slides, slide 19"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3740,14 +3912,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Đường cong dùng cho chữ ký BLS của validator Ethereum PoS và tổng hợp attestation.",
-        "en": "It is used for BLS signatures from Ethereum PoS validators and for aggregating attestations."
+        "vi": "Đường cong dùng cho chữ ký BLS của validator Ethereum PoS và tổng hợp attestation.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 24, 31.",
+        "en": "It is used for BLS signatures from Ethereum PoS validators and for aggregating attestations.\n\nChecked against: Session 3 slides (Session03.pdf), slide 24, 31."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 24, 31",
+          "en": "Session 3 slides, slide 24, 31"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3825,14 +4001,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Kiểm tra r,s hợp lệ; tính R = (z·s⁻¹)G + (r·s⁻¹)Q; chấp nhận khi R khác điểm vô cực và x(R) mod n = r.",
-        "en": "Check that r and s are valid; calculate R = (z·s⁻¹)G + (r·s⁻¹)Q; accept if R is not the point at infinity and x(R) mod n = r."
+        "vi": "Kiểm tra r,s hợp lệ; tính R = (z·s⁻¹)G + (r·s⁻¹)Q; chấp nhận khi R khác điểm vô cực và x(R) mod n = r.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 27.",
+        "en": "Check that r and s are valid; calculate R = (z·s⁻¹)G + (r·s⁻¹)Q; accept if R is not the point at infinity and x(R) mod n = r.\n\nChecked against: Session 3 slides (Session03.pdf), slide 27."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 27",
+          "en": "Session 3 slides, slide 27"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3910,14 +4090,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Khôi phục địa chỉ Ethereum của người ký từ hash và chữ ký (v,r,s).",
-        "en": "It recovers the signer's Ethereum address from a message hash and signature (v,r,s)."
+        "vi": "Khôi phục địa chỉ Ethereum của người ký từ hash và chữ ký (v,r,s).\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 25, 30.",
+        "en": "It recovers the signer's Ethereum address from a message hash and signature (v,r,s).\n\nChecked against: Session 3 slides (Session03.pdf), slide 25, 30."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 25, 30",
+          "en": "Session 3 slides, slide 25, 30"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3995,14 +4179,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Người dùng ký thông điệp ủy quyền; relayer gửi giao dịch và trả gas (có thể được tài trợ/bù phí).",
-        "en": "The user signs the authorization message; a relayer submits the transaction and pays gas (which may be sponsored or reimbursed)."
+        "vi": "Người dùng ký thông điệp ủy quyền; relayer gửi giao dịch và trả gas (có thể được tài trợ/bù phí).\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 31.",
+        "en": "The user signs the authorization message; a relayer submits the transaction and pays gas (which may be sponsored or reimbursed).\n\nChecked against: Session 3 slides (Session03.pdf), slide 31."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 31",
+          "en": "Session 3 slides, slide 31"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4080,14 +4268,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "512 bit (64 byte).",
-        "en": "512 bits (64 bytes)."
+        "vi": "512 bit (64 byte).\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 34.",
+        "en": "512 bits (64 bytes).\n\nChecked against: Session 3 slides (Session03.pdf), slide 34."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 34",
+          "en": "Session 3 slides, slide 34"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4165,14 +4357,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "m: master; 44': purpose BIP44; 60': Ethereum; 0': account đầu; 0: external chain; 0: địa chỉ đầu.",
-        "en": "m: master; 44': BIP44 purpose; 60': Ethereum; 0': first account; 0: external chain; 0: first address."
+        "vi": "m: master; 44': purpose BIP44; 60': Ethereum; 0': account đầu; 0: external chain; 0: địa chỉ đầu.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 37.",
+        "en": "m: master; 44': BIP44 purpose; 60': Ethereum; 0': first account; 0: external chain; 0: first address.\n\nChecked against: Session 3 slides (Session03.pdf), slide 37."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 37",
+          "en": "Session 3 slides, slide 37"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4250,14 +4446,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Dùng address book/QR đáng tin cậy; kiểm tra toàn bộ địa chỉ, không sao chép tùy tiện từ lịch sử giao dịch, gửi thử lượng nhỏ.",
-        "en": "Use a trusted address book or QR code; verify the full address; do not copy addresses casually from transaction history; send a small test amount first."
+        "vi": "Dùng address book/QR đáng tin cậy; kiểm tra toàn bộ địa chỉ, không sao chép tùy tiện từ lịch sử giao dịch, gửi thử lượng nhỏ.\n\nĐã đối chiếu: Slide Buổi 3 (Session03.pdf), slide 40.",
+        "en": "Use a trusted address book or QR code; verify the full address; do not copy addresses casually from transaction history; send a small test amount first.\n\nChecked against: Session 3 slides (Session03.pdf), slide 40."
       },
-      "source_status": "answer_guide_reference_scan_not_fully_verified",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi3-SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 3, slide 40",
+          "en": "Session 3 slides, slide 40"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",

@@ -54,7 +54,10 @@ describe('question banks', () => {
     expect(new Set([...mcq, ...written].map(q => q.id)).size).toBe(618)
     expect(mcq.filter(q => q.source_status === 'needs_lab_confirmation').map(q => q.id))
       .toEqual(['S06-Q18', 'S06-Q24', 'S06-Q32', 'S06-Q40', 'S06-Q48', 'S09-Q47'])
-    expect(mcq.filter(q => q.source_status === 'verified_against_lab_material')).toHaveLength(11)
+    expect(mcq.filter(q => q.source_status === 'verified_against_lab_material')).toHaveLength(61)
+    // all 50 Session 3 answers were checked against Session03.pdf; no unverified-scan answers remain
+    expect(mcq.filter(q => q.session === 3).every(q => q.source_status === 'verified_against_lab_material')).toBe(true)
+    expect(mcq.some(q => q.source_status === 'answer_guide_reference_scan_not_fully_verified')).toBe(false)
     expect(mcq.some(q => q.session === 2 || q.id === 'S12-Q46')).toBe(false)
     expect(['theory', 'application', 'smart_contract_design'].map(category =>
       written.filter(q => q.category === category).length)).toEqual([25, 25, 12])
