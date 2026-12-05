@@ -1,0 +1,640 @@
+{
+  "schema_version": "1.0.0",
+  "course": "Blockchain",
+  "language_support": [
+    "vi",
+    "en"
+  ],
+  "question_type": "written",
+  "question_count": 25,
+  "category_counts": {
+    "theory": 25
+  },
+  "questions": [
+    {
+      "id": "W-Q01",
+      "number": 1,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Trình bày khái niệm Blockchain và giải thích vai trò của block, hash và cơ chế đồng thuận trong việc bảo vệ tính toàn vẹn dữ liệu.",
+        "en": "Define blockchain and explain the roles of blocks, hashes and consensus in protecting data integrity."
+      },
+      "model_answer": {
+        "vi": "Blockchain là sổ cái phân tán ngang hàng, được bảo vệ bằng mật mã, chỉ thêm dữ liệu và cập nhật theo đồng thuận. Block chứa giao dịch và header; header thường chứa hash block trước. Hash là dấu vân tay dữ liệu: sửa một giao dịch sẽ làm thay đổi hash và phá vỡ liên kết với block tiếp theo. Cơ chế đồng thuận (ví dụ PoW hoặc PoS) giúp node thống nhất lịch sử hợp lệ, làm việc viết lại lịch sử khó khăn. Hash phát hiện sửa đổi; consensus quyết định lịch sử được chấp nhận. Tính bất biến là tính khó thay đổi dưới giả định bảo mật, không phải tuyệt đối.",
+        "en": "A blockchain is a peer-to-peer distributed ledger protected by cryptography. It is append-only and updated through consensus. A block contains transactions and a header; the header usually contains the hash of the previous block. A hash acts as a data fingerprint: modifying a transaction changes the hash and breaks the link to the next block. A consensus mechanism (such as PoW or PoS) helps nodes agree on the valid history and makes rewriting that history difficult. Hashing detects modifications; consensus determines which history is accepted. Immutability means that changes are difficult under stated security assumptions, not that changes are absolutely impossible."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q02",
+      "number": 2,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Phân biệt Public Key, Private Key và địa chỉ ví Blockchain. Giải thích vai trò của chữ ký số khi gửi giao dịch.",
+        "en": "Distinguish a blockchain wallet's public key, private key and address. Explain the role of a digital signature when sending a transaction."
+      },
+      "model_answer": {
+        "vi": "Private key là số bí mật dùng ký giao dịch và phải được giữ kín. Public key được dẫn xuất từ private key (ECC: Q=d·G), dùng xác minh chữ ký. Địa chỉ ví là định danh nhận tài sản được tạo theo quy tắc mạng, thường từ public key. Khi gửi giao dịch, ví ký dữ liệu bằng private key; node xác minh chữ ký và quyền chi tiêu bằng public key hoặc khôi phục người ký. Chữ ký chứng minh quyền kiểm soát khóa và tính toàn vẹn của dữ liệu ký, không tiết lộ private key. Chia sẻ địa chỉ, không chia sẻ private key/seed.",
+        "en": "A private key is a secret number used to sign transactions and must be kept confidential. A public key is derived from the private key (`ECC: Q = d·G`) and is used to verify signatures. A wallet address is an identifier for receiving assets, generated according to network rules and often derived from the public key. When sending a transaction, the wallet signs the data with the private key. A node verifies the signature and spending authority using the public key or by recovering the signer. The signature proves control of the key and integrity of the signed data without revealing the private key. Share the address, never the private key or seed phrase."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q03",
+      "number": 3,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Giải thích các tính chất quan trọng của hàm băm mật mã và ứng dụng của chúng trong Blockchain.",
+        "en": "Explain the important properties of cryptographic hash functions and their applications in blockchain."
+      },
+      "model_answer": {
+        "vi": "Hàm băm mật mã ánh xạ dữ liệu có độ dài tùy ý thành digest có độ dài cố định. Tất định: cùng input cho cùng hash. Preimage resistance: biết hash khó tìm input. Second-preimage resistance: biết input khó tìm input khác cùng hash. Collision resistance: khó tìm bất kỳ hai input khác nhau cùng hash; với hash 256 bit, birthday bound khoảng 2^128. Avalanche: sửa một bit đầu vào làm nhiều bit đầu ra thay đổi. Ứng dụng: txid, liên kết prev-hash giữa block, Merkle root, PoW và cam kết dữ liệu. Hash không phải mã hóa có thể giải mã.",
+        "en": "A cryptographic hash function maps data of arbitrary length to a fixed-length digest. Determinism: the same input produces the same hash. Preimage resistance: given a hash, it is difficult to find an input that produces it. Second-preimage resistance: given an input, it is difficult to find a different input with the same hash. Collision resistance: it is difficult to find any two different inputs with the same hash; for a 256-bit hash, the birthday bound is approximately `2^128`. Avalanche effect: changing one input bit changes many output bits. Applications include transaction IDs, previous-hash links between blocks, Merkle roots, PoW and data commitments. Hashing is not encryption that can be reversed by decryption."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q04",
+      "number": 4,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Merkle Tree là gì? Giải thích vai trò của Merkle Root và Merkle Proof trong việc xác minh giao dịch.",
+        "en": "What is a Merkle Tree? Explain the roles of the Merkle Root and Merkle Proof in transaction verification."
+      },
+      "model_answer": {
+        "vi": "Merkle Tree là cây băm: lá là hash giao dịch, nút cha = H(hash trái || hash phải). Bitcoin nhân đôi nút cuối khi lẻ. Merkle root là hash ở gốc, cam kết tập giao dịch và thứ tự. Merkle proof gồm sibling hashes và vị trí trái/phải trên đường từ lá lên gốc. Verifier tính lại root và so với root trong block header đáng tin cậy; nếu khớp, có bằng chứng giao dịch thuộc block. Với 8 lá chỉ cần 3 sibling hash, tổng quát O(log n), hỗ trợ SPV mà không tải cả block. Proof không thay thế kiểm tra tính hợp lệ của header/chain.",
+        "en": "A Merkle Tree is a hash tree: leaves are transaction hashes, and a parent node is `H(left hash || right hash)`. Bitcoin duplicates the final node when a level has an odd number of nodes. The Merkle root is the hash at the top of the tree; it commits to the transaction set and its order. A Merkle proof contains sibling hashes and left/right position information along the path from a leaf to the root. The verifier recomputes the root and compares it with the root in a trusted block header. If they match, the proof shows that the transaction belongs to the block. A tree with 8 leaves requires only 3 sibling hashes; generally, the proof size is `O(log n)`. This supports SPV without downloading the whole block. A proof does not replace validation of the block header or chain."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q05",
+      "number": 5,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Mô hình UTXO trong Bitcoin là gì? Giải thích cách một giao dịch sử dụng UTXO và tạo ra các đầu ra mới.",
+        "en": "What is Bitcoin's UTXO model? Explain how a transaction spends UTXOs and creates new outputs."
+      },
+      "model_answer": {
+        "vi": "UTXO (Unspent Transaction Output) là đầu ra chưa chi tiêu, có giá trị và locking script. Giao dịch tham chiếu UTXO qua outpoint=(txid,vout), cung cấp witness/script để chứng minh quyền chi tiêu. Mỗi input được dùng toàn bộ, tạo các output mới cho người nhận và tiền thối. Phí = tổng input − tổng output. Ví dụ input 0,8 BTC, gửi 0,5 BTC, phí 0,0001 BTC thì tạo output thối 0,2999 BTC. Node kiểm tra chữ ký, UTXO chưa dùng và tổng input đủ; sau xác nhận, input bị loại khỏi UTXO set, output mới được thêm.",
+        "en": "A UTXO (Unspent Transaction Output) is an unspent transaction output with a value and a locking script. A transaction references a UTXO through an outpoint `(txid, vout)` and provides a witness/script to prove spending authority. Each input is spent in full, and new outputs are created for the recipient and for change. `Fee = total inputs − total outputs`. For example, with an input of 0.8 BTC, a payment of 0.5 BTC and a fee of 0.0001 BTC, the change output is 0.2999 BTC. Nodes verify signatures, ensure the UTXOs are unspent and check that total inputs are sufficient. After confirmation, the old inputs are removed from the UTXO set and the new outputs are added."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q06",
+      "number": 6,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Trình bày nguyên lý hoạt động của Proof of Work và vai trò của nonce, target và difficulty.",
+        "en": "Explain how Proof of Work operates and the roles of nonce, target and difficulty."
+      },
+      "model_answer": {
+        "vi": "PoW yêu cầu miner tìm block header có double-SHA256 diễn giải thành số ≤ target. Miner thử nonce và khi cần thay đổi extraNonce/timestamp để mở rộng không gian tìm kiếm. Target càng nhỏ càng khó tìm hash; difficulty tỷ lệ nghịch target. Bitcoin điều chỉnh sau 2.016 block nhằm giữ thời gian trung bình khoảng 10 phút/block. Node dễ kiểm chứng hash và các quy tắc block. Chuỗi hợp lệ có chainwork lớn nhất được chọn, nên viết lại lịch sử cần làm lại và vượt công việc tích lũy của chuỗi trung thực.",
+        "en": "PoW requires a miner to find a block header whose double-SHA256 hash, interpreted as a number, is less than or equal to the target. The miner tries different nonce values and, when necessary, changes `extraNonce` or the timestamp to expand the search space. A smaller target makes it harder to find a valid hash; difficulty is inversely related to the target. Bitcoin adjusts difficulty every 2,016 blocks to maintain an average block time of about 10 minutes. Nodes can easily verify the hash and block rules. The valid chain with the greatest chainwork is selected, so rewriting history requires repeating and exceeding the accumulated work of the honest chain."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q07",
+      "number": 7,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Phân biệt Externally Owned Account (EOA) và Smart Contract Account trên Ethereum.",
+        "en": "Distinguish an Externally Owned Account (EOA) from a Smart Contract Account on Ethereum."
+      },
+      "model_answer": {
+        "vi": "EOA (Externally Owned Account) do private key kiểm soát, có address, balance, nonce; gửi giao dịch có chữ ký, thông thường không có logic hợp đồng riêng. Contract account có địa chỉ, balance, code và storage, thực thi logic khi được gọi; không có private key riêng để tự ký giao dịch kiểu EOA. EOA gọi contract qua transaction, contract có thể gọi contract khác. Cả hai có thể giữ ETH/token; state và nonce phụ thuộc từng chain. Lưu ý EIP-7702 cho phép EOA ủy quyền code, nên đây là phân biệt mô hình truyền thống theo bài học.",
+        "en": "An EOA is controlled by a private key and has an address, balance and nonce. It sends signed transactions and ordinarily has no contract logic of its own. A contract account has an address, balance, code and storage; it executes logic when called and does not have its own private key for signing transactions like an EOA. An EOA calls a contract through a transaction, and a contract can call another contract. Both can hold ETH and tokens; state and nonce are chain-specific. Note that EIP-7702 allows an EOA to delegate code, so this is the traditional distinction taught in the lesson."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q08",
+      "number": 8,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Giải thích khái niệm Gas, Gas Limit, Base Fee và Priority Fee trong Ethereum.",
+        "en": "Explain Gas, Gas Limit, Base Fee and Priority Fee in Ethereum."
+      },
+      "model_answer": {
+        "vi": "Gas đo lượng tài nguyên EVM cần để xử lý. Gas limit của giao dịch là mức gas tối đa người gửi cho phép; hết gas thì thực thi thất bại. Base fee là mức phí cơ sở do giao thức điều chỉnh theo mức sử dụng block, bị burn theo EIP-1559. Priority fee là tip cho proposer. Type-2 đặt maxFeePerGas và maxPriorityFeePerGas; effectiveGasPrice=min(maxFeePerGas, baseFee+maxPriorityFeePerGas). Total fee=gasUsed×effectiveGasPrice; burned=gasUsed×baseFee; tip=total−burned. Ví dụ 21.000 gas, base=8 gwei, tip=2 gwei, trần đủ cao → phí 0,00021 ETH. Giao dịch revert vẫn mất gas đã dùng.",
+        "en": "Gas measures the EVM resources required for processing. A transaction's gas limit is the maximum gas the sender allows; execution fails if it runs out of gas. The base fee is the protocol-adjusted base charge based on block usage and is burned under EIP-1559. The priority fee is the tip paid to the proposer. A type-2 transaction specifies `maxFeePerGas` and `maxPriorityFeePerGas`; `effectiveGasPrice = min(maxFeePerGas, baseFee + maxPriorityFeePerGas)`. `Total fee = gasUsed × effectiveGasPrice`; `burned = gasUsed × baseFee`; `tip = total − burned`. Example: 21,000 gas, base fee 8 gwei and tip 2 gwei, with a sufficiently high cap, gives a fee of 0.00021 ETH. A reverted transaction still pays for gas used."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q09",
+      "number": 9,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Phân biệt storage, memory và calldata trong Solidity. Nêu ví dụ sử dụng.",
+        "en": "Distinguish `storage`, `memory` and `calldata` in Solidity. Give usage examples."
+      },
+      "model_answer": {
+        "vi": "Storage: dữ liệu trạng thái tồn tại giữa các giao dịch, đọc/ghi trên chuỗi, ghi tốn gas; ví dụ mapping(address=>uint256) balances. Memory: vùng tạm thời trong một lần gọi, có thể sửa; ví dụ uint256[] memory tmp = new uint256[](n). Calldata: vùng input chỉ đọc của lời gọi hàm, thường rẻ hơn sao chép sang memory; ví dụ function register(string calldata name) external. Data location đặc biệt quan trọng với reference type. Thay đổi memory không tự cập nhật storage; storage reference có thể thay đổi dữ liệu gốc.",
+        "en": "`Storage` holds state data that persists between transactions. Reads and writes access on-chain state, and writes cost gas; for example, `mapping(address => uint256) balances`. `Memory` is temporary data for one call and can be modified; for example, `uint256[] memory tmp = new uint256[](n)`. `Calldata` is the read-only input area of a function call and is often cheaper than copying data into memory; for example, `function register(string calldata name) external`. Data locations are especially important for reference types. Modifying memory does not automatically update storage; a storage reference can modify the original data."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q10",
+      "number": 10,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Giải thích chức năng của require(), revert() và assert() trong Solidity. Nêu tình huống sử dụng từng loại.",
+        "en": "Explain the functions of `require()`, `revert()` and `assert()` in Solidity. Give a use case for each."
+      },
+      "model_answer": {
+        "vi": "require(condition,\"reason\") kiểm tra đầu vào/điều kiện nghiệp vụ, ví dụ require(amount<=balances[msg.sender]). revert() chủ động dừng và hoàn tác state, có thể dùng custom error như if (bytes(name).length==0) revert EmptyName(). assert(condition) kiểm tra invariant nội bộ mà nếu sai là bug, ví dụ assert(totalAfter==totalBefore) khi chuyển token không mint/burn. Solidity 0.8 phát Panic khi assert sai. Cả ba hoàn tác thay đổi của phạm vi gọi bị revert; gas đã sử dụng vẫn tính, gas còn lại không mặc định bị đốt hết.",
+        "en": "`require(condition, \"reason\")` checks inputs or business conditions, for example `require(amount <= balances[msg.sender])`. `revert()` deliberately stops execution and rolls back state; it can use a custom error, such as `if (bytes(name).length == 0) revert EmptyName()`. `assert(condition)` checks an internal invariant whose failure indicates a bug, for example `assert(totalAfter == totalBefore)` when transferring tokens without minting or burning. Solidity 0.8 raises a Panic when an assertion fails. All three revert changes in the reverted call scope. Gas already used is charged; the remaining gas is not automatically all consumed."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q11",
+      "number": 11,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Phân biệt các từ khóa public, private, internal và external trong khai báo hàm Solidity.",
+        "en": "Distinguish `public`, `private`, `internal` and `external` in Solidity function declarations."
+      },
+      "model_answer": {
+        "vi": "public: gọi từ ngoài và trong contract, cũng có thể dùng từ contract kế thừa. external: giao diện gọi từ ngoài, không gọi nội bộ trực tiếp bằng tên (this.f() tạo external call). internal: contract hiện tại và contract kế thừa gọi được, không trực tiếp từ ngoài. private: chỉ contract khai báo truy cập được. Ví dụ transfer external/public, _mint internal, _helper private. private không làm dữ liệu blockchain bí mật; nó giới hạn truy cập ở cấp ngôn ngữ.",
+        "en": "`public`: callable externally and internally, and accessible to derived contracts. `external`: part of the external interface; it cannot be called internally by its name directly (`this.f()` creates an external call). `internal`: callable by the current contract and derived contracts, but not directly from outside. `private`: accessible only within the declaring contract. Examples: `transfer` may be `external`/`public`, `_mint` may be `internal`, and `_helper` may be `private`. `private` does not make blockchain data secret; it restricts access at the language level."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q12",
+      "number": 12,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Giải thích sự khác nhau giữa các hàm view, pure và hàm thay đổi trạng thái Blockchain.",
+        "en": "Explain the difference between `view`, `pure` and state-changing functions in Solidity."
+      },
+      "model_answer": {
+        "vi": "view được đọc state nhưng không sửa state, ví dụ balanceOf(address). pure không đọc hoặc sửa state, ví dụ add(uint a,uint b) pure returns(uint). Hàm nonpayable hoặc payable có thể sửa storage/phát event; payable còn nhận native coin. Read off-chain qua eth_call không cần ký transaction và không mất gas thật; nếu gọi view/pure trong transaction vẫn tiêu tốn gas thực thi. Hàm thay đổi state cần transaction thành công để thay đổi được ghi nhận.",
+        "en": "A `view` function can read state but cannot modify it, for example `balanceOf(address)`. A `pure` function neither reads nor modifies state, for example `add(uint a,uint b) pure returns(uint)`. A nonpayable or payable function can modify storage or emit events; a payable function can also receive native coins. An off-chain read through `eth_call` does not require a signed transaction or real gas payment. However, calling a view/pure function within a transaction still consumes execution gas. A state change is recorded only when the transaction succeeds."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q13",
+      "number": 13,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Trình bày vai trò của constructor, modifier và event trong Smart Contract. Cho ví dụ minh họa.",
+        "en": "Explain the roles of a constructor, modifier and event in a smart contract. Give examples."
+      },
+      "model_answer": {
+        "vi": "Constructor chạy khi triển khai, dùng khởi tạo state, ví dụ constructor(){ owner=msg.sender; }. Modifier gắn điều kiện chung trước/sau thân hàm, ví dụ modifier onlyOwner(){ require(msg.sender==owner); _; }. Event ghi log vào receipt để frontend/indexer theo dõi, ví dụ event Registered(address indexed who,string name); emit Registered(msg.sender,name);. Log không dùng thay storage cho dữ liệu cần contract truy cập. Với proxy, dùng initializer thay constructor để khởi tạo state proxy.",
+        "en": "A constructor runs when the contract is deployed and initializes state, for example `constructor(){ owner = msg.sender; }`. A modifier applies common conditions before/after a function body, for example `modifier onlyOwner(){ require(msg.sender == owner); _; }`. An event records logs in the receipt for frontends/indexers to monitor, for example `event Registered(address indexed who,string name); emit Registered(msg.sender,name);`. Logs should not replace storage for data that the contract itself must access. For a proxy, use an initializer instead of relying on the implementation constructor to initialize proxy state."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q14",
+      "number": 14,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Giải thích chức năng của totalSupply(), balanceOf() và transfer() trong chuẩn ERC-20.",
+        "en": "Explain the functions of `totalSupply()`, `balanceOf()` and `transfer()` in ERC-20."
+      },
+      "model_answer": {
+        "vi": "totalSupply() trả tổng lượng token tồn tại theo đơn vị cơ sở. balanceOf(account) trả số dư của địa chỉ. transfer(to,amount) chuyển token từ msg.sender sang to nếu đủ số dư và điều kiện hợp lệ, phát Transfer. Ví dụ A có 100 token, gọi transfer(B,30) thì A còn 70, B tăng 30, tổng cung không đổi. Nếu decimals=18 thì 1 token=10^18 đơn vị cơ sở. ERC-20 totalSupply không đồng nhất với circulating supply thị trường.",
+        "en": "`totalSupply()` returns the total amount of existing tokens in base units. `balanceOf(account)` returns the balance of an address. `transfer(to,amount)` transfers tokens from `msg.sender` to `to` if the sender has enough balance and all conditions are met, and emits `Transfer`. For example, if A has 100 tokens and calls `transfer(B,30)`, A has 70 and B gains 30; total supply remains unchanged. With 18 decimals, one token equals `10^18` base units. ERC-20 `totalSupply` is not the same as market circulating supply."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q15",
+      "number": 15,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Trình bày cơ chế hoạt động của approve(), allowance() và transferFrom() trong ERC-20. Cho ví dụ minh họa.",
+        "en": "Explain how `approve()`, `allowance()` and `transferFrom()` work in ERC-20. Give an example."
+      },
+      "model_answer": {
+        "vi": "approve(spender,amount) đặt allowance mà spender có thể chi tiêu thay owner; allowance(owner,spender) đọc quyền còn lại; transferFrom(from,to,amount) do spender gọi để chuyển từ owner, kiểm tra số dư và quyền, giảm allowance theo triển khai thông thường. Ví dụ A approve DEX 100 token; DEX transferFrom(A,pool,60) → A giảm 60, pool tăng 60, allowance còn 40. Approval không tự chuyển token. Giới hạn quyền vừa đủ, kiểm tra spender và revoke quyền không dùng.",
+        "en": "`approve(spender,amount)` sets the allowance that a spender may use on behalf of the owner. `allowance(owner,spender)` reads the remaining permission. `transferFrom(from,to,amount)` is called by the spender to transfer tokens from the owner; it checks the balance and allowance and, in common implementations, decreases the allowance. Example: A approves a DEX for 100 tokens; the DEX calls `transferFrom(A,pool,60)`. A's balance decreases by 60, the pool receives 60 and the remaining allowance is 40. Approval does not transfer tokens by itself. Grant only the required permission, verify the spender and revoke unused permissions."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q16",
+      "number": 16,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Giải thích chức năng của mint() và burn(). Hai thao tác này ảnh hưởng như thế nào đến tổng nguồn cung token?",
+        "en": "Explain `mint()` and `burn()`. How do they affect total token supply?"
+      },
+      "model_answer": {
+        "vi": "Mint tạo token mới: balance người nhận và totalSupply cùng tăng; burn hủy token: balance và totalSupply cùng giảm. Ví dụ tổng cung 1.000, mint 200 rồi burn 50 → 1.150. Với ERC-20, Transfer thường ghi from=zero address khi mint, to=zero address khi burn. Mint phải phân quyền, kiểm tra cap nếu có; burn phải do chủ hoặc bên được cấp quyền thực hiện. Transfer thông thường chỉ đổi chủ sở hữu, không đổi tổng cung.",
+        "en": "Mint creates new tokens: the recipient's balance and `totalSupply` increase. Burn destroys tokens: the balance and `totalSupply` decrease. For example, if total supply is 1,000, minting 200 and burning 50 results in 1,150. In ERC-20, `Transfer` commonly records the zero address as `from` for minting and as `to` for burning. Minting must be permissioned and should enforce a cap if one exists. Burning must be performed by the owner or an authorized party. An ordinary transfer changes ownership but does not change total supply."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q17",
+      "number": 17,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "So sánh ERC-20, ERC-721 và ERC-1155 về đặc điểm, chức năng và trường hợp sử dụng.",
+        "en": "Compare ERC-20, ERC-721 and ERC-1155 in terms of features, functions and use cases."
+      },
+      "model_answer": {
+        "vi": "ERC-20: fungible, mỗi địa chỉ có số dư; transfer/approve/transferFrom, phù hợp tiền, điểm thưởng. ERC-721: mỗi tokenId là NFT riêng, ownerOf/tokenURI/safeTransferFrom, phù hợp chứng chỉ, vé, vật phẩm độc bản. ERC-1155: một contract quản lý nhiều id với số lượng từng id, có safeBatchTransferFrom, phù hợp game có vàng đồng nhất và nhiều loại vật phẩm. ERC-1155 có thể biểu diễn cả fungible và NFT; mỗi id không nhất thiết độc bản. Cả ba chuẩn hóa interface để ví/DApp tích hợp.",
+        "en": "ERC-20 is fungible: each address has a balance; it provides functions such as `transfer`, `approve` and `transferFrom`, and is suitable for money or reward points. ERC-721 represents distinct NFTs: each token ID has separate ownership and functions such as `ownerOf`, `tokenURI` and `safeTransferFrom`; it suits certificates, tickets and unique items. ERC-1155 manages multiple IDs and quantities in one contract and supports `safeBatchTransferFrom`; it suits games with fungible gold and many item types. ERC-1155 can represent fungible, non-fungible and semi-fungible assets; each ID is not necessarily unique. All three standards define interfaces that make wallet/DApp integration easier."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q18",
+      "number": 18,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Giải thích chức năng của ownerOf(), balanceOf() và tokenURI() trong ERC-721.",
+        "en": "Explain the functions of `ownerOf()`, `balanceOf()` and `tokenURI()` in ERC-721."
+      },
+      "model_answer": {
+        "vi": "ownerOf(tokenId) trả địa chỉ sở hữu NFT cụ thể (revert nếu không tồn tại). balanceOf(owner) trả số NFT của địa chỉ trong contract. tokenURI(tokenId) trả URI metadata (JSON chứa tên, mô tả, hình ảnh/thuộc tính); có thể dùng IPFS hoặc data URI on-chain. Ví dụ A giữ ID 1 và 2 thì ownerOf(1)=A, balanceOf(A)=2. tokenURI(1) dùng hiển thị chứng chỉ; URI không tự chứng minh bản quyền hay quyền pháp lý.",
+        "en": "`ownerOf(tokenId)` returns the address that owns a specific NFT (and reverts if it does not exist). `balanceOf(owner)` returns the number of NFTs held by an address. `tokenURI(tokenId)` returns the metadata URI, commonly JSON containing the name, description, image and attributes; it may use IPFS or an on-chain data URI. For example, if A owns IDs 1 and 2, then `ownerOf(1) = A` and `balanceOf(A) = 2`. `tokenURI(1)` can display a certificate, but the URI does not itself prove copyright or legal rights."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q19",
+      "number": 19,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Phân biệt transferFrom() và safeTransferFrom() trong ERC-721. Vai trò của onERC721Received() là gì?",
+        "en": "Distinguish `transferFrom()` from `safeTransferFrom()` in ERC-721. What is the role of `onERC721Received()`?"
+      },
+      "model_answer": {
+        "vi": "transferFrom(from,to,tokenId) chuyển NFT khi caller là owner/approved/operator, nhưng không kiểm tra contract nhận có hỗ trợ ERC-721. safeTransferFrom thêm kiểm tra: nếu to có code, gọi onERC721Received(operator,from,tokenId,data), yêu cầu trả selector 0x150b7a02. Nếu không hỗ trợ hoặc callback lỗi, giao dịch revert, NFT không bị chuyển. Điều này hạn chế NFT bị khóa trong hợp đồng không có chức năng lấy ra. Callback là external call nên vẫn cần chú ý reentrancy.",
+        "en": "`transferFrom(from,to,tokenId)` transfers an NFT when the caller is the owner, an approved address or an operator, but it does not check whether a receiving contract supports ERC-721. `safeTransferFrom` adds a check: if `to` contains code, it calls `onERC721Received(operator,from,tokenId,data)` and requires the selector `0x150b7a02`. If the receiver does not support the interface or the callback fails, the transaction reverts and the NFT is not transferred. This reduces the risk of NFTs becoming trapped in contracts that cannot release them. The callback is an external call, so reentrancy must still be considered."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q20",
+      "number": 20,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "ERC-4626 Vault là gì? Phân biệt asset và share, đồng thời giải thích chức năng của deposit(), mint(), withdraw() và redeem().",
+        "en": "What is an ERC-4626 Vault? Distinguish `asset` and `share`, and explain `deposit()`, `mint()`, `withdraw()` and `redeem()`."
+      },
+      "model_answer": {
+        "vi": "ERC-4626 chuẩn hóa tokenized vault. Asset là token cơ sở (ví dụ USDC), share là ERC-20 đại diện tỷ lệ sở hữu vault. Giá share≈totalAssets/totalSupply (bỏ qua phí và làm tròn). deposit(assets,receiver): gửi số asset xác định, nhận shares tính được. mint(shares,receiver): yêu cầu số shares xác định, trả asset cần thiết. withdraw(assets,receiver,owner): rút lượng asset xác định, burn shares cần thiết. redeem(shares,receiver,owner): burn shares xác định để nhận asset. Khi vault có lời, tài sản trên mỗi share có thể tăng; chuẩn không đảm bảo an toàn hay lợi nhuận.",
+        "en": "ERC-4626 standardizes tokenized vaults. The `asset` is the underlying token (for example, USDC); a `share` is an ERC-20 token representing an ownership fraction of the vault. Ignoring fees and rounding, share price is approximately `totalAssets/totalSupply`. `deposit(assets,receiver)` deposits a specified amount of assets and receives the calculated shares. `mint(shares,receiver)` requests a specified number of shares and pays the required assets. `withdraw(assets,receiver,owner)` withdraws a specified amount of assets and burns the required shares. `redeem(shares,receiver,owner)` burns a specified number of shares to receive assets. When the vault earns profit, assets per share may increase. The standard does not guarantee safety or profit."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q21",
+      "number": 21,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Reentrancy là gì? Trình bày nguyên nhân, hậu quả và nguyên tắc Checks–Effects–Interactions để phòng tránh.",
+        "en": "What is reentrancy? Explain its cause, consequences and the Checks–Effects–Interactions principle used to prevent it."
+      },
+      "model_answer": {
+        "vi": "Reentrancy là việc contract bên ngoài được gọi lại hàm trong khi lần gọi trước chưa hoàn tất, thường khi chuyển ETH trước cập nhật số dư. Hậu quả: rút nhiều lần dựa vào state cũ, làm cạn quỹ hoặc phá invariant. CEI: Checks kiểm tra quyền/số dư; Effects cập nhật state trước (balances[msg.sender]=0); Interactions chuyển ETH cuối cùng và kiểm tra thành công. Dùng thêm nonReentrant, mô hình pull payment, test callback và invariant. Sự cố The DAO 2016 là ví dụ.",
+        "en": "Reentrancy occurs when an external contract is called back into a function before the original call has completed, often because ETH is transferred before the balance is updated. The callback may withdraw repeatedly using stale state, drain funds or violate an invariant. CEI means: Checks—verify permissions and balances; Effects—update state first (for example, `balances[msg.sender] = 0`); Interactions—transfer ETH last and check success. Additional measures include `nonReentrant`, pull payments, callback testing and invariant testing. The 2016 DAO incident is an example."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q22",
+      "number": 22,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Giải thích Access Control trong Smart Contract. So sánh Ownable và AccessControl của OpenZeppelin.",
+        "en": "Explain access control in smart contracts. Compare OpenZeppelin's Ownable and AccessControl."
+      },
+      "model_answer": {
+        "vi": "Access control giới hạn ai có quyền gọi hàm nhạy cảm (mint, withdraw, upgrade, deregister). Ownable: một owner, onlyOwner, đơn giản cho hợp đồng nhỏ. AccessControl: nhiều role như MINTER_ROLE, PAUSER_ROLE, DEFAULT_ADMIN_ROLE, cấp/thu hồi quyền theo chức năng; thích hợp phân quyền phức tạp. Nguyên tắc least privilege, kiểm tra msg.sender/role, bảo vệ initializer, dùng multisig/timelock cho quyền lớn. Không dùng tx.origin để xác thực quyền.",
+        "en": "Access control restricts who can call sensitive functions such as mint, withdraw, upgrade or deregister. Ownable manages one owner through `onlyOwner` and is simple for small contracts. AccessControl manages multiple roles, such as `MINTER_ROLE`, `PAUSER_ROLE` and `DEFAULT_ADMIN_ROLE`, with role-specific grants/revocations; it suits more complex permission structures. Apply least privilege, check `msg.sender`/roles, protect initializers and use multisig/timelock for powerful permissions. Do not use `tx.origin` for authorization."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q23",
+      "number": 23,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Trình bày kiến trúc cơ bản của một DApp gồm Frontend, Wallet, RPC và Smart Contract.",
+        "en": "Describe the basic architecture of a DApp consisting of a Frontend, Wallet, RPC and Smart Contract."
+      },
+      "model_answer": {
+        "vi": "Frontend hiển thị dữ liệu và tạo yêu cầu giao dịch bằng ABI/address. Wallet giữ khóa, kết nối mạng, ký message/transaction, không đưa khóa cho frontend. RPC là giao diện node đọc state (eth_call, eth_getBalance) và gửi transaction đã ký. Smart contract thực thi nghiệp vụ, lưu state và event on-chain. Quy trình: kết nối ví, xác minh chain, đọc state → chuẩn bị/simulate write → wallet ký → RPC gửi → nhận hash → chờ receipt thành công → đọc lại state/cập nhật UI. Indexer là thành phần tùy chọn khi truy vấn lịch sử lớn.",
+        "en": "The frontend displays data and prepares transaction requests using the ABI and contract address. The wallet holds keys, connects to the network and signs messages/transactions; it must not expose keys to the frontend. RPC is the node interface for reading state (`eth_call`, `eth_getBalance`) and sending signed transactions. The smart contract executes business logic, stores state and emits events. A typical flow is: connect wallet, verify chain, read state → prepare/simulate a write → wallet signs → RPC submits → receive hash → wait for a successful receipt → read state again/update the UI. An indexer is optional for large historical queries."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q24",
+      "number": 24,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "AMM và Liquidity Pool là gì? Giải thích nguyên lý hoạt động của mô hình constant product x × y = k.",
+        "en": "What are an AMM and a Liquidity Pool? Explain the constant-product model `x × y = k`."
+      },
+      "model_answer": {
+        "vi": "AMM định giá và đổi token bằng smart contract dựa trên dự trữ pool, không cần order book. Liquidity pool giữ x token X, y token Y do LP cung cấp. Constant product x·y=k (mô hình bỏ phí); giá spot X theo Y=y/x. Khi đưa Δx vào, y'=k/(x+Δx), lượng Y nhận=y−y'. Ví dụ x=100,y=300, thêm 10 X → y'=272,73, nhận 27,27 Y. Giao dịch thay đổi tỷ lệ dự trữ, gây price impact. Phí 0,3%: Δx hiệu dụng=0,997Δx; LP có thể nhận phí nhưng chịu IL.",
+        "en": "An AMM prices and swaps tokens through a smart contract using pool reserves, without an order book. A liquidity pool holds `x` units of token X and `y` units of token Y supplied by LPs. Under the constant-product model, `x·y = k` (ignoring fees); the spot price of X in Y is `y/x`. When `Δx` is added, `y' = k/(x+Δx)`, so the amount of Y received is `y−y'`. For example, if `x=100`, `y=300` and 10 X is added, then `y' = 272.73` and the user receives 27.27 Y. A trade changes the reserve ratio and causes price impact. With a 0.3% fee, effective input is `0.997Δx`; LPs may earn fees but are exposed to IL."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q25",
+      "number": 25,
+      "type": "written",
+      "category": "theory",
+      "question": {
+        "vi": "Phân biệt Layer 1 và Layer 2. Giải thích mục tiêu của Rollup trong việc mở rộng Blockchain.",
+        "en": "Distinguish Layer 1 and Layer 2. Explain the purpose of Rollups in blockchain scaling."
+      },
+      "model_answer": {
+        "vi": "Layer 1 là blockchain nền tảng, có consensus, xử lý và bảo mật giao dịch (Bitcoin, Ethereum). Layer 2 xử lý phần lớn giao dịch ngoài L1, giảm phí và tăng thông lượng, dùng L1 xác minh/quyết toán. Rollup nhận/sắp xếp giao dịch bằng sequencer, gom batch, tạo state root và đăng dữ liệu/bằng chứng về L1. Optimistic dùng cơ chế fraud proof/challenge window, ZK dùng validity proof. Data availability cho phép kiểm chứng/khôi phục state. Sidechain có validator riêng nên không kế thừa bảo mật L1 giống rollup.",
+        "en": "Layer 1 is the base blockchain, with consensus, transaction processing and security (for example, Bitcoin or Ethereum). Layer 2 processes most transactions outside L1 to reduce fees and increase throughput while using L1 for verification and settlement. A rollup receives/orders transactions through a sequencer, batches them, creates a state root and posts data/proofs to L1. Optimistic Rollups use fraud proofs and a challenge window; ZK Rollups use validity proofs. Data availability allows others to verify/reconstruct the state. A sidechain has its own validators and does not inherit L1 security in the same way as a rollup."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    }
+  ]
+}

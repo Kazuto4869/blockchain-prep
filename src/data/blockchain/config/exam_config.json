@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "languages": [
+    "vi",
+    "en"
+  ],
+  "default_language": "vi",
+  "study": {
+    "instant_feedback": true,
+    "show_all_option_analyses": true,
+    "show_model_answer_on_request": true,
+    "shuffle_options": true
+  },
+  "exam": {
+    "sections": [
+      {
+        "id": "mcq",
+        "bank": "mcq/questions.json",
+        "count": 40,
+        "sampling": "uniform_without_replacement",
+        "exclude_source_status_by_default": [
+          "needs_lab_confirmation"
+        ],
+        "points_per_question": null
+      },
+      {
+        "id": "written",
+        "bank": "written/questions.json",
+        "count": 2,
+        "categories": [
+          "theory",
+          "application"
+        ],
+        "sampling": "uniform_without_replacement",
+        "points_per_question": null
+      },
+      {
+        "id": "design",
+        "bank": "written/questions.json",
+        "count": 1,
+        "categories": [
+          "smart_contract_design"
+        ],
+        "sampling": "uniform_without_replacement",
+        "points_per_question": 1.5
+      }
+    ],
+    "duration_minutes": null,
+    "duration_choices_minutes": [
+      60,
+      90,
+      120,
+      null
+    ],
+    "shuffle_options": true,
+    "reveal_answers": "after_submission",
+    "mcq_grading": "automatic",
+    "written_grading": "manual_or_self_assessment",
+    "design_grading": "self_assessment_rubric",
+    "total_grade_scale": null,
+    "notes": "Duration and MCQ/theory points are configurable, not confirmed by the instructor. Report MCQ score out of 40 independently until official weights are provided."
+  }
+}

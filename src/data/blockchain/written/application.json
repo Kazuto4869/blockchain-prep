@@ -1,0 +1,643 @@
+{
+  "schema_version": "1.0.0",
+  "course": "Blockchain",
+  "language_support": [
+    "vi",
+    "en"
+  ],
+  "question_type": "written",
+  "question_count": 25,
+  "category_counts": {
+    "application": 25
+  },
+  "questions": [
+    {
+      "id": "W-Q26",
+      "number": 26,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Một ví sử dụng lại cùng nonce ECDSA khi ký hai thông điệp khác nhau. Phân tích rủi ro đối với private key và đề xuất biện pháp phòng tránh.",
+        "en": "A wallet reuses the same ECDSA nonce when signing two different messages. Analyze the risk to the private key and propose preventive measures."
+      },
+      "model_answer": {
+        "vi": "Với ECDSA, s=k⁻¹(z+r·d) mod n. Dùng lại nonce k cho hai hash z1,z2 khác nhau làm hai chữ ký có cùng r; từ hai phương trình có thể loại d, khôi phục k và sau đó suy ra d. Điều này phá vỡ bí mật private key, cho phép giả mạo chữ ký và mất quyền kiểm soát tài sản. Phòng bằng RFC 6979 (nonce tất định từ khóa riêng và hash thông điệp), thư viện mật mã đã kiểm thử, CSPRNG nếu dùng nonce ngẫu nhiên; không tái sử dụng nonce. Nếu nghi khóa bị lộ, chuyển tài sản sang khóa mới an toàn và ngừng sử dụng khóa cũ. Đây là nonce ký ECDSA, khác transaction nonce Ethereum.",
+        "en": "For ECDSA, `s = k⁻¹(z + r·d) mod n`. Reusing nonce `k` for two different message hashes `z1` and `z2` produces signatures with the same `r`. The two equations can be combined to recover `k` and then the private key `d`. This exposes the private key, allows forged signatures and can cause loss of asset control. Prevent this by using RFC 6979 (deterministic nonce derived from the private key and message hash), tested cryptographic libraries and a CSPRNG if random nonces are used. Never reuse a nonce. If key exposure is suspected, move assets to a new secure key and stop using the old one. This is the ECDSA signing nonce, not Ethereum's transaction nonce."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q27",
+      "number": 27,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Một giao dịch Bitcoin sử dụng hai UTXO làm đầu vào để thanh toán cho người nhận. Hãy giải thích cách xác định output nhận tiền, output tiền thối và phí giao dịch, đồng thời mô tả cách tránh double spending.",
+        "en": "A Bitcoin transaction uses two UTXOs as inputs to pay a recipient. Explain how to determine the recipient output, change output and transaction fee, and describe how double spending is prevented."
+      },
+      "model_answer": {
+        "vi": "Gọi UTXO đầu vào có giá trị a,b; số gửi P, phí F. Tổng input=a+b; output người nhận=P; output tiền thối=a+b−P−F nếu dương và đủ điều kiện dust. Phí=Σinput−Σoutput, không cần output phí riêng. Ví dụ a=0,4, b=0,3, P=0,5, F=0,0001 BTC → thối 0,1999 BTC. Node kiểm tra outpoint tồn tại và chưa chi tiêu, chữ ký/script hợp lệ, không lặp input và không tạo tiền vượt input. Consensus chọn chuỗi hợp lệ; khi xác nhận, hai UTXO cũ bị tiêu, output mới vào UTXO set. Nhiều xác nhận giảm rủi ro reorg/double spending.",
+        "en": "Let the input UTXO values be `a` and `b`, the payment amount be `P` and the fee be `F`. Total input is `a+b`; the recipient output is `P`; the change output is `a+b−P−F`, if positive and above the dust threshold. `Fee = Σinputs − Σoutputs`; no separate fee output is created. Example: `a=0.4`, `b=0.3`, `P=0.5` and `F=0.0001 BTC` → change is `0.1999 BTC`. Nodes check that the outpoints exist and are unspent, signatures/scripts are valid, inputs are not duplicated and outputs do not create more value than the inputs. Consensus selects a valid chain; once confirmed, the two old UTXOs are spent and the new outputs enter the UTXO set. More confirmations reduce reorganization/double-spend risk."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q28",
+      "number": 28,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "So sánh Proof of Work, Proof of Stake và cơ chế đồng thuận BFT về khả năng chống tấn công, finality, chi phí vận hành và mức độ phi tập trung.",
+        "en": "Compare Proof of Work, Proof of Stake and BFT consensus in terms of attack resistance, finality, operating costs and decentralization."
+      },
+      "model_answer": {
+        "vi": "PoW: quyền ảnh hưởng theo hashrate, chi phí máy/điện cao; chống Sybil bằng work, tấn công đa số cần tài nguyên lớn, finality xác suất, tham gia mở nhưng pool có thể tập trung. PoS: validator cam kết stake, nhận thưởng và có thể bị slashing; chi phí điện thấp hơn PoW nhưng cần vốn, tập trung stake là rủi ro; finality tùy giao thức (Ethereum có finality kinh tế với quorum). BFT cổ điển như PBFT: tập validator bỏ phiếu, N≥3f+1 để chịu f Byzantine, finality xác định khi đủ quorum và điều kiện an toàn; giao tiếp thường O(n²), khó mở rộng validator. Lưu ý PoS là cơ chế chọn/quy trách nhiệm validator, BFT là họ giao thức đồng thuận; chúng có thể kết hợp, không loại trừ nhau. So sánh phi tập trung phụ thuộc thiết kế/ phân bố quyền thực tế.",
+        "en": "PoW: influence is based on hashrate and requires substantial hardware/electricity costs. It resists Sybil attacks through work; a majority attack requires significant resources. Finality is probabilistic. Participation is open, although mining pools may become concentrated. PoS: validators commit stake, earn rewards and may be slashed. Electricity costs are lower than PoW, but capital is required and stake concentration is a risk. Finality depends on the protocol; Ethereum has economic finality with a quorum. Classical BFT such as PBFT uses a validator set that votes. It tolerates `f` Byzantine validators with `N ≥ 3f+1` and provides deterministic finality once quorum and safety conditions are met; communication is commonly `O(n²)`, limiting validator-set scalability. PoS is a validator-selection/accountability mechanism, while BFT is a family of consensus protocols; they can be combined. Decentralization depends on the actual design and distribution of power."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q29",
+      "number": 29,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Một giao dịch Ethereum bị revert sau khi thực hiện nhiều bước tính toán. Hãy phân tích sự thay đổi của state, event log, nonce và phí gas sau giao dịch.",
+        "en": "An Ethereum transaction reverts after several computational steps. Analyze what happens to state, event logs, nonce and gas fees."
+      },
+      "model_answer": {
+        "vi": "Nếu một transaction Ethereum đã được đưa vào block và thực thi thất bại, mọi thay đổi state do thực thi (storage, chuyển value, mint/burn) bị hoàn tác; event log phát trong phạm vi revert bị loại. Nonce của EOA gửi vẫn tăng 1 vì transaction đã được đưa vào chain. Người gửi trả gas thực tế đã dùng, kể cả công việc trước lỗi; REVERT hoàn trả phần gas chưa dùng, còn out-of-gas tiêu hết phần gas được cấp cho phạm vi đó. Receipt status=0 (reverted). Ví dụ giá trị chuyển bị revert, nhưng balance người gửi vẫn giảm do phí; giao dịch chưa được đưa vào block thì khác, nonce/phí chưa bị ghi nhận.",
+        "en": "If an Ethereum transaction has been included in a block and execution fails, all state changes made during execution (storage updates, value transfers, minting/burning) are rolled back. Event logs emitted within the reverted execution are removed. The sending EOA's nonce still increases by 1 because the transaction was included on-chain. The sender pays for the gas actually used, including work done before the failure. `REVERT` returns unused gas; an out-of-gas failure consumes the gas allocated to the relevant execution scope. The receipt has `status = 0` (reverted). The sender's balance still decreases by the fee even though the attempted transfer is reverted. A transaction that was never included in a block is different: its nonce/fee has not been recorded on-chain."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q30",
+      "number": 30,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Phân tích sự khác nhau giữa call(), delegatecall() và staticcall(). Giải thích ngữ cảnh thực thi, storage và rủi ro bảo mật của từng cơ chế.",
+        "en": "Analyze the differences among `call()`, `delegatecall()` and `staticcall()`. Explain execution context, storage and security risks."
+      },
+      "model_answer": {
+        "vi": "call: chạy code đích trên storage của đích, msg.sender tại đích là contract gọi, msg.value có thể được truyền; rủi ro callback/reentrancy, cần kiểm tra bool success. delegatecall: chạy code đích trong context/storage/address của contract gọi, giữ msg.sender và msg.value của lời gọi gốc; dùng proxy, rủi ro code độc hại hoặc storage collision. staticcall: chạy code đích trong context đích nhưng cấm thay đổi state và log, không truyền value; phù hợp đọc, vẫn có rủi ro dữ liệu sai, revert hoặc read-only reentrancy. Low-level call trả (success,returndata); kiểm tra kết quả, giới hạn quyền và không delegatecall tới code không đáng tin.",
+        "en": "`call`: executes the target's code using the target's storage; at the target, `msg.sender` is the calling contract, and `msg.value` may be passed. Risks include callbacks/reentrancy; check the returned success flag. `delegatecall`: executes target code in the calling contract's context/storage/address and preserves the original call's `msg.sender` and `msg.value`. It is used by proxies but risks malicious code execution and storage collisions. `staticcall`: executes code in the target's context but prohibits state changes and logs; it cannot transfer value. It is suitable for reads but can still return incorrect data, revert or participate in read-only reentrancy. Low-level calls return `(success, returndata)`. Check results, restrict permissions and never delegatecall untrusted code."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q31",
+      "number": 31,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Một Smart Contract sử dụng vòng lặp duyệt toàn bộ danh sách người dùng để trả thưởng. Phân tích nguy cơ vượt Gas Limit và đề xuất phương án thiết kế thay thế.",
+        "en": "A smart contract uses a loop over the entire user list to distribute rewards. Analyze the risk of exceeding the Gas Limit and propose an alternative design."
+      },
+      "model_answer": {
+        "vi": "Vòng lặp qua N người có chi phí O(N); khi N lớn, gas cần có thể vượt block gas limit, khiến hàm trả thưởng không thể hoàn tất. Một người nhận revert cũng có thể làm hỏng toàn bộ batch. Giải pháp ưu tiên pull-over-push: lưu reward entitlement, mỗi user gọi claimReward() riêng; checks quyền/số chưa nhận, effects đánh dấu đã nhận, interactions chuyển token. Có thể xử lý batch giới hạn kích thước và lưu cursor, hoặc Merkle root cho phân phối lớn (người dùng claim bằng proof). Kiểm thử dữ liệu lớn, không trả trùng, đủ quỹ, dùng SafeERC20/nonReentrant.",
+        "en": "A loop over `N` users has `O(N)` cost. When `N` is large, the gas requirement may exceed the block gas limit, making the reward function impossible to complete. One recipient's revert may also break the entire batch. Prefer pull-over-push: record each user's reward entitlement and let each user call `claimReward()` separately. Checks verify eligibility and the unclaimed amount; effects mark the reward as claimed; interactions transfer the token. Other options include bounded batches with a cursor or a Merkle root for large distributions, allowing users to claim with proofs. Test large datasets, prevent duplicate claims, ensure sufficient funds and use SafeERC20/nonReentrant where appropriate."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q32",
+      "number": 32,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Một người dùng đã approve 1.000 token cho DEX. Hãy phân tích rủi ro khi DEX bị tấn công, cơ chế allowance và các biện pháp giới hạn thiệt hại.",
+        "en": "A user has approved 1,000 tokens to a DEX. Analyze the risks if the DEX is attacked, explain allowance and propose ways to limit losses."
+      },
+      "model_answer": {
+        "vi": "Approval 1.000 không chuyển tiền ngay mà cho spender quyền gọi transferFrom trong giới hạn allowance còn lại và balance. Nếu DEX/spender bị chiếm quyền hoặc logic bị khai thác, số token có thể bị lấy tối đa min(balance, allowance còn lại); nếu allowance vẫn tồn tại, token nạp sau cũng có thể chịu rủi ro. Ví dụ đã swap 300 thì quyền thường còn 700. Giảm thiệt hại bằng approve vừa đủ cho mỗi lần, tránh vô hạn, kiểm tra địa chỉ router, revoke khi không dùng, theo dõi Approval/Transfer; nếu nghi sự cố, dùng công cụ tin cậy để thu hồi quyền. Revoke chỉ có tác dụng khi được xác nhận, không hoàn lại giao dịch đã mất.",
+        "en": "An approval of 1,000 tokens does not transfer funds immediately. It lets the spender call `transferFrom` up to the remaining allowance and the owner's balance. If the DEX/spender is compromised or its logic is exploited, the maximum amount that can be taken is `min(balance, remaining allowance)`. If the allowance remains active, tokens deposited later may also be at risk. For example, after swapping 300 tokens, the allowance commonly has 700 remaining. Limit losses by approving only what is needed for each operation, avoiding unlimited approvals, checking the router address, revoking unused permissions and monitoring Approval/Transfer events. If an incident is suspected, use a trusted tool to revoke the allowance. A revoke only takes effect once confirmed; it cannot reverse assets already lost."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q33",
+      "number": 33,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Phân tích approve race condition khi thay đổi allowance từ 100 lên 200 token. Mô tả tình huống front-running và cách giảm thiểu rủi ro.",
+        "en": "Analyze the ERC-20 approve race condition when changing an allowance from 100 to 200 tokens. Describe the front-running scenario and ways to reduce the risk."
+      },
+      "model_answer": {
+        "vi": "ERC-20 approve đặt lại allowance, không cộng/trừ. Nếu spender thấy owner đang đổi từ 100 lên 200, spender có thể dùng 100 trước khi giao dịch approve được xác nhận, sau đó quyền được đặt thành 200 và có thể dùng tiếp; tổng có thể lên 300 nếu đủ balance. Giảm rủi ro bằng đặt allowance=0, chờ xác nhận, kiểm tra số đã chi rồi cấp mới theo nhu cầu; dùng hàm tăng/giảm allowance nếu token hỗ trợ, hoặc cấp quyền đúng một giao dịch. Không thể thu hồi hồi tố quyền đã bị sử dụng trước đó; approve zero-first chỉ giảm race nếu kiểm tra kết quả trung gian.",
+        "en": "ERC-20 `approve` sets an allowance; it does not add to or subtract from the old value. If a spender sees the owner changing the allowance from 100 to 200, the spender may use the old 100 before the approval transaction is confirmed. The new allowance is then set to 200 and can be spent as well, potentially allowing a total of 300 tokens to be spent if the owner has enough balance. Reduce the risk by setting the allowance to zero, waiting for confirmation, checking the amount already spent and then granting the new allowance. Alternatively, use supported increase/decrease allowance functions or approve only for a single operation. A previously used allowance cannot be revoked retroactively; zero-first approval reduces the race only when the intermediate result is checked."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q34",
+      "number": 34,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Trình bày quy trình hoạt động của EIP-2612 Permit. Giải thích vai trò của chữ ký EIP-712, nonce, deadline, chainId và verifying contract.",
+        "en": "Describe the EIP-2612 Permit process. Explain the roles of the EIP-712 signature, nonce, deadline, `chainId` and verifying contract."
+      },
+      "model_answer": {
+        "vi": "Owner ký typed data EIP-712 gồm owner, spender, value, nonce, deadline. Domain separator gắn name/version, chainId và verifyingContract để phân biệt chain/hợp đồng. Relayer hoặc DEX gửi permit(owner,spender,value,deadline,v,r,s), contract kiểm tra deadline, nonce hiện tại, chữ ký của owner và domain; thành công đặt allowance, tăng nonce, phát Approval. Nonce chống dùng lại chữ ký; deadline giới hạn thời gian; chainId và verifyingContract chống replay qua domain khác. Sau permit, spender dùng transferFrom. Người ký không cần trả gas cho chữ ký off-chain, nhưng giao dịch permit on-chain vẫn tốn gas do người gửi trả.",
+        "en": "The owner signs EIP-712 typed data containing `owner`, `spender`, `value`, `nonce` and `deadline`. The domain separator includes name/version, `chainId` and `verifyingContract` to distinguish chains and contracts. A relayer or DEX submits `permit(owner,spender,value,deadline,v,r,s)`. The contract checks the deadline, current nonce, owner's signature and domain. If valid, it sets the allowance, increments the nonce and emits Approval. The nonce prevents signature reuse; the deadline limits validity; `chainId` and `verifyingContract` prevent replay in another domain. After permit, the spender can use `transferFrom`. The signer does not pay gas for the off-chain signature, but the on-chain permit transaction still costs gas, paid by its sender."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q35",
+      "number": 35,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Một NFT được gửi bằng transferFrom() đến hợp đồng không hỗ trợ nhận NFT. Phân tích rủi ro và giải thích cách safeTransferFrom() kết hợp onERC721Received() để xử lý.",
+        "en": "An NFT is sent with `transferFrom()` to a contract that does not support receiving NFTs. Analyze the risk and explain how `safeTransferFrom()` and `onERC721Received()` handle it."
+      },
+      "model_answer": {
+        "vi": "transferFrom có thể chuyển NFT tới contract không có chức năng tiếp nhận/rút NFT; ownership đã đổi nhưng NFT có thể mắc kẹt. safeTransferFrom kiểm tra nếu địa chỉ nhận có code thì gọi onERC721Received và yêu cầu trả selector chuẩn; nếu không trả đúng hoặc revert, giao dịch bị hoàn tác và owner vẫn giữ NFT. Ví dụ gửi chứng chỉ ID 5 đến contract không hỗ trợ ERC-721 Receiver: transferFrom có thể thành công, safeTransferFrom phải revert. Kiểm tra người nhận và bảo vệ callback bằng CEI/guard khi cần. Không coi safeTransferFrom là bảo đảm contract nhận luôn đáng tin.",
+        "en": "`transferFrom` can send an NFT to a contract that has no function to receive or release NFTs. Ownership changes, but the NFT may become trapped. `safeTransferFrom` checks whether the recipient address contains code. If it does, the token contract calls `onERC721Received` and requires the standard selector. If the receiver does not return the correct value or reverts, the transaction is rolled back and the sender remains the owner. For example, sending certificate ID 5 to a contract that does not support the ERC-721 Receiver interface may succeed with `transferFrom`, but should revert with `safeTransferFrom`. Verify the recipient and protect callbacks with CEI/guards where needed. `safeTransferFrom` does not guarantee that the receiving contract is trustworthy."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q36",
+      "number": 36,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Thiết kế hệ thống chứng chỉ sinh viên dưới dạng NFT không chuyển nhượng. Lựa chọn chuẩn phù hợp, mô tả quyền mint, cơ chế khóa token và lưu trữ metadata.",
+        "en": "Design a non-transferable student-certificate NFT system. Choose a suitable standard and describe minting permissions, token locking and metadata storage."
+      },
+      "model_answer": {
+        "vi": "Dùng ERC-721 kết hợp EIP-5192 (Minimal Soulbound NFT). Trường nắm MINTER_ROLE; mỗi chứng chỉ có tokenId duy nhất, owner là địa chỉ sinh viên; kiểm tra hồ sơ trước mint, ngăn cấp trùng mã chứng chỉ. locked(tokenId)=true; chặn mọi chuyển từ địa chỉ khác zero sang địa chỉ khác zero, cho phép mint và burn/revoke theo chính sách. Metadata chứa mã chứng chỉ, đơn vị cấp, ngày/loại chứng nhận, hash tài liệu; không đưa điểm/ngày sinh hoặc dữ liệu nhạy cảm thô lên chain. tokenURI có thể là JSON on-chain hoặc IPFS được pin; lưu dữ liệu riêng off-chain, xác minh hash. Hàm issue, verify, revoke; event phát hành/thu hồi. Có cơ chế thu hồi và cấp lại sau xác minh danh tính khi mất ví, không cho mua bán chứng chỉ.",
+        "en": "Use ERC-721 with EIP-5192 (Minimal Soulbound NFT). The university holds `MINTER_ROLE`. Each certificate has a unique token ID, and the student wallet is the owner. Verify student records before minting and prevent duplicate certificate IDs. Set `locked(tokenId) = true` and block transfers from any non-zero address to another non-zero address; allow minting and burning/revocation according to policy. Metadata may contain a certificate ID, issuing institution, date/type of certificate and document hash. Do not put raw grades, dates of birth or other sensitive data on-chain. `tokenURI` can return on-chain JSON or pinned IPFS content; keep private data off-chain and verify its hash. Provide `issue`, `verify` and `revoke` functions and issuance/revocation events. Include a process for revocation and reissuance after identity verification if a wallet is lost; certificates must not be tradeable."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q37",
+      "number": 37,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Một trò chơi Blockchain có 1.000 loại vật phẩm, mỗi loại có số lượng khác nhau. Hãy đề xuất kiến trúc token, giải thích cách mint, chuyển theo lô và quản lý quyền sở hữu.",
+        "en": "A blockchain game has 1,000 item types, each with a different quantity. Propose a token architecture and explain minting, batch transfers and ownership management."
+      },
+      "model_answer": {
+        "vi": "Dùng ERC-1155, mỗi item loại i∈[1,1000] có một id và số lượng, quản lý balanceOf(owner,id). Vật phẩm độc bản đặt supply 1; đồng nhất mint nhiều đơn vị cùng id. MINTER_ROLE gọi mint/mintBatch(to,ids,amounts,data) theo quy tắc game, giới hạn supply nếu có. Người chơi dùng safeTransferFrom hoặc safeBatchTransferFrom(from,to,ids,amounts,data), kiểm tra owner/operator và số dư; setApprovalForAll cấp quyền operator. Metadata uri(id) mô tả loại vật phẩm. ERC-1155 tiết kiệm triển khai và batch so với nhiều contract; kiểm tra độ dài mảng, receiver callback và quyền mint, tránh cấp approval quá rộng.",
+        "en": "Use ERC-1155. Each item type `i ∈ [1,1000]` has an ID and quantity, managed through `balanceOf(owner,id)`. A unique item can have a supply of 1; a fungible item type can be minted in multiple units under the same ID. `MINTER_ROLE` calls `mint`/`mintBatch(to,ids,amounts,data)` according to game rules and any supply limits. Players use `safeTransferFrom` or `safeBatchTransferFrom(from,to,ids,amounts,data)`, with checks for owner/operator permission and balance. `setApprovalForAll` grants operator permission. `uri(id)` provides metadata for each item type. ERC-1155 reduces deployment overhead and supports batches compared with many separate contracts. Validate array lengths, receiver callbacks and minting permissions; avoid excessively broad approvals."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q38",
+      "number": 38,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Phân tích cơ chế Proxy Upgradeability dựa trên delegatecall(). Giải thích vai trò của proxy, implementation, storage layout và initializer.",
+        "en": "Analyze proxy upgradeability based on `delegatecall()`. Explain the roles of the proxy, implementation, storage layout and initializer."
+      },
+      "model_answer": {
+        "vi": "Proxy có địa chỉ cố định, giữ storage và chuyển lời gọi tới implementation bằng delegatecall. Implementation chứa logic; chạy trong context proxy, ghi state của proxy, giữ msg.sender/msg.value. Khi upgrade, admin thay địa chỉ implementation, người dùng vẫn tương tác cùng proxy và dữ liệu giữ nguyên nếu layout tương thích. Constructor của implementation không khởi tạo proxy; cần initialize() chỉ một lần, bảo vệ initializer. Dùng chuẩn slot proxy (ví dụ EIP-1967) để tránh xung đột, hạn chế quyền upgrade bằng multisig/timelock; validate storage layout và test trước khi thay code. Rủi ro: upgrade độc hại, uninitialized proxy và storage collision.",
+        "en": "A proxy has a fixed address, holds storage and forwards calls to an implementation through `delegatecall`. The implementation contains the logic. When executed through the proxy, it runs in the proxy's context, writes to the proxy's state and preserves `msg.sender`/`msg.value`. During an upgrade, the admin changes the implementation address; users continue interacting with the same proxy and data remains if the storage layout is compatible. The implementation constructor does not initialize proxy storage, so use a one-time, protected `initialize()` function. Use a standard proxy storage slot (for example, EIP-1967) to avoid collisions. Restrict upgrade permissions through multisig/timelock, validate the storage layout and test before changing code. Risks include malicious upgrades, an uninitialized proxy and storage collisions."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q39",
+      "number": 39,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Một hợp đồng proxy được nâng cấp nhưng phiên bản implementation mới thay đổi thứ tự các biến storage. Phân tích hậu quả và đề xuất quy trình nâng cấp an toàn.",
+        "en": "A proxy is upgraded, but the new implementation changes the order of storage variables. Analyze the consequences and propose a safe upgrade procedure."
+      },
+      "model_answer": {
+        "vi": "Delegatecall đọc storage theo slot đã biên dịch trong implementation. Ví dụ V1 có owner ở slot 0, totalSupply ở slot 1; V2 đảo vị trí khiến code đọc totalSupply thành owner hoặc ngược lại, gây sai số dư, mất quyền hay hỏng state. Không đổi thứ tự/kiểu biến đã tồn tại, thêm biến cuối layout phù hợp hoặc dùng namespaced storage; chú ý cả kế thừa. Quy trình: lưu layout V1, so sánh layout V2 bằng công cụ kiểm tra, viết test upgrade trên bản sao state, kiểm tra invariant/quyền/số dư, review/audit, multisig/timelock, upgrade và xác minh state sau đó. Reinitializer chỉ cho phần state mới nếu cần; không chạy lại initialize cũ. Rollback logic không đảm bảo khôi phục state đã bị ghi sai.",
+        "en": "`delegatecall` reads storage according to the slots compiled into the implementation. For example, V1 may store `owner` in slot 0 and `totalSupply` in slot 1. If V2 reverses their order, its code may read `totalSupply` as `owner` or vice versa, corrupting balances, permissions or other state. Do not change the order or type of existing variables. Add compatible variables at the end of the layout or use namespaced storage; consider inheritance as well. Safe procedure: save the V1 layout, compare V2 with a storage-layout tool, test the upgrade on a copy of the state, verify invariants/permissions/balances, conduct review/audit, use multisig/timelock, upgrade and verify state afterward. Use a reinitializer only for new state if required; do not rerun the old initializer. Rolling back the logic does not guarantee recovery of state that has already been corrupted."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q40",
+      "number": 40,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Một ERC-4626 Vault có 1.000 USDC và 1.000 shares. Sau khi tạo lợi nhuận, tổng tài sản tăng lên 1.200 USDC. Hãy tính giá trị mỗi share, giá trị 100 shares và giải thích sự khác nhau giữa withdraw() và redeem(). Bỏ qua phí và làm tròn.",
+        "en": "An ERC-4626 Vault has 1,000 USDC and 1,000 shares. After earning a profit, total assets increase to 1,200 USDC. Calculate the value of each share and 100 shares, and explain the difference between `withdraw()` and `redeem()`. Ignore fees and rounding."
+      },
+      "model_answer": {
+        "vi": "Ban đầu totalAssets=1.000 USDC, totalShares=1.000, mỗi share=1 USDC. Sau lợi nhuận: price=1.200/1.000=1,2 USDC/share. 100 shares=100×1,2=120 USDC. redeem(100,receiver,owner) burn đúng 100 shares và trả 120 USDC. withdraw(120,receiver,owner) yêu cầu nhận đúng 120 USDC và burn 120/1,2=100 shares. Nếu withdraw(100 USDC) thì cần 83,333… shares khi bỏ qua làm tròn. Withdraw cố định assets, redeem cố định shares. Trong triển khai thực tế phải áp dụng rounding/fee theo chuẩn và kiểm tra thanh khoản.",
+        "en": "Initially, `totalAssets = 1,000 USDC` and `totalShares = 1,000`, so each share is worth 1 USDC. After the profit, `share price = 1,200/1,000 = 1.2 USDC/share`. Therefore, 100 shares are worth `100 × 1.2 = 120 USDC`. `redeem(100,receiver,owner)` burns exactly 100 shares and returns 120 USDC. `withdraw(120,receiver,owner)` requests exactly 120 USDC and burns `120/1.2 = 100` shares. A withdrawal of 100 USDC would require approximately 83.333 shares, ignoring rounding. `withdraw` fixes the asset amount; `redeem` fixes the share amount. A real implementation must apply the standard's rounding/fee rules and check liquidity."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q41",
+      "number": 41,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Phân tích rủi ro inflation attack hoặc donation attack đối với ERC-4626 Vault khi tổng tài sản và tổng shares còn rất nhỏ. Đề xuất biện pháp phòng tránh.",
+        "en": "Analyze inflation/donation attacks against an ERC-4626 Vault when total assets and total shares are very small. Propose preventive measures."
+      },
+      "model_answer": {
+        "vi": "Khi vault mới có rất ít assets/shares, công thức chuyển đổi shares≈floor(assetsIn×totalShares/totalAssets) nhạy với việc tài sản được gửi trực tiếp vào vault mà không mint shares. Donation làm tăng mẫu số/giá share; người gửi sau có thể nhận rất ít hoặc 0 shares do làm tròn, trong khi người đang giữ shares hưởng phần tài sản tăng. Rủi ro tập trung ở vault mới và deposit nhỏ. Phòng bằng virtual assets/virtual shares với decimals offset (OZ), seed liquidity an toàn, yêu cầu minSharesOut hoặc revert khi shares=0, kiểm tra preview và giới hạn slippage, kiểm thử deposit đầu tiên/donation/làm tròn. Không giả định direct transfer luôn có thể bị chặn.",
+        "en": "When a vault is new and has very few assets/shares, the conversion formula `shares ≈ floor(assetsIn × totalShares/totalAssets)` is sensitive to direct asset transfers that do not mint shares. A donation increases the denominator/share price. A later depositor may receive very few or zero shares due to rounding, while the existing shareholder benefits from the increase in assets. This risk is concentrated in new vaults and small deposits. Mitigations include virtual assets/virtual shares with a decimals offset (as in OpenZeppelin), safe seed liquidity, a `minSharesOut` requirement or reverting if shares equal zero, preview checks and slippage limits, and tests for first deposits/donations/rounding. Do not assume direct transfers can always be blocked."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q42",
+      "number": 42,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Cho một hàm withdraw() chuyển ETH bằng call() trước khi cập nhật balances[msg.sender]. Hãy chỉ ra lỗ hổng, mô tả luồng tấn công reentrancy và viết lại hàm theo nguyên tắc CEI.",
+        "en": "A `withdraw()` function transfers ETH using `call()` before updating `balances[msg.sender]`. Identify the vulnerability, describe the reentrancy attack flow and rewrite the function using CEI."
+      },
+      "model_answer": {
+        "vi": "Lỗ hổng: withdraw gọi bên nhận khi balances[msg.sender] chưa giảm; nếu receiver là contract, callback có thể tái nhập và thấy số dư cũ, gây rút nhiều lần. Sửa theo CEI: kiểm tra balance, đặt về 0, sau đó chuyển tiền, kiểm tra kết quả. Ví dụ (giả định contract kế thừa OpenZeppelin ReentrancyGuard và có mapping balances):\n\n```solidity\nfunction withdraw() external nonReentrant {\n    uint256 bal = balances[msg.sender];\n    require(bal > 0, \"No balance\");\n    balances[msg.sender] = 0;\n    (bool ok, ) = msg.sender.call{value: bal}(\"\");\n    require(ok, \"Transfer failed\");\n}\n```\n\nNếu call lỗi, require revert và khôi phục số dư; guard chặn tái nhập. Test hợp đồng nhận có callback: không thể rút quá số dư đã gửi; test thành công bình thường và lỗi chuyển tiền. Đây là đoạn hàm minh họa theo slide 8, không phải contract độc lập.",
+        "en": "The vulnerability is that `withdraw` calls the recipient before reducing `balances[msg.sender]`. If the recipient is a contract, its callback can re-enter and observe the old balance, allowing repeated withdrawals. Apply CEI: check the balance, set it to zero, then transfer the ETH and check the result. Example (assuming the contract inherits OpenZeppelin `ReentrancyGuard` and has a `balances` mapping):\n\n```solidity\nfunction withdraw() external nonReentrant {\n    uint256 bal = balances[msg.sender];\n    require(bal > 0, \"No balance\");\n    balances[msg.sender] = 0;\n    (bool ok, ) = msg.sender.call{value: bal}(\"\");\n    require(ok, \"Transfer failed\");\n}\n```\n\nIf `call` fails, `require` reverts and restores the balance; the guard blocks reentrancy. Test a receiving contract with a callback: it must not withdraw more than its recorded balance. Also test ordinary successful withdrawals and failed transfers. This is an illustrative function based on Session 8 slides, not a standalone contract."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": {
+        "vi": "Code minh họa chưa được biên dịch hoặc kiểm thử.",
+        "en": "Illustrative code has not been compiled or tested."
+      }
+    },
+    {
+      "id": "W-Q43",
+      "number": 43,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Một hợp đồng sử dụng require(tx.origin == owner) để bảo vệ hàm chuyển tiền. Hãy phân tích cách hợp đồng trung gian độc hại có thể lợi dụng điều kiện này và đề xuất cách sửa.",
+        "en": "A contract uses `require(tx.origin == owner)` to protect a fund-transfer function. Explain how a malicious intermediary contract could exploit this condition and propose a fix."
+      },
+      "model_answer": {
+        "vi": "Trong một transaction do owner khởi tạo, tx.origin luôn là owner dù lời gọi tới contract đích được thực hiện qua contract trung gian. Nếu owner tương tác với hợp đồng độc hại, nó có thể gọi hàm chuyển tiền; require(tx.origin==owner) vẫn thỏa, mặc dù caller thực tế không được phép. Sửa require(msg.sender==owner) hoặc onlyOwner/role phù hợp, vì msg.sender là caller trực tiếp. Với multisig/smart account, cấp quyền đúng địa chỉ contract quản trị, không cố ép tx.origin. Kiểm thử một contract trung gian không có quyền: gọi phải revert.",
+        "en": "In a transaction initiated by the owner, `tx.origin` remains the owner even when the call to the target contract passes through an intermediary contract. If the owner interacts with a malicious contract, that contract can call the fund-transfer function; `require(tx.origin == owner)` still passes even though the immediate caller is unauthorized. Replace it with `require(msg.sender == owner)` or a suitable `onlyOwner`/role check, because `msg.sender` is the immediate caller. For multisigs/smart accounts, authorize the correct governance contract address rather than forcing `tx.origin`. Test that an unauthorized intermediary contract's call reverts."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q44",
+      "number": 44,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Thiết kế bộ kiểm thử bảo mật cho EtherBank, bao gồm unit test, fuzz test và invariant test. Xác định ít nhất ba thuộc tính an toàn cần kiểm tra.",
+        "en": "Design a security test suite for EtherBank that includes unit tests, fuzz tests and invariant tests. Identify at least three safety properties to check."
+      },
+      "model_answer": {
+        "vi": "Unit tests: deposit tăng balance đúng; withdraw hợp lệ trả đúng ETH và giảm balance; rút quá số dư/không có balance revert; người không phải owner không đổi owner; receiver cố tái nhập không rút quá quyền; transfer thất bại khôi phục state. Fuzz tests: thay đổi số tiền, signer, thứ tự deposit/withdraw, đầu vào biên; đối chiếu với mô hình sổ cái. Invariant tests: chạy chuỗi thao tác ngẫu nhiên, kiểm tra sau mỗi bước: (1) tổng nghĩa vụ balances ≤ ETH thực tế (bằng nhau trong lab không có ETH gửi cưỡng bức); (2) số tiền rút lũy kế của mỗi người không vượt số tiền gửi lũy kế; (3) quyền owner chỉ đổi theo hàm có phân quyền; (4) tổng số dư không âm và không tạo quyền rút mới trái phép. Chạy Slither, test vá CEI/nonReentrant; chỉ thử trên local/testnet được phép.",
+        "en": "Unit tests: deposits increase balances correctly; valid withdrawals return the right ETH and reduce balances; withdrawing more than the balance or withdrawing with no balance reverts; non-owners cannot change the owner; a receiver attempting reentrancy cannot withdraw beyond its entitlement; failed transfers restore state. Fuzz tests: vary amounts, signers, deposit/withdraw order and boundary inputs, then compare the contract with a ledger model. Invariant tests run randomized call sequences and check after each step: (1) total `balances` liabilities are no greater than the contract's actual ETH (equal in the lab model without forced ETH transfers); (2) each user's cumulative withdrawals do not exceed cumulative deposits; (3) ownership changes only through an authorized function; (4) balances are non-negative and no unauthorized withdrawal entitlement is created. Run Slither and test the CEI/nonReentrant patch. Test only on an authorized local network or testnet."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q45",
+      "number": 45,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Một giao thức cho vay sử dụng giá spot từ một AMM có thanh khoản thấp. Phân tích cách flash loan có thể được sử dụng để thao túng giá và đề xuất cơ chế oracle an toàn hơn.",
+        "en": "(Advanced – DeFi) A lending protocol uses the spot price from a low-liquidity AMM. Explain how a flash loan could manipulate the price and propose a safer oracle design."
+      },
+      "model_answer": {
+        "vi": "AMM thanh khoản thấp có giá spot=y/x rất nhạy với biến động dự trữ. Nếu lending dùng duy nhất giá đó, vốn vay flash loan có thể làm giá tài sản thế chấp sai lệch tạm thời, dẫn tới hạn mức vay quá cao hoặc thanh lý sai trước khi giá trở lại bình thường. Flash loan làm rủi ro trầm trọng vì vốn lớn chỉ cần tồn tại trong một transaction; bản thân flash loan không phải lỗ hổng. Giải pháp: oracle độc lập đa nguồn như Chainlink, TWAP cửa sổ đủ dài, kiểm tra độ mới/decimals/độ lệch giá, thanh khoản tối thiểu và circuit breaker; giới hạn LTV và borrow cap thận trọng. Khi dữ liệu bất thường, dừng borrow/liquidation nhạy cảm theo quy tắc an toàn. Không dùng giá spot một pool nhỏ để xác định quyền vay.",
+        "en": "In a low-liquidity AMM, the spot price `y/x` is highly sensitive to reserve changes. If a lending protocol relies only on this price, flash-loan capital can temporarily distort the collateral price, causing an excessive borrowing limit or incorrect liquidation before the price returns to normal. A flash loan intensifies the risk because large capital needs to exist only within one transaction; the flash loan itself is not a vulnerability. Mitigations include an independent multi-source oracle such as Chainlink, a sufficiently long TWAP window, freshness/decimals/deviation checks, minimum-liquidity requirements and circuit breakers. Set conservative LTV and borrow caps. When data is abnormal, pause sensitive borrowing/liquidation operations under defined safety rules. Do not use the spot price of a small pool to determine borrowing power."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q46",
+      "number": 46,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Một người dùng cung cấp thanh khoản cho pool ETH/USDC. Khi giá ETH tăng mạnh, hãy giải thích cơ chế tái cân bằng của AMM và phân tích nguyên nhân gây impermanent loss.",
+        "en": "A user provides liquidity to an ETH/USDC pool. When ETH's price rises sharply, explain how the AMM rebalances and analyze the cause of impermanent loss."
+      },
+      "model_answer": {
+        "vi": "AMM 50/50 x·y=k định giá ETH bằng y/x. Khi ETH tăng giá ngoài thị trường, arbitrageur mua ETH trong pool để đưa giá pool về tương quan mới: x ETH giảm, y USDC tăng. LP nắm ít ETH hơn so với HODL nên không hưởng toàn bộ mức tăng giá. Ví dụ ban đầu 1 ETH=1.000 USDC và 1.000 USDC, giá ETH tăng 4 lần. Bỏ qua phí, pool cân bằng với 0,5 ETH và 2.000 USDC, giá trị 4.000 USD; HODL=5.000 USD. IL=(4.000−5.000)/5.000=−20%; công thức IL=2√r/(1+r)−1. IL là mức kém hơn HODL, không nhất thiết lỗ tuyệt đối; phí swap có thể bù, nếu giá quay về ban đầu IL theo mô hình giảm về 0.",
+        "en": "A 50/50 AMM uses `x·y=k` and prices ETH as `y/x`. When ETH rises in the external market, arbitrageurs buy ETH from the pool to bring its price into line with the new market price: the ETH reserve `x` decreases and the USDC reserve `y` increases. The LP holds less ETH than under HODL and therefore does not capture the full price increase. Example: initially 1 ETH = 1,000 USDC and the LP holds 1 ETH plus 1,000 USDC. If ETH rises fourfold, the pool rebalances, ignoring fees, to 0.5 ETH and 2,000 USDC, worth $4,000; HODL is worth $5,000. `IL = (4,000−5,000)/5,000 = −20%`; equivalently, `IL = 2√r/(1+r)−1`. IL means underperformance relative to HODL, not necessarily an absolute loss. Swap fees may offset it; if the price returns to its initial level, IL under this model returns to zero."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q47",
+      "number": 47,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Phân tích một kịch bản sandwich attack trên DEX. Giải thích vai trò của slippage, thứ tự giao dịch và các biện pháp bảo vệ người dùng.",
+        "en": "Analyze a sandwich attack on a DEX. Explain the roles of slippage, transaction ordering and user-protection measures."
+      },
+      "model_answer": {
+        "vi": "Sandwich attack là dạng MEV dựa trên thứ tự giao dịch: một giao dịch được đặt trước lệnh swap nạn nhân làm giá trở nên bất lợi, và giao dịch sau lệnh nạn nhân tận dụng chênh lệch giá. Slippage tolerance quá rộng và pool ít thanh khoản làm người dùng dễ nhận ít token hơn dự kiến. Nếu kết quả thấp hơn amountOutMin, giao dịch nạn nhân nên revert. Phòng bằng slippage/deadline hợp lý, chọn thanh khoản đủ sâu, private/protected transaction submission hoặc cơ chế batch auction, kiểm tra quote và price impact. Slippage quá thấp cũng có thể khiến giao dịch thất bại khi thị trường biến động bình thường. MEV không đồng nghĩa mọi arbitrage đều là tấn công.",
+        "en": "A sandwich attack is an MEV strategy based on transaction ordering: an attacker places a transaction before the victim's swap to move the price against the victim, then places another after the victim's transaction to capture the price difference. A wide slippage tolerance and a low-liquidity pool make the user more likely to receive fewer tokens than expected. If the result is below `amountOutMin`, the victim's transaction should revert. Mitigations include reasonable slippage/deadline settings, choosing sufficiently deep liquidity, private/protected transaction submission or batch auctions, and checking quotes and price impact. Slippage set too low may also cause failure during normal market volatility. MEV does not mean that every arbitrage is an attack."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q48",
+      "number": 48,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Thiết kế DApp phát hành ERC-20 và NFT chứng nhận. Mô tả quy trình từ kết nối ví, đọc dữ liệu, ký giao dịch, gửi RPC đến kiểm tra transaction receipt và cập nhật giao diện.",
+        "en": "Design a DApp that issues ERC-20 tokens and certificate NFTs. Describe the process from wallet connection and data reading through transaction signing, RPC submission, receipt verification and UI update."
+      },
+      "model_answer": {
+        "vi": "Frontend dùng ABI/address của ERC-20 và NFT chứng nhận (ERC-721/SBT nếu cần). Kết nối wallet qua EIP-1193/wagmi, lấy account và xác minh chain ID. Read balanceOf, totalSupply, ownerOf/tokenURI qua publicClient.readContract/eth_call. Với issue/mint, kiểm tra input/role, simulateContract, tạo request rồi wallet ký và gửi writeContract qua RPC; không đưa private key lên frontend. Nhận hash, hiển thị pending; chờ receipt, nếu success đọc lại state và event Transfer/Issued, cập nhật UI; nếu revert hiển thị lỗi, không cộng số dư. Event/indexer hỗ trợ tra lịch sử; giới hạn quyền mint, bảo vệ metadata riêng tư và kiểm tra đúng contract/network.",
+        "en": "The frontend uses the ABI/address of the ERC-20 and certificate NFT (ERC-721/SBT if required). Connect the wallet through EIP-1193/wagmi, obtain the account and verify the Chain ID. Read `balanceOf`, `totalSupply`, `ownerOf` and `tokenURI` through `publicClient.readContract`/`eth_call`. For issue/mint, validate input and role permissions, call `simulateContract`, prepare the request and let the wallet sign and submit `writeContract` through RPC. Never put a private key in the frontend. Receive the transaction hash and display a pending status; wait for the receipt. If successful, read state again and process `Transfer`/`Issued` events to update the UI. If reverted, display the error and do not increase the displayed balance. Events/indexers support history queries. Restrict mint permissions, protect private metadata and verify the correct contract/network."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q49",
+      "number": 49,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "Phân tích quy trình thực hiện UserOperation trong ERC-4337. Giải thích vai trò của Smart Account, Bundler, EntryPoint và Paymaster; so sánh với giao dịch EOA truyền thống.",
+        "en": "Analyze a UserOperation flow in ERC-4337. Explain the roles of Smart Account, Bundler, EntryPoint and Paymaster, and compare it with a traditional EOA transaction."
+      },
+      "model_answer": {
+        "vi": "ERC-4337 dùng Smart Account thực hiện logic xác thực và hành động tùy chỉnh. Người dùng tạo/ký UserOperation chứa sender, nonce, callData, gas, chữ ký và thông tin paymaster nếu có. Bundler thu thập, mô phỏng/kiểm tra rồi gửi transaction gọi EntryPoint.handleOps. EntryPoint điều phối validateUserOp, xác minh paymaster nếu có, thực thi account call, tính phí và hoàn trả bundler. Paymaster có thể tài trợ gas hoặc tính phí theo chính sách; không phải mọi UserOperation đều gasless. EOA truyền thống ký transaction trực tiếp, nonce và chữ ký theo giao thức, thường tự trả native gas; smart account có thể batch, recovery, session key, tài trợ gas tùy code. Rủi ro validation, module/upgrade, paymaster/bundler; cần chống replay và kiểm tra quyền.",
+        "en": "ERC-4337 uses a Smart Account to implement custom validation and execution logic. The user creates/signs a UserOperation containing `sender`, `nonce`, `callData`, gas parameters, signature and optional paymaster information. A Bundler collects and simulates/checks UserOperations, then submits a transaction calling `EntryPoint.handleOps`. EntryPoint coordinates `validateUserOp`, verifies the Paymaster if present, executes the account call, calculates fees and compensates the bundler. A Paymaster may sponsor gas or charge according to its policy; not every UserOperation is gasless. A traditional EOA signs a transaction directly, uses protocol nonce/signature rules and usually pays native gas itself. A Smart Account can support batching, recovery, session keys and gas sponsorship depending on its code. Risks include validation logic, modules/upgrades and bundler/paymaster dependencies; prevent replay and verify permissions."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q50",
+      "number": 50,
+      "type": "written",
+      "category": "application",
+      "question": {
+        "vi": "So sánh Optimistic Rollup và ZK Rollup về xác minh trạng thái, fraud proof hoặc validity proof, thời gian rút tài sản, Data Availability và các rủi ro bảo mật.",
+        "en": "Compare Optimistic Rollups and ZK Rollups in terms of state verification, fraud/validity proofs, withdrawal time, Data Availability and security risks."
+      },
+      "model_answer": {
+        "vi": "Optimistic Rollup xử lý ngoài L1, đăng batch/state commitment, giả định hợp lệ và cho challenge bằng fraud proof; rút qua canonical bridge thường chờ khoảng 7 ngày. ZK Rollup đăng validity proof chứng minh state transition đúng, L1 xác minh; rút thường nhanh hơn sau proof nhưng prover phức tạp/tốn tài nguyên. Cả hai cần Data Availability để bên khác tái dựng và kiểm tra state; state root riêng lẻ không đủ. Rủi ro chung: sequencer tập trung/censorship, bridge, quyền upgrade và DA. Optimistic phụ thuộc cơ chế tranh chấp và có bên theo dõi; ZK phụ thuộc soundness, verifier/circuit và setup nếu có. Fast withdrawal có thể dùng thanh khoản bên thứ ba nhưng không bỏ challenge; Validium lưu DA ngoài L1 nên có giả định khác.",
+        "en": "An Optimistic Rollup processes transactions outside L1, posts batches/state commitments, assumes they are valid and allows challenges through fraud proofs. Withdrawals through the canonical bridge commonly wait about seven days. A ZK Rollup posts a validity proof showing that the state transition is correct, which L1 verifies. Withdrawals are usually faster after proof verification, but the prover is complex and resource-intensive. Both need Data Availability so others can reconstruct and verify the state; a state root alone is insufficient. Shared risks include a centralized sequencer/censorship, bridges, upgrade permissions and DA. Optimistic Rollups depend on the dispute mechanism and active challengers; ZK Rollups depend on soundness, the verifier/circuit and any setup assumptions. Fast withdrawals may use third-party liquidity but do not remove the challenge window. Validium stores DA off L1 and therefore has different trust assumptions."
+      },
+      "answer_format": "markdown",
+      "max_points": null,
+      "rubric": null,
+      "grading_mode": "manual_or_self_assessment",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    }
+  ]
+}

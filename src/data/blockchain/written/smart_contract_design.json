@@ -1,0 +1,1191 @@
+{
+  "schema_version": "1.0.0",
+  "course": "Blockchain",
+  "language_support": [
+    "vi",
+    "en"
+  ],
+  "question_type": "written",
+  "question_count": 12,
+  "category_counts": {
+    "smart_contract_design": 12
+  },
+  "questions": [
+    {
+      "id": "W-Q51",
+      "number": 51,
+      "type": "written",
+      "category": "smart_contract_design",
+      "question": {
+        "vi": "Thiết kế Smart Contract thanh toán ký quỹ (Escrow)\n\nMột sàn thương mại điện tử muốn giữ tiền của người mua cho đến khi hàng hóa được giao thành công. Hãy thiết kế quy trình Smart Contract từ lúc đặt hàng, ký quỹ, xác nhận giao hàng, giải ngân cho người bán đến hoàn tiền hoặc giải quyết tranh chấp.\n\n(Yêu cầu: Xác định các bên tham gia, trạng thái đơn hàng, hàm chính, điều kiện chuyển tiền và xử lý tranh chấp)",
+        "en": "Design an escrow-payment smart contract.\n\nAn e-commerce marketplace wants to hold the buyer's funds until the goods have been successfully delivered. Design the smart-contract process from order creation and escrow funding through delivery confirmation, seller payout, refund or dispute resolution.\n\n**Requirements:** Identify the parties, order states, main functions, payment conditions and dispute-handling process."
+      },
+      "model_answer": {
+        "vi": "**1. Các bên và mục tiêu (0,2đ):** Người mua, người bán, nền tảng/trọng tài, đơn vị giao hàng nếu có. Mục tiêu giữ tiền ký quỹ đến khi giao hàng được xác nhận, bảo vệ hai bên.\n\n**2. Quy trình nghiệp vụ (0,4đ):** Buyer tạo order với seller, stablecoin, giá, deadline và điều kiện giao; approve và fund đủ giá trị → seller giao hàng và nộp hash chứng từ → buyer xác nhận nhận hàng → release cho seller. Nếu giao không đúng hạn/chất lượng, buyer mở dispute; trọng tài kiểm tra chứng từ, quyết định trả seller, hoàn buyer hoặc chia theo thỏa thuận. Nếu quá hạn phản hồi, áp dụng timeout đã thỏa thuận, không tự coi hàng đã giao khi thiếu bằng chứng.\n\n**3. Trạng thái (0,2đ):** Created → Funded → Shipped → Delivered/Confirmed → Released; nhánh Disputed → Released/Refunded/Settled; Created/Funded có thể Cancelled/Refunded theo hạn. Trạng thái cuối không quay lại.\n\n**4. Hàm và điều kiện (0,3đ):** createOrder(seller,amount,deadline); fund(id) chỉ buyer, Created, đúng tiền; markShipped(id,proofHash) chỉ seller, Funded; confirmDelivery(id) chỉ buyer, Shipped; release(id) chỉ khi Confirmed; openDispute(id) đúng bên và hạn; resolve(id,buyerAmount,sellerAmount) chỉ trọng tài, Disputed, tổng không vượt escrow; refundExpired(id) theo điều kiện đã định. Event từng bước; lưu paid/refunded để chống lặp.\n\n**5. Dòng tiền (0,2đ):** Buyer → Escrow (transferFrom), tiền khóa theo orderId → seller khi release hoặc buyer khi refund; nếu phân chia, tổng giải ngân=tiền ký quỹ. Không trộn quỹ giữa order.\n\n**6. Rủi ro và bảo mật (0,2đ):** Chứng từ giả/oracle sai, tranh chấp, admin lạm quyền, reentrancy, double release. Dùng xác nhận chữ ký/bằng chứng, role/multisig cho trọng tài, CEI, SafeERC20, nonReentrant, kiểm tra trạng thái và timeout; không lưu PII thô trên chain.",
+        "en": "**1. Parties and objective (0.2 points):** Buyer, seller, platform/arbitrator and, if applicable, delivery service. The objective is to hold the payment in escrow until delivery is confirmed and protect both parties.\n\n**2. Business process (0.4 points):** The buyer creates an order specifying the seller, stablecoin, price, deadline and delivery conditions; the buyer approves and funds the full amount. The seller ships the goods and submits a document hash. The buyer confirms receipt, and the contract releases the funds to the seller. If delivery is late or the goods do not meet the agreed quality, the buyer opens a dispute. The arbitrator reviews the evidence and decides whether to pay the seller, refund the buyer or split the funds under the agreement. If the response deadline expires, apply the agreed timeout; do not assume delivery without evidence.\n\n**3. States (0.2 points):** `Created → Funded → Shipped → Delivered/Confirmed → Released`; alternative branch: `Disputed → Released/Refunded/Settled`. `Created` or `Funded` may move to `Cancelled/Refunded` under the agreed deadline. Final states cannot be reopened.\n\n**4. Functions and conditions (0.3 points):** `createOrder(seller,amount,deadline)`; `fund(id)`—buyer only, order must be `Created`, exact amount required; `markShipped(id,proofHash)`—seller only, order must be `Funded`; `confirmDelivery(id)`—buyer only, order must be `Shipped`; `release(id)`—only after confirmation; `openDispute(id)`—by an eligible party within the deadline; `resolve(id,buyerAmount,sellerAmount)`—arbitrator only, state must be `Disputed`, and the total must not exceed escrow; `refundExpired(id)`—under the defined conditions. Emit events at each step and store paid/refunded flags to prevent duplicate payouts.\n\n**5. Flow of funds/assets (0.2 points):** Buyer → Escrow through `transferFrom`; funds are locked by `orderId` and sent to the seller on release or to the buyer on refund. If split, total payout must equal the escrow amount. Do not mix funds between orders.\n\n**6. Risks and security (0.2 points):** Fake documents/incorrect oracle data, disputes, admin abuse, reentrancy and duplicate release. Use signed confirmations/evidence, role-based permissions and multisig for arbitrators, CEI, SafeERC20, `nonReentrant`, state checks and timeouts. Do not store raw personally identifiable information (PII) on-chain."
+      },
+      "answer_format": "markdown",
+      "max_points": 1.5,
+      "rubric": [
+        {
+          "id": "parties_objective",
+          "criterion": {
+            "vi": "Xác định các bên tham gia và mục tiêu nghiệp vụ",
+            "en": "Identify parties and business objective"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Người mua, người bán, nền tảng/trọng tài, đơn vị giao hàng nếu có. Mục tiêu giữ tiền ký quỹ đến khi giao hàng được xác nhận, bảo vệ hai bên.",
+            "en": "Buyer, seller, platform/arbitrator and, if applicable, delivery service. The objective is to hold the payment in escrow until delivery is confirmed and protect both parties."
+          }
+        },
+        {
+          "id": "business_process",
+          "criterion": {
+            "vi": "Mô tả quy trình nghiệp vụ theo các bước",
+            "en": "Describe the business process step by step"
+          },
+          "max_points": 0.4,
+          "reference_answer": {
+            "vi": "Buyer tạo order với seller, stablecoin, giá, deadline và điều kiện giao; approve và fund đủ giá trị → seller giao hàng và nộp hash chứng từ → buyer xác nhận nhận hàng → release cho seller. Nếu giao không đúng hạn/chất lượng, buyer mở dispute; trọng tài kiểm tra chứng từ, quyết định trả seller, hoàn buyer hoặc chia theo thỏa thuận. Nếu quá hạn phản hồi, áp dụng timeout đã thỏa thuận, không tự coi hàng đã giao khi thiếu bằng chứng.",
+            "en": "The buyer creates an order specifying the seller, stablecoin, price, deadline and delivery conditions; the buyer approves and funds the full amount. The seller ships the goods and submits a document hash. The buyer confirms receipt, and the contract releases the funds to the seller. If delivery is late or the goods do not meet the agreed quality, the buyer opens a dispute. The arbitrator reviews the evidence and decides whether to pay the seller, refund the buyer or split the funds under the agreement. If the response deadline expires, apply the agreed timeout; do not assume delivery without evidence."
+          }
+        },
+        {
+          "id": "states",
+          "criterion": {
+            "vi": "Xác định các trạng thái của Smart Contract",
+            "en": "Define smart contract states"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Created → Funded → Shipped → Delivered/Confirmed → Released; nhánh Disputed → Released/Refunded/Settled; Created/Funded có thể Cancelled/Refunded theo hạn. Trạng thái cuối không quay lại.",
+            "en": "`Created → Funded → Shipped → Delivered/Confirmed → Released`; alternative branch: `Disputed → Released/Refunded/Settled`. `Created` or `Funded` may move to `Cancelled/Refunded` under the agreed deadline. Final states cannot be reopened."
+          }
+        },
+        {
+          "id": "functions_conditions",
+          "criterion": {
+            "vi": "Đề xuất các hàm và điều kiện thực thi",
+            "en": "Propose functions and execution conditions"
+          },
+          "max_points": 0.3,
+          "reference_answer": {
+            "vi": "createOrder(seller,amount,deadline); fund(id) chỉ buyer, Created, đúng tiền; markShipped(id,proofHash) chỉ seller, Funded; confirmDelivery(id) chỉ buyer, Shipped; release(id) chỉ khi Confirmed; openDispute(id) đúng bên và hạn; resolve(id,buyerAmount,sellerAmount) chỉ trọng tài, Disputed, tổng không vượt escrow; refundExpired(id) theo điều kiện đã định. Event từng bước; lưu paid/refunded để chống lặp.",
+            "en": "`createOrder(seller,amount,deadline)`; `fund(id)`—buyer only, order must be `Created`, exact amount required; `markShipped(id,proofHash)`—seller only, order must be `Funded`; `confirmDelivery(id)`—buyer only, order must be `Shipped`; `release(id)`—only after confirmation; `openDispute(id)`—by an eligible party within the deadline; `resolve(id,buyerAmount,sellerAmount)`—arbitrator only, state must be `Disputed`, and the total must not exceed escrow; `refundExpired(id)`—under the defined conditions. Emit events at each step and store paid/refunded flags to prevent duplicate payouts."
+          }
+        },
+        {
+          "id": "funds_assets",
+          "criterion": {
+            "vi": "Mô tả dòng tiền hoặc tài sản",
+            "en": "Describe flow of funds or assets"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Buyer → Escrow (transferFrom), tiền khóa theo orderId → seller khi release hoặc buyer khi refund; nếu phân chia, tổng giải ngân=tiền ký quỹ. Không trộn quỹ giữa order.",
+            "en": "Buyer → Escrow through `transferFrom`; funds are locked by `orderId` and sent to the seller on release or to the buyer on refund. If split, total payout must equal the escrow amount. Do not mix funds between orders."
+          }
+        },
+        {
+          "id": "risks_security",
+          "criterion": {
+            "vi": "Phân tích rủi ro và giải pháp bảo mật",
+            "en": "Analyze risks and security measures"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Chứng từ giả/oracle sai, tranh chấp, admin lạm quyền, reentrancy, double release. Dùng xác nhận chữ ký/bằng chứng, role/multisig cho trọng tài, CEI, SafeERC20, nonReentrant, kiểm tra trạng thái và timeout; không lưu PII thô trên chain.",
+            "en": "Fake documents/incorrect oracle data, disputes, admin abuse, reentrancy and duplicate release. Use signed confirmations/evidence, role-based permissions and multisig for arbitrators, CEI, SafeERC20, `nonReentrant`, state checks and timeouts. Do not store raw personally identifiable information (PII) on-chain."
+          }
+        }
+      ],
+      "grading_mode": "self_assessment_rubric",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q52",
+      "number": 52,
+      "type": "written",
+      "category": "smart_contract_design",
+      "question": {
+        "vi": "Thiết kế Smart Contract quản lý công nợ và thanh toán hóa đơn\n\nDoanh nghiệp A mua nguyên vật liệu từ doanh nghiệp B với thời hạn thanh toán 30 ngày. Hãy thiết kế hệ thống Smart Contract ghi nhận hóa đơn, xác nhận nghĩa vụ thanh toán, theo dõi hạn thanh toán và thực hiện thanh toán khi đủ điều kiện.\n\n(Yêu cầu: Mô tả quy trình xác nhận hóa đơn, quản lý công nợ, xử lý thanh toán trễ hạn và tránh thanh toán trùng lặp)",
+        "en": "Design a smart contract for accounts payable and invoice payments.\n\nCompany A purchases raw materials from Company B with a 30-day payment term. Design a smart-contract system to record invoices, confirm payment obligations, track due dates and make payments when the conditions are met.\n\n**Requirements:** Describe invoice verification, debt management, late-payment handling and prevention of duplicate payments."
+      },
+      "model_answer": {
+        "vi": "**1. Các bên và mục tiêu (0,2đ):** A là bên mua/con nợ, B là nhà cung cấp/chủ nợ; kế toán hoặc người xác minh được cấp quyền. Ghi nhận công nợ 30 ngày và thanh toán đúng hóa đơn, tránh trùng.\n\n**2. Quy trình nghiệp vụ (0,4đ):** B tạo invoice có invoiceId/hash duy nhất, amount, currency, thông tin giao hàng và ngày đến hạn (30 ngày từ mốc thỏa thuận). A kiểm tra, xác nhận hóa đơn; contract ghi nghĩa vụ còn lại. A nạp quỹ hoặc approve và pay trước/đúng hạn; hỗ trợ trả một phần nếu thỏa thuận, cập nhật outstanding. Quá dueDate và còn nợ → Overdue; ghi nhận lãi/phạt theo điều khoản nếu có. Tranh chấp hóa đơn đưa vào Disputed, chỉ sửa/hủy theo phê duyệt hai bên hoặc trọng tài.\n\n**3. Trạng thái (0,2đ):** Issued → Accepted → PartiallyPaid → Paid; Accepted/PartiallyPaid → Overdue nếu quá hạn; Disputed/Cancelled theo quy tắc. Overdue có thể chuyển Paid khi trả đủ. Trạng thái trễ có thể suy ra theo timestamp.\n\n**4. Hàm và điều kiện (0,3đ):** issueInvoice(id,amount,dueDate,hash) chỉ B, ID mới; acceptInvoice(id) chỉ A; payInvoice(id,amount) chỉ hóa đơn đã chấp nhận/còn nợ, amount≤outstanding, chưa Cancelled/Disputed; markOverdue(id) sau hạn; dispute/resolve/cancel theo quyền. Ghi paidAmount trước chuyển token; nếu chuyển lỗi, revert. Contract không tự lấy tiền từ A nếu không có số dư/allowance hoặc khoản nạp trước.\n\n**5. Dòng tiền (0,2đ):** A → B bằng stablecoin, trực tiếp qua transferFrom hoặc từ quỹ A đã nạp; outstanding=invoiceAmount+penalty hợp lệ−paidAmount. Khi bằng 0, Paid. Không thu hai lần cùng invoice.\n\n**6. Rủi ro và bảo mật (0,2đ):** ID trùng, thanh toán lặp, thiếu quỹ, sai chứng từ, lạm quyền thay số tiền. Hash duy nhất, trạng thái và số dư còn lại, CEI/SafeERC20, kiểm tra quyền, event audit; phạt chậm trả và xử lý pháp lý theo hợp đồng thực tế. Keeper chỉ kích hoạt hàm, không tự tạo tiền.",
+        "en": "**1. Parties and objective (0.2 points):** A is the buyer/debtor; B is the supplier/creditor; authorized accounting staff or verifiers may participate. The objective is to record 30-day payables and pay each invoice correctly without duplication.\n\n**2. Business process (0.4 points):** B creates an invoice with a unique `invoiceId`/hash, amount, currency, delivery information and due date (30 days from the agreed reference date). A reviews and accepts the invoice; the contract records the outstanding obligation. A deposits funds or approves and pays before/on the due date. Partial payments may be supported if agreed, with the outstanding amount updated. If the due date passes and debt remains, the invoice becomes `Overdue`; interest/penalties are recorded if provided by the terms. A disputed invoice enters `Disputed` and may be amended/cancelled only with approval from both parties or an arbitrator.\n\n**3. States (0.2 points):** `Issued → Accepted → PartiallyPaid → Paid`; `Accepted/PartiallyPaid → Overdue` after the due date; `Disputed/Cancelled` under the rules. An overdue invoice can become `Paid` after full payment. Late status can also be derived from timestamps.\n\n**4. Functions and conditions (0.3 points):** `issueInvoice(id,amount,dueDate,hash)`—B only, new ID; `acceptInvoice(id)`—A only; `payInvoice(id,amount)`—accepted invoice with outstanding balance, `amount ≤ outstanding`, not `Cancelled` or `Disputed`; `markOverdue(id)` after the due date; dispute/resolve/cancel functions according to permissions. Update `paidAmount` before transferring tokens; if the transfer fails, revert. The contract cannot automatically take funds from A unless A has a balance/allowance or has deposited funds in advance.\n\n**5. Flow of funds/assets (0.2 points):** A → B in stablecoins, either directly through `transferFrom` or from A's deposited balance. `outstanding = invoiceAmount + validPenalty − paidAmount`. When it reaches zero, the invoice is `Paid`. Never charge the same invoice twice.\n\n**6. Risks and security (0.2 points):** Duplicate IDs, repeated payments, insufficient funds, incorrect documents and unauthorized amount changes. Use unique hashes, state/outstanding-balance checks, CEI/SafeERC20, access control and audit events. Late penalties and legal remedies must follow the actual contract. A keeper only triggers a function; it does not create funds."
+      },
+      "answer_format": "markdown",
+      "max_points": 1.5,
+      "rubric": [
+        {
+          "id": "parties_objective",
+          "criterion": {
+            "vi": "Xác định các bên tham gia và mục tiêu nghiệp vụ",
+            "en": "Identify parties and business objective"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "A là bên mua/con nợ, B là nhà cung cấp/chủ nợ; kế toán hoặc người xác minh được cấp quyền. Ghi nhận công nợ 30 ngày và thanh toán đúng hóa đơn, tránh trùng.",
+            "en": "A is the buyer/debtor; B is the supplier/creditor; authorized accounting staff or verifiers may participate. The objective is to record 30-day payables and pay each invoice correctly without duplication."
+          }
+        },
+        {
+          "id": "business_process",
+          "criterion": {
+            "vi": "Mô tả quy trình nghiệp vụ theo các bước",
+            "en": "Describe the business process step by step"
+          },
+          "max_points": 0.4,
+          "reference_answer": {
+            "vi": "B tạo invoice có invoiceId/hash duy nhất, amount, currency, thông tin giao hàng và ngày đến hạn (30 ngày từ mốc thỏa thuận). A kiểm tra, xác nhận hóa đơn; contract ghi nghĩa vụ còn lại. A nạp quỹ hoặc approve và pay trước/đúng hạn; hỗ trợ trả một phần nếu thỏa thuận, cập nhật outstanding. Quá dueDate và còn nợ → Overdue; ghi nhận lãi/phạt theo điều khoản nếu có. Tranh chấp hóa đơn đưa vào Disputed, chỉ sửa/hủy theo phê duyệt hai bên hoặc trọng tài.",
+            "en": "B creates an invoice with a unique `invoiceId`/hash, amount, currency, delivery information and due date (30 days from the agreed reference date). A reviews and accepts the invoice; the contract records the outstanding obligation. A deposits funds or approves and pays before/on the due date. Partial payments may be supported if agreed, with the outstanding amount updated. If the due date passes and debt remains, the invoice becomes `Overdue`; interest/penalties are recorded if provided by the terms. A disputed invoice enters `Disputed` and may be amended/cancelled only with approval from both parties or an arbitrator."
+          }
+        },
+        {
+          "id": "states",
+          "criterion": {
+            "vi": "Xác định các trạng thái của Smart Contract",
+            "en": "Define smart contract states"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Issued → Accepted → PartiallyPaid → Paid; Accepted/PartiallyPaid → Overdue nếu quá hạn; Disputed/Cancelled theo quy tắc. Overdue có thể chuyển Paid khi trả đủ. Trạng thái trễ có thể suy ra theo timestamp.",
+            "en": "`Issued → Accepted → PartiallyPaid → Paid`; `Accepted/PartiallyPaid → Overdue` after the due date; `Disputed/Cancelled` under the rules. An overdue invoice can become `Paid` after full payment. Late status can also be derived from timestamps."
+          }
+        },
+        {
+          "id": "functions_conditions",
+          "criterion": {
+            "vi": "Đề xuất các hàm và điều kiện thực thi",
+            "en": "Propose functions and execution conditions"
+          },
+          "max_points": 0.3,
+          "reference_answer": {
+            "vi": "issueInvoice(id,amount,dueDate,hash) chỉ B, ID mới; acceptInvoice(id) chỉ A; payInvoice(id,amount) chỉ hóa đơn đã chấp nhận/còn nợ, amount≤outstanding, chưa Cancelled/Disputed; markOverdue(id) sau hạn; dispute/resolve/cancel theo quyền. Ghi paidAmount trước chuyển token; nếu chuyển lỗi, revert. Contract không tự lấy tiền từ A nếu không có số dư/allowance hoặc khoản nạp trước.",
+            "en": "`issueInvoice(id,amount,dueDate,hash)`—B only, new ID; `acceptInvoice(id)`—A only; `payInvoice(id,amount)`—accepted invoice with outstanding balance, `amount ≤ outstanding`, not `Cancelled` or `Disputed`; `markOverdue(id)` after the due date; dispute/resolve/cancel functions according to permissions. Update `paidAmount` before transferring tokens; if the transfer fails, revert. The contract cannot automatically take funds from A unless A has a balance/allowance or has deposited funds in advance."
+          }
+        },
+        {
+          "id": "funds_assets",
+          "criterion": {
+            "vi": "Mô tả dòng tiền hoặc tài sản",
+            "en": "Describe flow of funds or assets"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "A → B bằng stablecoin, trực tiếp qua transferFrom hoặc từ quỹ A đã nạp; outstanding=invoiceAmount+penalty hợp lệ−paidAmount. Khi bằng 0, Paid. Không thu hai lần cùng invoice.",
+            "en": "A → B in stablecoins, either directly through `transferFrom` or from A's deposited balance. `outstanding = invoiceAmount + validPenalty − paidAmount`. When it reaches zero, the invoice is `Paid`. Never charge the same invoice twice."
+          }
+        },
+        {
+          "id": "risks_security",
+          "criterion": {
+            "vi": "Phân tích rủi ro và giải pháp bảo mật",
+            "en": "Analyze risks and security measures"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "ID trùng, thanh toán lặp, thiếu quỹ, sai chứng từ, lạm quyền thay số tiền. Hash duy nhất, trạng thái và số dư còn lại, CEI/SafeERC20, kiểm tra quyền, event audit; phạt chậm trả và xử lý pháp lý theo hợp đồng thực tế. Keeper chỉ kích hoạt hàm, không tự tạo tiền.",
+            "en": "Duplicate IDs, repeated payments, insufficient funds, incorrect documents and unauthorized amount changes. Use unique hashes, state/outstanding-balance checks, CEI/SafeERC20, access control and audit events. Late penalties and legal remedies must follow the actual contract. A keeper only triggers a function; it does not create funds."
+          }
+        }
+      ],
+      "grading_mode": "self_assessment_rubric",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q53",
+      "number": 53,
+      "type": "written",
+      "category": "smart_contract_design",
+      "question": {
+        "vi": "Thiết kế Smart Contract cho vay có tài sản thế chấp\n\nMột nền tảng cho vay DeFi cho phép khách hàng thế chấp ETH để vay stablecoin. Hãy thiết kế quy trình gửi tài sản thế chấp, xác định hạn mức vay, giải ngân, tính lãi, hoàn trả khoản vay và thanh lý khi giá trị tài sản thế chấp giảm dưới ngưỡng an toàn.\n\n(Yêu cầu: Xác định các hàm nghiệp vụ, tỷ lệ thế chấp, nguồn dữ liệu giá Oracle và điều kiện thanh lý)",
+        "en": "Design a collateralized-lending smart contract.\n\nA DeFi lending platform allows customers to deposit ETH as collateral and borrow stablecoins. Design the process for depositing collateral, determining borrowing capacity, disbursing the loan, accruing interest, repaying the loan and liquidating a position when collateral falls below the safety threshold.\n\n**Requirements:** Identify business functions, collateral ratios, price-oracle sources and liquidation conditions."
+      },
+      "model_answer": {
+        "vi": "**1. Các bên và mục tiêu (0,2đ):** Borrower, lender/liquidity pool, oracle, liquidator, admin quản trị tham số. Cho vay stablecoin có ETH thế chấp vượt mức, bảo vệ khả năng thanh toán.\n\n**2. Quy trình nghiệp vụ (0,4đ):** Người vay deposit ETH, oracle báo giá đã kiểm tra. CollateralValue=ETH×price; hạn mức tối đa=CollateralValue×LTVmax−nợ hiện có. Vay stablecoin nếu HF sau vay an toàn và pool đủ tiền. Tích lũy lãi theo thời gian/rate index, repay gốc+lãi. Chỉ rút collateral nếu HF sau rút vẫn an toàn hoặc nợ bằng 0. Khi HF<1, liquidator trả một phần/toàn bộ nợ, nhận collateral kèm bonus theo quy định; theo dõi bad debt nếu giá giảm quá nhanh.\n\n**3. Trạng thái (0,2đ):** NoPosition → Collateralized → ActiveDebt → Repaid/Closed; ActiveDebt → Liquidatable (HF<1) → PartiallyLiquidated/Closed; HF được tính động, không cần một trạng thái lưu cố định.\n\n**4. Hàm và điều kiện (0,3đ):** depositCollateral() payable; borrow(amount) kiểm tra oracle, liquidity, LTV và HF; accrueInterest(); repay(amount); withdrawCollateral(amount) kiểm tra sức khỏe vị thế; liquidate(user,repayAmount) chỉ HF<1, giới hạn close factor/bonus và collateral còn lại. Admin thay tham số qua quyền/timelock. Ví dụ 2.000 USD thế chấp, LTVmax=60% → vay tối đa 1.200; LT=80%, HF=1,33. Nếu thế chấp giảm còn 1.400, HF=0,933 → liquidatable.\n\n**5. Dòng tiền (0,2đ):** Borrower → vault ETH; pool → borrower stablecoin; repay → pool (gốc+lãi, phân bổ theo cơ chế). Liquidator → pool stablecoin trả nợ, vault → liquidator ETH tương ứng; phần dư thuộc borrower.\n\n**6. Rủi ro và bảo mật (0,2đ):** Oracle manipulation, liquidation sai, thanh khoản cạn, rounding/decimals, reentrancy. Dùng oracle đa nguồn/TWAP, kiểm tra freshness/deviation, circuit breaker, LTV/LT hợp lý, borrow cap, SafeERC20/CEI/nonReentrant, fuzz và invariant về nợ/thế chấp.",
+        "en": "**1. Parties and objective (0.2 points):** Borrower, lender/liquidity pool, oracle, liquidator and administrator responsible for parameters. The goal is to lend stablecoins against overcollateralized ETH and protect solvency.\n\n**2. Business process (0.4 points):** The borrower deposits ETH and the oracle supplies a validated price. `CollateralValue = ETH × price`; maximum borrowing capacity is `CollateralValue × LTVmax − existing debt`. The borrower may borrow stablecoins if the post-borrow health factor is safe and the pool has sufficient liquidity. Interest accrues over time through a rate index. The borrower repays principal plus interest. Collateral can be withdrawn only if the health factor remains safe after withdrawal or the debt is zero. If `HF < 1`, a liquidator repays part/all of the debt and receives the corresponding collateral plus a defined bonus. Track bad debt if prices fall too quickly.\n\n**3. States (0.2 points):** `NoPosition → Collateralized → ActiveDebt → Repaid/Closed`; `ActiveDebt → Liquidatable (HF < 1) → PartiallyLiquidated/Closed`. The health factor is calculated dynamically and does not need to be stored as a fixed state.\n\n**4. Functions and conditions (0.3 points):** `depositCollateral()` payable; `borrow(amount)` checks oracle data, liquidity, LTV and HF; `accrueInterest()`; `repay(amount)`; `withdrawCollateral(amount)` checks position health; `liquidate(user,repayAmount)` only if `HF < 1`, subject to close-factor/bonus limits and remaining collateral. Admin parameter changes require appropriate permissions/timelock. Example: $2,000 collateral with `LTVmax = 60%` permits a maximum $1,200 loan; with `LT = 80%`, `HF = 1.33`. If collateral falls to $1,400, `HF = 0.933`, so the position is liquidatable.\n\n**5. Flow of funds/assets (0.2 points):** Borrower → ETH vault; pool → borrower in stablecoins; repayment → pool (principal and interest, allocated under the protocol rules). Liquidator → pool in stablecoins to repay debt; vault → liquidator in the corresponding ETH collateral. Any surplus belongs to the borrower.\n\n**6. Risks and security (0.2 points):** Oracle manipulation, incorrect liquidation, depleted liquidity, rounding/decimals and reentrancy. Use multi-source oracles/TWAP, freshness/deviation checks, circuit breakers, sensible LTV/LT values, borrow caps, SafeERC20/CEI/`nonReentrant`, fuzz testing and debt/collateral invariants."
+      },
+      "answer_format": "markdown",
+      "max_points": 1.5,
+      "rubric": [
+        {
+          "id": "parties_objective",
+          "criterion": {
+            "vi": "Xác định các bên tham gia và mục tiêu nghiệp vụ",
+            "en": "Identify parties and business objective"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Borrower, lender/liquidity pool, oracle, liquidator, admin quản trị tham số. Cho vay stablecoin có ETH thế chấp vượt mức, bảo vệ khả năng thanh toán.",
+            "en": "Borrower, lender/liquidity pool, oracle, liquidator and administrator responsible for parameters. The goal is to lend stablecoins against overcollateralized ETH and protect solvency."
+          }
+        },
+        {
+          "id": "business_process",
+          "criterion": {
+            "vi": "Mô tả quy trình nghiệp vụ theo các bước",
+            "en": "Describe the business process step by step"
+          },
+          "max_points": 0.4,
+          "reference_answer": {
+            "vi": "Người vay deposit ETH, oracle báo giá đã kiểm tra. CollateralValue=ETH×price; hạn mức tối đa=CollateralValue×LTVmax−nợ hiện có. Vay stablecoin nếu HF sau vay an toàn và pool đủ tiền. Tích lũy lãi theo thời gian/rate index, repay gốc+lãi. Chỉ rút collateral nếu HF sau rút vẫn an toàn hoặc nợ bằng 0. Khi HF<1, liquidator trả một phần/toàn bộ nợ, nhận collateral kèm bonus theo quy định; theo dõi bad debt nếu giá giảm quá nhanh.",
+            "en": "The borrower deposits ETH and the oracle supplies a validated price. `CollateralValue = ETH × price`; maximum borrowing capacity is `CollateralValue × LTVmax − existing debt`. The borrower may borrow stablecoins if the post-borrow health factor is safe and the pool has sufficient liquidity. Interest accrues over time through a rate index. The borrower repays principal plus interest. Collateral can be withdrawn only if the health factor remains safe after withdrawal or the debt is zero. If `HF < 1`, a liquidator repays part/all of the debt and receives the corresponding collateral plus a defined bonus. Track bad debt if prices fall too quickly."
+          }
+        },
+        {
+          "id": "states",
+          "criterion": {
+            "vi": "Xác định các trạng thái của Smart Contract",
+            "en": "Define smart contract states"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "NoPosition → Collateralized → ActiveDebt → Repaid/Closed; ActiveDebt → Liquidatable (HF<1) → PartiallyLiquidated/Closed; HF được tính động, không cần một trạng thái lưu cố định.",
+            "en": "`NoPosition → Collateralized → ActiveDebt → Repaid/Closed`; `ActiveDebt → Liquidatable (HF < 1) → PartiallyLiquidated/Closed`. The health factor is calculated dynamically and does not need to be stored as a fixed state."
+          }
+        },
+        {
+          "id": "functions_conditions",
+          "criterion": {
+            "vi": "Đề xuất các hàm và điều kiện thực thi",
+            "en": "Propose functions and execution conditions"
+          },
+          "max_points": 0.3,
+          "reference_answer": {
+            "vi": "depositCollateral() payable; borrow(amount) kiểm tra oracle, liquidity, LTV và HF; accrueInterest(); repay(amount); withdrawCollateral(amount) kiểm tra sức khỏe vị thế; liquidate(user,repayAmount) chỉ HF<1, giới hạn close factor/bonus và collateral còn lại. Admin thay tham số qua quyền/timelock. Ví dụ 2.000 USD thế chấp, LTVmax=60% → vay tối đa 1.200; LT=80%, HF=1,33. Nếu thế chấp giảm còn 1.400, HF=0,933 → liquidatable.",
+            "en": "`depositCollateral()` payable; `borrow(amount)` checks oracle data, liquidity, LTV and HF; `accrueInterest()`; `repay(amount)`; `withdrawCollateral(amount)` checks position health; `liquidate(user,repayAmount)` only if `HF < 1`, subject to close-factor/bonus limits and remaining collateral. Admin parameter changes require appropriate permissions/timelock. Example: $2,000 collateral with `LTVmax = 60%` permits a maximum $1,200 loan; with `LT = 80%`, `HF = 1.33`. If collateral falls to $1,400, `HF = 0.933`, so the position is liquidatable."
+          }
+        },
+        {
+          "id": "funds_assets",
+          "criterion": {
+            "vi": "Mô tả dòng tiền hoặc tài sản",
+            "en": "Describe flow of funds or assets"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Borrower → vault ETH; pool → borrower stablecoin; repay → pool (gốc+lãi, phân bổ theo cơ chế). Liquidator → pool stablecoin trả nợ, vault → liquidator ETH tương ứng; phần dư thuộc borrower.",
+            "en": "Borrower → ETH vault; pool → borrower in stablecoins; repayment → pool (principal and interest, allocated under the protocol rules). Liquidator → pool in stablecoins to repay debt; vault → liquidator in the corresponding ETH collateral. Any surplus belongs to the borrower."
+          }
+        },
+        {
+          "id": "risks_security",
+          "criterion": {
+            "vi": "Phân tích rủi ro và giải pháp bảo mật",
+            "en": "Analyze risks and security measures"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Oracle manipulation, liquidation sai, thanh khoản cạn, rounding/decimals, reentrancy. Dùng oracle đa nguồn/TWAP, kiểm tra freshness/deviation, circuit breaker, LTV/LT hợp lý, borrow cap, SafeERC20/CEI/nonReentrant, fuzz và invariant về nợ/thế chấp.",
+            "en": "Oracle manipulation, incorrect liquidation, depleted liquidity, rounding/decimals and reentrancy. Use multi-source oracles/TWAP, freshness/deviation checks, circuit breakers, sensible LTV/LT values, borrow caps, SafeERC20/CEI/`nonReentrant`, fuzz testing and debt/collateral invariants."
+          }
+        }
+      ],
+      "grading_mode": "self_assessment_rubric",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q54",
+      "number": 54,
+      "type": "written",
+      "category": "smart_contract_design",
+      "question": {
+        "vi": "Thiết kế Smart Contract bảo hiểm chuyến bay\n\nMột công ty bảo hiểm muốn tự động bồi thường nếu chuyến bay bị trễ quá 3 giờ. Khách hàng mua bảo hiểm bằng stablecoin trước giờ khởi hành. Hãy thiết kế quy trình mua bảo hiểm, ghi nhận hợp đồng, nhận dữ liệu chuyến bay, xác minh điều kiện và tự động chi trả bồi thường.\n\n(Yêu cầu: Giải thích vai trò của Oracle, cách xác thực dữ liệu ngoài Blockchain, quản lý quỹ bồi thường và ngăn yêu cầu chi trả nhiều lần).",
+        "en": "Design a flight-delay insurance smart contract.\n\nAn insurance company wants to pay compensation automatically if a flight is delayed by more than three hours. Customers purchase insurance using stablecoins before departure. Design the process for purchasing the policy, recording it, receiving flight data, verifying the condition and automatically paying compensation.\n\n**Requirements:** Explain the Oracle's role, off-chain data authentication, compensation-fund management and prevention of duplicate claims."
+      },
+      "model_answer": {
+        "vi": "**1. Các bên và mục tiêu (0,2đ):** Công ty bảo hiểm, khách mua, oracle dữ liệu bay, keeper tùy chọn. Bồi thường bằng stablecoin nếu chuyến bay trễ hơn 3 giờ theo điều khoản xác định.\n\n**2. Quy trình nghiệp vụ (0,4đ):** Công ty nạp quỹ dự phòng và công bố premium/payout; khách mua trước scheduledDeparture, ghi policyId, flightId, thời gian chuẩn, số tiền và địa chỉ. Reserve đủ payout cho policy. Sau chuyến bay, oracle cung cấp actualDeparture (hoặc mốc đến, phải thống nhất trước) và chứng thực flightId. Tính delay=actual−scheduled; nếu >10.800 giây thì eligible, nếu không thì hết hiệu lực. Keeper hoặc khách gọi claim; dữ liệu thiếu/mâu thuẫn chuyển kiểm tra/dispute theo hạn và điều khoản hủy chuyến.\n\n**3. Trạng thái (0,2đ):** Active → AwaitingOracle → Eligible → Paid hoặc NotEligible/Expired; nhánh Disputed/Cancelled theo điều khoản. Paid là trạng thái cuối.\n\n**4. Hàm và điều kiện (0,3đ):** fundReserve(amount) insurer; buyPolicy(flightId,...) trước giờ khởi hành, đủ premium và reserve; submitFlightData(id,...) chỉ oracle được cấp quyền, kiểm tra chữ ký/timestamp/chống replay; evaluate(id) sau dữ liệu final; claim(id) chỉ beneficiary hoặc keeper trả đúng beneficiary, Eligible và chưa paid; resolveDispute theo quyền. update paid trước chuyển tiền; mỗi policy chỉ chi một lần.\n\n**5. Dòng tiền (0,2đ):** Người mua → quỹ premium; insurer → quỹ dự phòng; đủ điều kiện thì quỹ → beneficiary payout đã cam kết, giải phóng reserve sau khi kết thúc. Không giải ngân vượt reserve.\n\n**6. Rủi ro và bảo mật (0,2đ):** Oracle sai/giả, lịch bay thay đổi, dữ liệu lặp, thiếu dự phòng, double claim. Dùng nhiều nguồn/attestation, chuẩn UTC và flight/date ID, deadline, nonce, quỹ dự phòng, CEI/SafeERC20, role; cần quy tắc rõ cho chuyến hủy và ràng buộc pháp lý. Smart contract cần transaction gọi mới tự thực thi được.",
+        "en": "**1. Parties and objective (0.2 points):** Insurance company, customer, flight-data oracle and optional keeper. Pay compensation in stablecoins if the flight is delayed by more than three hours under the specified policy terms.\n\n**2. Business process (0.4 points):** The insurer funds a reserve and publishes the premium/payout. The customer purchases before `scheduledDeparture`; the contract records `policyId`, `flightId`, scheduled time, amount and beneficiary address. The contract reserves the full payout for the policy. After the flight, the oracle provides `actualDeparture` (or arrival time; the contract must specify one consistently) and attests to the `flightId`. Calculate `delay = actual − scheduled`; if it exceeds 10,800 seconds, the policy is eligible; otherwise, it expires without payout. A keeper or customer calls `claim`. Missing or conflicting data enters review/dispute under the deadline and cancellation terms.\n\n**3. States (0.2 points):** `Active → AwaitingOracle → Eligible → Paid`, or `NotEligible/Expired`; a `Disputed/Cancelled` branch may apply under the terms. `Paid` is final.\n\n**4. Functions and conditions (0.3 points):** `fundReserve(amount)`—insurer; `buyPolicy(flightId,...)`—before departure and only if premium and reserve requirements are met; `submitFlightData(id,...)`—authorized oracle only, with signature/timestamp/replay checks; `evaluate(id)` after data is final; `claim(id)`—beneficiary or keeper may trigger payment to the correct beneficiary, only if `Eligible` and unpaid; `resolveDispute` under authorized permissions. Set `paid` before transferring funds; each policy can be paid only once.\n\n**5. Flow of funds/assets (0.2 points):** Customer → premium pool; insurer → reserve pool; if eligible, reserve pool → beneficiary for the promised payout, and the reserve is released after settlement. Never disburse more than the reserve.\n\n**6. Risks and security (0.2 points):** Incorrect/fake oracle data, flight schedule changes, repeated data, insufficient reserves and duplicate claims. Use multiple sources/attestations, UTC timestamps and flight/date IDs, deadlines, nonces, reserve management, CEI/SafeERC20 and roles. Define rules for cancellations and legal constraints. A smart contract requires a transaction to be called; it does not execute itself spontaneously."
+      },
+      "answer_format": "markdown",
+      "max_points": 1.5,
+      "rubric": [
+        {
+          "id": "parties_objective",
+          "criterion": {
+            "vi": "Xác định các bên tham gia và mục tiêu nghiệp vụ",
+            "en": "Identify parties and business objective"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Công ty bảo hiểm, khách mua, oracle dữ liệu bay, keeper tùy chọn. Bồi thường bằng stablecoin nếu chuyến bay trễ hơn 3 giờ theo điều khoản xác định.",
+            "en": "Insurance company, customer, flight-data oracle and optional keeper. Pay compensation in stablecoins if the flight is delayed by more than three hours under the specified policy terms."
+          }
+        },
+        {
+          "id": "business_process",
+          "criterion": {
+            "vi": "Mô tả quy trình nghiệp vụ theo các bước",
+            "en": "Describe the business process step by step"
+          },
+          "max_points": 0.4,
+          "reference_answer": {
+            "vi": "Công ty nạp quỹ dự phòng và công bố premium/payout; khách mua trước scheduledDeparture, ghi policyId, flightId, thời gian chuẩn, số tiền và địa chỉ. Reserve đủ payout cho policy. Sau chuyến bay, oracle cung cấp actualDeparture (hoặc mốc đến, phải thống nhất trước) và chứng thực flightId. Tính delay=actual−scheduled; nếu >10.800 giây thì eligible, nếu không thì hết hiệu lực. Keeper hoặc khách gọi claim; dữ liệu thiếu/mâu thuẫn chuyển kiểm tra/dispute theo hạn và điều khoản hủy chuyến.",
+            "en": "The insurer funds a reserve and publishes the premium/payout. The customer purchases before `scheduledDeparture`; the contract records `policyId`, `flightId`, scheduled time, amount and beneficiary address. The contract reserves the full payout for the policy. After the flight, the oracle provides `actualDeparture` (or arrival time; the contract must specify one consistently) and attests to the `flightId`. Calculate `delay = actual − scheduled`; if it exceeds 10,800 seconds, the policy is eligible; otherwise, it expires without payout. A keeper or customer calls `claim`. Missing or conflicting data enters review/dispute under the deadline and cancellation terms."
+          }
+        },
+        {
+          "id": "states",
+          "criterion": {
+            "vi": "Xác định các trạng thái của Smart Contract",
+            "en": "Define smart contract states"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Active → AwaitingOracle → Eligible → Paid hoặc NotEligible/Expired; nhánh Disputed/Cancelled theo điều khoản. Paid là trạng thái cuối.",
+            "en": "`Active → AwaitingOracle → Eligible → Paid`, or `NotEligible/Expired`; a `Disputed/Cancelled` branch may apply under the terms. `Paid` is final."
+          }
+        },
+        {
+          "id": "functions_conditions",
+          "criterion": {
+            "vi": "Đề xuất các hàm và điều kiện thực thi",
+            "en": "Propose functions and execution conditions"
+          },
+          "max_points": 0.3,
+          "reference_answer": {
+            "vi": "fundReserve(amount) insurer; buyPolicy(flightId,...) trước giờ khởi hành, đủ premium và reserve; submitFlightData(id,...) chỉ oracle được cấp quyền, kiểm tra chữ ký/timestamp/chống replay; evaluate(id) sau dữ liệu final; claim(id) chỉ beneficiary hoặc keeper trả đúng beneficiary, Eligible và chưa paid; resolveDispute theo quyền. update paid trước chuyển tiền; mỗi policy chỉ chi một lần.",
+            "en": "`fundReserve(amount)`—insurer; `buyPolicy(flightId,...)`—before departure and only if premium and reserve requirements are met; `submitFlightData(id,...)`—authorized oracle only, with signature/timestamp/replay checks; `evaluate(id)` after data is final; `claim(id)`—beneficiary or keeper may trigger payment to the correct beneficiary, only if `Eligible` and unpaid; `resolveDispute` under authorized permissions. Set `paid` before transferring funds; each policy can be paid only once."
+          }
+        },
+        {
+          "id": "funds_assets",
+          "criterion": {
+            "vi": "Mô tả dòng tiền hoặc tài sản",
+            "en": "Describe flow of funds or assets"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Người mua → quỹ premium; insurer → quỹ dự phòng; đủ điều kiện thì quỹ → beneficiary payout đã cam kết, giải phóng reserve sau khi kết thúc. Không giải ngân vượt reserve.",
+            "en": "Customer → premium pool; insurer → reserve pool; if eligible, reserve pool → beneficiary for the promised payout, and the reserve is released after settlement. Never disburse more than the reserve."
+          }
+        },
+        {
+          "id": "risks_security",
+          "criterion": {
+            "vi": "Phân tích rủi ro và giải pháp bảo mật",
+            "en": "Analyze risks and security measures"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Oracle sai/giả, lịch bay thay đổi, dữ liệu lặp, thiếu dự phòng, double claim. Dùng nhiều nguồn/attestation, chuẩn UTC và flight/date ID, deadline, nonce, quỹ dự phòng, CEI/SafeERC20, role; cần quy tắc rõ cho chuyến hủy và ràng buộc pháp lý. Smart contract cần transaction gọi mới tự thực thi được.",
+            "en": "Incorrect/fake oracle data, flight schedule changes, repeated data, insufficient reserves and duplicate claims. Use multiple sources/attestations, UTC timestamps and flight/date IDs, deadlines, nonces, reserve management, CEI/SafeERC20 and roles. Define rules for cancellations and legal constraints. A smart contract requires a transaction to be called; it does not execute itself spontaneously."
+          }
+        }
+      ],
+      "grading_mode": "self_assessment_rubric",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q55",
+      "number": 55,
+      "type": "written",
+      "category": "smart_contract_design",
+      "question": {
+        "vi": "Thiết kế Smart Contract thanh toán theo tiến độ giao hàng\n\nMột doanh nghiệp nhập khẩu ký hợp đồng mua 1.000 sản phẩm, thanh toán 30% khi ký hợp đồng, 40% khi hàng đến kho và 30% sau khi kiểm định chất lượng. Hãy thiết kế quy trình Smart Contract tự động giải ngân theo từng mốc.\n\n(Yêu cầu: Xác định trạng thái hợp đồng, điều kiện xác nhận từng mốc, quyền của các bên và xử lý trường hợp hàng không đạt chất lượng).",
+        "en": "Design a milestone-based delivery-payment smart contract.\n\nAn importer signs a contract to purchase 1,000 products, paying 30% when the contract is signed, 40% when the goods arrive at the warehouse and 30% after quality inspection. Design a smart-contract process that releases funds automatically at each milestone.\n\n**Requirements:** Identify contract states, confirmation conditions for each milestone, the parties' permissions and handling of goods that fail quality inspection."
+      },
+      "model_answer": {
+        "vi": "**1. Các bên và mục tiêu (0,2đ):** Importer/buyer, supplier/seller, kho/đơn vị logistics, đơn vị kiểm định và trọng tài. Thanh toán hợp đồng 1.000 sản phẩm theo ba milestone 30%–40%–30%.\n\n**2. Quy trình nghiệp vụ (0,4đ):** Hai bên xác nhận hợp đồng tổng giá V, tiêu chí số lượng/chất lượng và deadline; buyer nạp V vào escrow (giả định tài trợ đầy đủ). Khi ký hợp đồng hợp lệ, release 0,3V; sau hàng đến kho đủ 1.000 hoặc theo điều khoản chấp nhận, kho ký chứng từ và buyer xác nhận → release 0,4V; kiểm định đạt → release 0,3V cuối. Nếu thiếu hàng/không đạt, khóa phần chưa trả, mở dispute, sửa chữa/thay thế, giảm giá hoặc hoàn tiền theo quyết định; khoản đã trả không tự đảo ngược, cần điều khoản bảo đảm/thu hồi ngoài chuỗi.\n\n**3. Trạng thái (0,2đ):** Created → Funded → ContractSigned/FirstPaid → WarehouseConfirmed/SecondPaid → QualityApproved → Completed; nhánh FailedInspection/Disputed → Settled/Refunded. Lưu paid[3] hoặc bitmap để mỗi milestone chỉ trả một lần.\n\n**4. Hàm và điều kiện (0,3đ):** createContract(V,qty,deadlines); fund(); confirmSigning() hai bên; confirmArrival(proofHash,qty) chỉ logistics/buyer theo quyền; confirmQuality(proofHash,result) chỉ inspector được chỉ định; releaseMilestone(i) chỉ khi bằng chứng hợp lệ, milestone trước đã hoàn tất và chưa paid[i]; dispute/resolve/refundRemaining theo quyền và thời hạn. CEI trước transfer.\n\n**5. Dòng tiền (0,2đ):** Buyer → escrow V; escrow → seller 0,3V + 0,4V + 0,3V theo mốc; phần chưa giải ngân hoàn buyer hoặc chia khi dispute. Tổng chi không vượt V; xử lý phần dư do làm tròn ở mốc cuối.\n\n**6. Rủi ro và bảo mật (0,2đ):** Chứng từ giả, inspector thông đồng, double payment, sai deadline/chất lượng, khóa quỹ. Xác thực signer/chữ ký, hash chứng từ, phân quyền, multisig/trọng tài, timeout, SafeERC20/nonReentrant, event và quy trình pháp lý.",
+        "en": "**1. Parties and objective (0.2 points):** Importer/buyer, supplier/seller, warehouse/logistics provider, inspector and arbitrator. Pay for 1,000 products in three milestones: 30%–40%–30%.\n\n**2. Business process (0.4 points):** The parties agree on total contract value `V`, quantity/quality criteria and deadlines; the buyer deposits `V` into escrow (assuming full funding). Once the contract is validly signed, release `0.3V`. When the goods arrive at the warehouse and the required 1,000 units (or the quantity specified in the contract) are confirmed, the warehouse signs the evidence and the buyer confirms receipt; release `0.4V`. After the inspection passes, release the final `0.3V`. If goods are missing or fail inspection, lock the unpaid balance and open a dispute. The parties may agree on repair/replacement, a price reduction or a refund. Amounts already paid are not automatically reversed; the agreement needs off-chain recovery/guarantee provisions.\n\n**3. States (0.2 points):** `Created → Funded → ContractSigned/FirstPaid → WarehouseConfirmed/SecondPaid → QualityApproved → Completed`; alternative branch: `FailedInspection/Disputed → Settled/Refunded`. Store `paid[3]` or a bitmap so each milestone is paid only once.\n\n**4. Functions and conditions (0.3 points):** `createContract(V,qty,deadlines)`; `fund()`; `confirmSigning()` by both parties; `confirmArrival(proofHash,qty)` by logistics/buyer under the defined permissions; `confirmQuality(proofHash,result)` by the designated inspector; `releaseMilestone(i)` only if evidence is valid, the previous milestone is complete and `paid[i]` is false; `dispute/resolve/refundRemaining` under permissions and deadlines. Apply CEI before transfers.\n\n**5. Flow of funds/assets (0.2 points):** Buyer → escrow `V`; escrow → seller `0.3V + 0.4V + 0.3V` at the milestones. The unreleased balance is refunded to the buyer or split after a dispute. Total spending must not exceed `V`; handle rounding differences in the final milestone.\n\n**6. Risks and security (0.2 points):** Fake documents, collusion with the inspector, duplicate payments, incorrect deadlines/quality and locked funds. Authenticate signers/signatures, hash documents, apply role permissions, multisig/arbitration and timeouts, use SafeERC20/`nonReentrant`, emit events and define a legal process."
+      },
+      "answer_format": "markdown",
+      "max_points": 1.5,
+      "rubric": [
+        {
+          "id": "parties_objective",
+          "criterion": {
+            "vi": "Xác định các bên tham gia và mục tiêu nghiệp vụ",
+            "en": "Identify parties and business objective"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Importer/buyer, supplier/seller, kho/đơn vị logistics, đơn vị kiểm định và trọng tài. Thanh toán hợp đồng 1.000 sản phẩm theo ba milestone 30%–40%–30%.",
+            "en": "Importer/buyer, supplier/seller, warehouse/logistics provider, inspector and arbitrator. Pay for 1,000 products in three milestones: 30%–40%–30%."
+          }
+        },
+        {
+          "id": "business_process",
+          "criterion": {
+            "vi": "Mô tả quy trình nghiệp vụ theo các bước",
+            "en": "Describe the business process step by step"
+          },
+          "max_points": 0.4,
+          "reference_answer": {
+            "vi": "Hai bên xác nhận hợp đồng tổng giá V, tiêu chí số lượng/chất lượng và deadline; buyer nạp V vào escrow (giả định tài trợ đầy đủ). Khi ký hợp đồng hợp lệ, release 0,3V; sau hàng đến kho đủ 1.000 hoặc theo điều khoản chấp nhận, kho ký chứng từ và buyer xác nhận → release 0,4V; kiểm định đạt → release 0,3V cuối. Nếu thiếu hàng/không đạt, khóa phần chưa trả, mở dispute, sửa chữa/thay thế, giảm giá hoặc hoàn tiền theo quyết định; khoản đã trả không tự đảo ngược, cần điều khoản bảo đảm/thu hồi ngoài chuỗi.",
+            "en": "The parties agree on total contract value `V`, quantity/quality criteria and deadlines; the buyer deposits `V` into escrow (assuming full funding). Once the contract is validly signed, release `0.3V`. When the goods arrive at the warehouse and the required 1,000 units (or the quantity specified in the contract) are confirmed, the warehouse signs the evidence and the buyer confirms receipt; release `0.4V`. After the inspection passes, release the final `0.3V`. If goods are missing or fail inspection, lock the unpaid balance and open a dispute. The parties may agree on repair/replacement, a price reduction or a refund. Amounts already paid are not automatically reversed; the agreement needs off-chain recovery/guarantee provisions."
+          }
+        },
+        {
+          "id": "states",
+          "criterion": {
+            "vi": "Xác định các trạng thái của Smart Contract",
+            "en": "Define smart contract states"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Created → Funded → ContractSigned/FirstPaid → WarehouseConfirmed/SecondPaid → QualityApproved → Completed; nhánh FailedInspection/Disputed → Settled/Refunded. Lưu paid[3] hoặc bitmap để mỗi milestone chỉ trả một lần.",
+            "en": "`Created → Funded → ContractSigned/FirstPaid → WarehouseConfirmed/SecondPaid → QualityApproved → Completed`; alternative branch: `FailedInspection/Disputed → Settled/Refunded`. Store `paid[3]` or a bitmap so each milestone is paid only once."
+          }
+        },
+        {
+          "id": "functions_conditions",
+          "criterion": {
+            "vi": "Đề xuất các hàm và điều kiện thực thi",
+            "en": "Propose functions and execution conditions"
+          },
+          "max_points": 0.3,
+          "reference_answer": {
+            "vi": "createContract(V,qty,deadlines); fund(); confirmSigning() hai bên; confirmArrival(proofHash,qty) chỉ logistics/buyer theo quyền; confirmQuality(proofHash,result) chỉ inspector được chỉ định; releaseMilestone(i) chỉ khi bằng chứng hợp lệ, milestone trước đã hoàn tất và chưa paid[i]; dispute/resolve/refundRemaining theo quyền và thời hạn. CEI trước transfer.",
+            "en": "`createContract(V,qty,deadlines)`; `fund()`; `confirmSigning()` by both parties; `confirmArrival(proofHash,qty)` by logistics/buyer under the defined permissions; `confirmQuality(proofHash,result)` by the designated inspector; `releaseMilestone(i)` only if evidence is valid, the previous milestone is complete and `paid[i]` is false; `dispute/resolve/refundRemaining` under permissions and deadlines. Apply CEI before transfers."
+          }
+        },
+        {
+          "id": "funds_assets",
+          "criterion": {
+            "vi": "Mô tả dòng tiền hoặc tài sản",
+            "en": "Describe flow of funds or assets"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Buyer → escrow V; escrow → seller 0,3V + 0,4V + 0,3V theo mốc; phần chưa giải ngân hoàn buyer hoặc chia khi dispute. Tổng chi không vượt V; xử lý phần dư do làm tròn ở mốc cuối.",
+            "en": "Buyer → escrow `V`; escrow → seller `0.3V + 0.4V + 0.3V` at the milestones. The unreleased balance is refunded to the buyer or split after a dispute. Total spending must not exceed `V`; handle rounding differences in the final milestone."
+          }
+        },
+        {
+          "id": "risks_security",
+          "criterion": {
+            "vi": "Phân tích rủi ro và giải pháp bảo mật",
+            "en": "Analyze risks and security measures"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Chứng từ giả, inspector thông đồng, double payment, sai deadline/chất lượng, khóa quỹ. Xác thực signer/chữ ký, hash chứng từ, phân quyền, multisig/trọng tài, timeout, SafeERC20/nonReentrant, event và quy trình pháp lý.",
+            "en": "Fake documents, collusion with the inspector, duplicate payments, incorrect deadlines/quality and locked funds. Authenticate signers/signatures, hash documents, apply role permissions, multisig/arbitration and timeouts, use SafeERC20/`nonReentrant`, emit events and define a legal process."
+          }
+        }
+      ],
+      "grading_mode": "self_assessment_rubric",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q56",
+      "number": 56,
+      "type": "written",
+      "category": "smart_contract_design",
+      "question": {
+        "vi": "Thiết kế Smart Contract quỹ đầu tư sử dụng ERC-4626 Vault\n\nMột quỹ đầu tư cho phép nhà đầu tư gửi USDC và nhận Share Token đại diện cho tỷ lệ sở hữu trong quỹ. Giá trị tài sản quỹ thay đổi theo kết quả đầu tư. Hãy thiết kế quy trình gửi vốn, phát hành share, cập nhật giá trị tài sản, rút vốn và phân bổ lợi nhuận.\n\n(Yêu cầu: Giải thích các hàm deposit(), mint(), withdraw(), redeem(), cơ chế định giá share và quản lý thanh khoản).",
+        "en": "Design an investment-fund smart contract using an ERC-4626 Vault.\n\nAn investment fund lets investors deposit USDC and receive Share Tokens representing their ownership percentage in the fund. The fund's asset value changes with investment performance. Design the process for deposits, share issuance, asset-value updates, withdrawals and profit allocation.\n\n**Requirements:** Explain `deposit()`, `mint()`, `withdraw()`, `redeem()`, share pricing and liquidity management."
+      },
+      "model_answer": {
+        "vi": "**1. Các bên và mục tiêu (0,2đ):** Nhà đầu tư, vault quản lý USDC, strategy manager, custodian/oracle nếu có, admin. Share ERC-20 đại diện tỷ lệ tài sản ròng, phân bổ lợi nhuận theo sở hữu.\n\n**2. Quy trình nghiệp vụ (0,4đ):** Investor approve USDC, deposit assets hoặc mint số shares yêu cầu. Vault đầu tư theo chiến lược đã phê duyệt; totalAssets tính tiền nhàn rỗi + tài sản chiến lược có thể quy đổi theo chính sách định giá, trừ nghĩa vụ thích hợp. Lợi nhuận làm tăng assets/share, lỗ làm giảm. Khi rút, investor dùng withdraw hoặc redeem, vault thu hồi thanh khoản nếu có thể; nếu hạn chế thanh khoản, giới hạn maxWithdraw/maxRedeem hoặc quy trình rút theo kỳ được công bố. Ví dụ 1.000 USDC/1.000 shares tăng lên 1.200 → 100 shares trị giá 120 USDC.\n\n**3. Trạng thái (0,2đ):** Active (deposit/redeem), Paused (dừng chức năng nhạy cảm), WithdrawalLimited nếu thanh khoản không đủ, Closed/Liquidating khi kết thúc quỹ. Không dùng pause để tùy tiện chiếm quyền rút.\n\n**4. Hàm và điều kiện (0,3đ):** deposit(assets,receiver) mint shares tương ứng; mint(shares,receiver) nhận assets cần thiết; withdraw(assets,receiver,owner) burn shares cần thiết; redeem(shares,receiver,owner) trả assets theo shares. totalAssets(), convertToShares(), convertToAssets(), preview*, max*; manager allocate/rebalance chỉ trong giới hạn và quyền, update NAV qua dữ liệu xác minh. Với A=totalAssets,S=totalSupply, shares≈assets×S/A, assets≈shares×A/S khi A,S>0; xử lý rounding, initial deposit, fee và slippage theo chuẩn.\n\n**5. Dòng tiền (0,2đ):** Investor → vault USDC → strategy theo giới hạn; strategy → vault gốc/lãi; vault → investor khi burn shares. Lợi nhuận phản ánh trong NAV/share, không cần loop phân phát cho tất cả. Không trả vượt tài sản/thanh khoản khả dụng.\n\n**6. Rủi ro và bảo mật (0,2đ):** Donation/inflation attack, định giá sai, strategy lỗ, thiếu thanh khoản, admin lạm quyền. Virtual shares/assets, minSharesOut, oracle độc lập, cap/whitelist strategy, multisig/timelock, SafeERC20/CEI, invariant totalAssets và share accounting; ERC-4626 không đảm bảo lợi nhuận.",
+        "en": "**1. Parties and objective (0.2 points):** Investors, a vault managing USDC, strategy manager, custodian/oracle if applicable and administrator. ERC-20 shares represent a fraction of net assets, and profits are reflected proportionally in share value.\n\n**2. Business process (0.4 points):** The investor approves USDC and calls `deposit` for assets or `mint` for a specified number of shares. The vault invests under an approved strategy. `totalAssets` includes idle cash plus strategy assets valued under the valuation policy, less relevant liabilities. Profit increases assets per share; losses decrease it. For withdrawal, the investor uses `withdraw` or `redeem`, and the vault retrieves liquidity where possible. If liquidity is limited, publish limits through `maxWithdraw`/`maxRedeem` or a periodic withdrawal process. Example: 1,000 USDC/1,000 shares grows to 1,200 USDC; 100 shares are worth 120 USDC.\n\n**3. States (0.2 points):** `Active` (deposits/redemptions), `Paused` (sensitive operations stopped), `WithdrawalLimited` (insufficient liquidity) and `Closed/Liquidating` when the fund ends. Pausing must not be used to arbitrarily seize withdrawal rights.\n\n**4. Functions and conditions (0.3 points):** `deposit(assets,receiver)` mints the corresponding shares; `mint(shares,receiver)` receives the required assets; `withdraw(assets,receiver,owner)` burns the required shares; `redeem(shares,receiver,owner)` returns assets for the specified shares. Also implement `totalAssets()`, `convertToShares()`, `convertToAssets()`, `preview*` and `max*`. The manager may allocate/rebalance only within approved limits and permissions; update NAV using verified data. For `A = totalAssets` and `S = totalSupply`, shares are approximately `assets × S/A` and assets are approximately `shares × A/S` when `A,S > 0`; handle rounding, initial deposits, fees and slippage under the standard.\n\n**5. Flow of funds/assets (0.2 points):** Investor → vault in USDC → strategy within defined limits; strategy → vault with principal/profit; vault → investor on share burn. Profit is reflected in NAV/share; there is no need to loop through all investors to distribute it. Never pay more than available assets/liquidity.\n\n**6. Risks and security (0.2 points):** Donation/inflation attacks, incorrect valuation, strategy losses, illiquidity and admin abuse. Use virtual shares/assets, `minSharesOut`, independent oracles, strategy caps/whitelists, multisig/timelock, SafeERC20/CEI and `totalAssets`/share-accounting invariants. ERC-4626 does not guarantee profit."
+      },
+      "answer_format": "markdown",
+      "max_points": 1.5,
+      "rubric": [
+        {
+          "id": "parties_objective",
+          "criterion": {
+            "vi": "Xác định các bên tham gia và mục tiêu nghiệp vụ",
+            "en": "Identify parties and business objective"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Nhà đầu tư, vault quản lý USDC, strategy manager, custodian/oracle nếu có, admin. Share ERC-20 đại diện tỷ lệ tài sản ròng, phân bổ lợi nhuận theo sở hữu.",
+            "en": "Investors, a vault managing USDC, strategy manager, custodian/oracle if applicable and administrator. ERC-20 shares represent a fraction of net assets, and profits are reflected proportionally in share value."
+          }
+        },
+        {
+          "id": "business_process",
+          "criterion": {
+            "vi": "Mô tả quy trình nghiệp vụ theo các bước",
+            "en": "Describe the business process step by step"
+          },
+          "max_points": 0.4,
+          "reference_answer": {
+            "vi": "Investor approve USDC, deposit assets hoặc mint số shares yêu cầu. Vault đầu tư theo chiến lược đã phê duyệt; totalAssets tính tiền nhàn rỗi + tài sản chiến lược có thể quy đổi theo chính sách định giá, trừ nghĩa vụ thích hợp. Lợi nhuận làm tăng assets/share, lỗ làm giảm. Khi rút, investor dùng withdraw hoặc redeem, vault thu hồi thanh khoản nếu có thể; nếu hạn chế thanh khoản, giới hạn maxWithdraw/maxRedeem hoặc quy trình rút theo kỳ được công bố. Ví dụ 1.000 USDC/1.000 shares tăng lên 1.200 → 100 shares trị giá 120 USDC.",
+            "en": "The investor approves USDC and calls `deposit` for assets or `mint` for a specified number of shares. The vault invests under an approved strategy. `totalAssets` includes idle cash plus strategy assets valued under the valuation policy, less relevant liabilities. Profit increases assets per share; losses decrease it. For withdrawal, the investor uses `withdraw` or `redeem`, and the vault retrieves liquidity where possible. If liquidity is limited, publish limits through `maxWithdraw`/`maxRedeem` or a periodic withdrawal process. Example: 1,000 USDC/1,000 shares grows to 1,200 USDC; 100 shares are worth 120 USDC."
+          }
+        },
+        {
+          "id": "states",
+          "criterion": {
+            "vi": "Xác định các trạng thái của Smart Contract",
+            "en": "Define smart contract states"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Active (deposit/redeem), Paused (dừng chức năng nhạy cảm), WithdrawalLimited nếu thanh khoản không đủ, Closed/Liquidating khi kết thúc quỹ. Không dùng pause để tùy tiện chiếm quyền rút.",
+            "en": "`Active` (deposits/redemptions), `Paused` (sensitive operations stopped), `WithdrawalLimited` (insufficient liquidity) and `Closed/Liquidating` when the fund ends. Pausing must not be used to arbitrarily seize withdrawal rights."
+          }
+        },
+        {
+          "id": "functions_conditions",
+          "criterion": {
+            "vi": "Đề xuất các hàm và điều kiện thực thi",
+            "en": "Propose functions and execution conditions"
+          },
+          "max_points": 0.3,
+          "reference_answer": {
+            "vi": "deposit(assets,receiver) mint shares tương ứng; mint(shares,receiver) nhận assets cần thiết; withdraw(assets,receiver,owner) burn shares cần thiết; redeem(shares,receiver,owner) trả assets theo shares. totalAssets(), convertToShares(), convertToAssets(), preview*, max*; manager allocate/rebalance chỉ trong giới hạn và quyền, update NAV qua dữ liệu xác minh. Với A=totalAssets,S=totalSupply, shares≈assets×S/A, assets≈shares×A/S khi A,S>0; xử lý rounding, initial deposit, fee và slippage theo chuẩn.",
+            "en": "`deposit(assets,receiver)` mints the corresponding shares; `mint(shares,receiver)` receives the required assets; `withdraw(assets,receiver,owner)` burns the required shares; `redeem(shares,receiver,owner)` returns assets for the specified shares. Also implement `totalAssets()`, `convertToShares()`, `convertToAssets()`, `preview*` and `max*`. The manager may allocate/rebalance only within approved limits and permissions; update NAV using verified data. For `A = totalAssets` and `S = totalSupply`, shares are approximately `assets × S/A` and assets are approximately `shares × A/S` when `A,S > 0`; handle rounding, initial deposits, fees and slippage under the standard."
+          }
+        },
+        {
+          "id": "funds_assets",
+          "criterion": {
+            "vi": "Mô tả dòng tiền hoặc tài sản",
+            "en": "Describe flow of funds or assets"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Investor → vault USDC → strategy theo giới hạn; strategy → vault gốc/lãi; vault → investor khi burn shares. Lợi nhuận phản ánh trong NAV/share, không cần loop phân phát cho tất cả. Không trả vượt tài sản/thanh khoản khả dụng.",
+            "en": "Investor → vault in USDC → strategy within defined limits; strategy → vault with principal/profit; vault → investor on share burn. Profit is reflected in NAV/share; there is no need to loop through all investors to distribute it. Never pay more than available assets/liquidity."
+          }
+        },
+        {
+          "id": "risks_security",
+          "criterion": {
+            "vi": "Phân tích rủi ro và giải pháp bảo mật",
+            "en": "Analyze risks and security measures"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Donation/inflation attack, định giá sai, strategy lỗ, thiếu thanh khoản, admin lạm quyền. Virtual shares/assets, minSharesOut, oracle độc lập, cap/whitelist strategy, multisig/timelock, SafeERC20/CEI, invariant totalAssets và share accounting; ERC-4626 không đảm bảo lợi nhuận.",
+            "en": "Donation/inflation attacks, incorrect valuation, strategy losses, illiquidity and admin abuse. Use virtual shares/assets, `minSharesOut`, independent oracles, strategy caps/whitelists, multisig/timelock, SafeERC20/CEI and `totalAssets`/share-accounting invariants. ERC-4626 does not guarantee profit."
+          }
+        }
+      ],
+      "grading_mode": "self_assessment_rubric",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q57",
+      "number": 57,
+      "type": "written",
+      "category": "smart_contract_design",
+      "question": {
+        "vi": "Thiết kế Smart Contract huy động vốn cộng đồng (Crowdfunding)\n\nMột startup muốn huy động 500.000 USDC trong vòng 60 ngày. Nếu đạt mục tiêu, startup được nhận vốn; nếu không đạt, nhà đầu tư được hoàn tiền. Hãy thiết kế quy trình góp vốn, kiểm tra mục tiêu, kết thúc chiến dịch, giải ngân và hoàn tiền.\n\n(Yêu cầu: Xác định trạng thái chiến dịch, hàm contribute(), finalize(), claimRefund(), withdrawFunds() và cách ngăn rút tiền trái phép).",
+        "en": "Design a crowdfunding smart contract.\n\nA startup wants to raise 500,000 USDC over 60 days. If the goal is reached, the startup receives the funds; otherwise, investors can claim refunds. Design the contribution, goal-checking, campaign-finalization, fund-release and refund process.\n\n**Requirements:** Define campaign states and the `contribute()`, `finalize()`, `claimRefund()` and `withdrawFunds()` functions, and explain how unauthorized withdrawals are prevented."
+      },
+      "model_answer": {
+        "vi": "**1. Các bên và mục tiêu (0,2đ):** Startup/beneficiary, contributors, crowdfunding contract; huy động 500.000 USDC trong 60 ngày, đạt mục tiêu mới giải ngân.\n\n**2. Quy trình nghiệp vụ (0,4đ):** Khởi tạo goal=500.000×10^6 (USDC 6 decimals giả định), deadline=start+60 days, beneficiary cố định. Người góp approve và contribute trước deadline, ghi contribution[user], totalRaised. Sau deadline, bất kỳ ai gọi finalize: totalRaised≥goal → Successful; ngược lại Failed. Successful: beneficiary gọi withdrawFunds một lần; Failed: từng contributor gọi claimRefund để nhận toàn bộ phần đã góp. Giả định không kết thúc sớm; nếu muốn giới hạn vượt goal cần quy định ngay khi tạo.\n\n**3. Trạng thái (0,2đ):** Funding → Successful → Withdrawn hoặc Funding → Failed; từng contributor có refunded/claimed flag (hoặc contribution=0). Không cho contribute sau hạn hay finalize hai lần.\n\n**4. Hàm và điều kiện (0,3đ):** contribute(amount) amount>0, Funding, block.timestamp<deadline, nhận USDC và cập nhật số thực nhận; finalize() chỉ Funding và timestamp≥deadline; claimRefund() chỉ Failed, contribution[msg.sender]>0, đặt 0 trước transfer; withdrawFunds() chỉ beneficiary, Successful, chưa rút, đặt Withdrawn trước chuyển. Không cho admin rút quỹ campaign khi chưa thành công.\n\n**5. Dòng tiền (0,2đ):** Contributors → contract; nếu đạt 500.000 trở lên → startup; nếu không → từng contributor. Tổng refund≤totalRaised và không dùng vòng lặp không giới hạn. Dùng số dư theo sổ cái chiến dịch, không coi donation ngoài luồng là contribution.\n\n**6. Rủi ro và bảo mật (0,2đ):** Rút trái phép, refund lặp, reentrancy, DoS vòng lặp, sai decimals, startup không thực hiện cam kết ngoài chuỗi. Role/beneficiary cố định, CEI/SafeERC20/nonReentrant, pull refund, event, kiểm thử biên goal/deadline; có điều khoản pháp lý cho nghĩa vụ ngoài chuỗi.",
+        "en": "**1. Parties and objective (0.2 points):** Startup/beneficiary, contributors and crowdfunding contract. Raise 500,000 USDC in 60 days; release funds only if the target is reached.\n\n**2. Business process (0.4 points):** Initialize `goal = 500,000 × 10^6` (assuming USDC has 6 decimals), `deadline = start + 60 days` and a fixed beneficiary. Contributors approve and call `contribute` before the deadline; record `contribution[user]` and `totalRaised`. After the deadline, anyone can call `finalize`: if `totalRaised ≥ goal`, state becomes `Successful`; otherwise, `Failed`. If successful, the beneficiary calls `withdrawFunds` once. If failed, each contributor calls `claimRefund` to recover their contribution. This design assumes no early termination; if overfunding is capped, that rule must be defined at initialization.\n\n**3. States (0.2 points):** `Funding → Successful → Withdrawn`, or `Funding → Failed`. Each contributor has a `refunded/claimed` flag (or their contribution is set to zero). No contributions after the deadline and no repeated finalization.\n\n**4. Functions and conditions (0.3 points):** `contribute(amount)` requires `amount > 0`, `Funding`, `block.timestamp < deadline`; receive USDC and update the actual amount received. `finalize()` requires `Funding` and `timestamp ≥ deadline`. `claimRefund()` requires `Failed` and `contribution[msg.sender] > 0`; set the contribution to zero before transfer. `withdrawFunds()` requires the fixed beneficiary, `Successful` and not previously withdrawn; set `Withdrawn` before transfer. Admins cannot withdraw campaign funds before success.\n\n**5. Flow of funds/assets (0.2 points):** Contributors → contract. If the target is met, contract → startup; otherwise, contract → each contributor. Total refunds must not exceed `totalRaised`, and do not use an unbounded payout loop. Use the campaign ledger; unsolicited transfers are not contributions.\n\n**6. Risks and security (0.2 points):** Unauthorized withdrawals, repeated refunds, reentrancy, loop-based DoS, incorrect decimals and failure by the startup to meet off-chain promises. Fix the beneficiary/roles, use CEI/SafeERC20/`nonReentrant`, pull refunds, emit events and test goal/deadline boundaries. Off-chain obligations need legal terms."
+      },
+      "answer_format": "markdown",
+      "max_points": 1.5,
+      "rubric": [
+        {
+          "id": "parties_objective",
+          "criterion": {
+            "vi": "Xác định các bên tham gia và mục tiêu nghiệp vụ",
+            "en": "Identify parties and business objective"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Startup/beneficiary, contributors, crowdfunding contract; huy động 500.000 USDC trong 60 ngày, đạt mục tiêu mới giải ngân.",
+            "en": "Startup/beneficiary, contributors and crowdfunding contract. Raise 500,000 USDC in 60 days; release funds only if the target is reached."
+          }
+        },
+        {
+          "id": "business_process",
+          "criterion": {
+            "vi": "Mô tả quy trình nghiệp vụ theo các bước",
+            "en": "Describe the business process step by step"
+          },
+          "max_points": 0.4,
+          "reference_answer": {
+            "vi": "Khởi tạo goal=500.000×10^6 (USDC 6 decimals giả định), deadline=start+60 days, beneficiary cố định. Người góp approve và contribute trước deadline, ghi contribution[user], totalRaised. Sau deadline, bất kỳ ai gọi finalize: totalRaised≥goal → Successful; ngược lại Failed. Successful: beneficiary gọi withdrawFunds một lần; Failed: từng contributor gọi claimRefund để nhận toàn bộ phần đã góp. Giả định không kết thúc sớm; nếu muốn giới hạn vượt goal cần quy định ngay khi tạo.",
+            "en": "Initialize `goal = 500,000 × 10^6` (assuming USDC has 6 decimals), `deadline = start + 60 days` and a fixed beneficiary. Contributors approve and call `contribute` before the deadline; record `contribution[user]` and `totalRaised`. After the deadline, anyone can call `finalize`: if `totalRaised ≥ goal`, state becomes `Successful`; otherwise, `Failed`. If successful, the beneficiary calls `withdrawFunds` once. If failed, each contributor calls `claimRefund` to recover their contribution. This design assumes no early termination; if overfunding is capped, that rule must be defined at initialization."
+          }
+        },
+        {
+          "id": "states",
+          "criterion": {
+            "vi": "Xác định các trạng thái của Smart Contract",
+            "en": "Define smart contract states"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Funding → Successful → Withdrawn hoặc Funding → Failed; từng contributor có refunded/claimed flag (hoặc contribution=0). Không cho contribute sau hạn hay finalize hai lần.",
+            "en": "`Funding → Successful → Withdrawn`, or `Funding → Failed`. Each contributor has a `refunded/claimed` flag (or their contribution is set to zero). No contributions after the deadline and no repeated finalization."
+          }
+        },
+        {
+          "id": "functions_conditions",
+          "criterion": {
+            "vi": "Đề xuất các hàm và điều kiện thực thi",
+            "en": "Propose functions and execution conditions"
+          },
+          "max_points": 0.3,
+          "reference_answer": {
+            "vi": "contribute(amount) amount>0, Funding, block.timestamp<deadline, nhận USDC và cập nhật số thực nhận; finalize() chỉ Funding và timestamp≥deadline; claimRefund() chỉ Failed, contribution[msg.sender]>0, đặt 0 trước transfer; withdrawFunds() chỉ beneficiary, Successful, chưa rút, đặt Withdrawn trước chuyển. Không cho admin rút quỹ campaign khi chưa thành công.",
+            "en": "`contribute(amount)` requires `amount > 0`, `Funding`, `block.timestamp < deadline`; receive USDC and update the actual amount received. `finalize()` requires `Funding` and `timestamp ≥ deadline`. `claimRefund()` requires `Failed` and `contribution[msg.sender] > 0`; set the contribution to zero before transfer. `withdrawFunds()` requires the fixed beneficiary, `Successful` and not previously withdrawn; set `Withdrawn` before transfer. Admins cannot withdraw campaign funds before success."
+          }
+        },
+        {
+          "id": "funds_assets",
+          "criterion": {
+            "vi": "Mô tả dòng tiền hoặc tài sản",
+            "en": "Describe flow of funds or assets"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Contributors → contract; nếu đạt 500.000 trở lên → startup; nếu không → từng contributor. Tổng refund≤totalRaised và không dùng vòng lặp không giới hạn. Dùng số dư theo sổ cái chiến dịch, không coi donation ngoài luồng là contribution.",
+            "en": "Contributors → contract. If the target is met, contract → startup; otherwise, contract → each contributor. Total refunds must not exceed `totalRaised`, and do not use an unbounded payout loop. Use the campaign ledger; unsolicited transfers are not contributions."
+          }
+        },
+        {
+          "id": "risks_security",
+          "criterion": {
+            "vi": "Phân tích rủi ro và giải pháp bảo mật",
+            "en": "Analyze risks and security measures"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Rút trái phép, refund lặp, reentrancy, DoS vòng lặp, sai decimals, startup không thực hiện cam kết ngoài chuỗi. Role/beneficiary cố định, CEI/SafeERC20/nonReentrant, pull refund, event, kiểm thử biên goal/deadline; có điều khoản pháp lý cho nghĩa vụ ngoài chuỗi.",
+            "en": "Unauthorized withdrawals, repeated refunds, reentrancy, loop-based DoS, incorrect decimals and failure by the startup to meet off-chain promises. Fix the beneficiary/roles, use CEI/SafeERC20/`nonReentrant`, pull refunds, emit events and test goal/deadline boundaries. Off-chain obligations need legal terms."
+          }
+        }
+      ],
+      "grading_mode": "self_assessment_rubric",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q58",
+      "number": 58,
+      "type": "written",
+      "category": "smart_contract_design",
+      "question": {
+        "vi": "Thiết kế Smart Contract chia nhỏ quyền lợi đầu tư bất động sản\n\nMột công ty muốn huy động vốn cho bất động sản trị giá 20 tỷ đồng thông qua token đại diện cho quyền lợi kinh tế của nhà đầu tư. Hãy thiết kế quy trình phát hành token, xác minh nhà đầu tư, phân phối token, nhận doanh thu cho thuê và phân chia lợi nhuận theo tỷ lệ nắm giữ.\n\n(Yêu cầu: Lựa chọn chuẩn token, thiết kế phân quyền, cơ chế phân phối lợi nhuận và kiểm soát chuyển nhượng theo quy định pháp lý).",
+        "en": "Design a smart contract for fractional real-estate investment rights.\n\nA company wants to raise funds for a property worth VND 20 billion by issuing tokens representing investors' economic interests. Design the token issuance, investor verification, distribution, rental-income collection and profit allocation according to ownership share.\n\n**Requirements:** Choose a token standard, design permissions, define profit distribution and control transfers under applicable law."
+      },
+      "model_answer": {
+        "vi": "**1. Các bên và mục tiêu (0,2đ):** Công ty/SPV nắm tài sản, custodian, investor đã KYC, đơn vị quản lý cho thuê/kiểm toán, contract và cơ quan pháp lý. Token đại diện quyền lợi kinh tế của bất động sản 20 tỷ VND, không mặc định là giấy chứng nhận sở hữu.\n\n**2. Quy trình nghiệp vụ (0,4đ):** SPV xác lập quyền pháp lý và điều khoản phân chia; thiết kế ERC-20 permissioned, ví dụ 2 triệu token × 10.000 VND giá danh nghĩa (giả định toàn bộ 20 tỷ được token hóa). Investor KYC/AML, whitelist địa chỉ, nạp phương tiện thanh toán hợp lệ → mint/phân phối theo số đăng ký; hạn chế chuyển chỉ giữa ví đủ điều kiện. Công ty thu tiền thuê off-chain, xác minh doanh thu ròng sau chi phí, nạp quỹ phân phối stablecoin. Chốt quyền theo snapshot/checkpoint tại kỳ, investor claim theo tỷ lệ nắm giữ tại thời điểm chốt. Nếu bán tài sản/kết thúc dự án, phân bổ theo hợp đồng pháp lý.\n\n**3. Trạng thái (0,2đ):** Offering → Active → Closed/Liquidating; investor PendingKYC/Whitelisted/Revoked; kỳ phân phối Pending → Funded → Claimable/Closed. Revoked xử lý theo quy định, không tước tài sản tùy ý.\n\n**4. Hàm và điều kiện (0,3đ):** approveInvestor/revokeInvestor chỉ compliance; subscribe(amount) đúng whitelist/cap; mint chỉ issuer; transfer kiểm tra cả from/to được phép (ngoại lệ mint/burn được kiểm soát); fundDistribution(period,amount) chỉ quỹ; setRecordDate/snapshot; claimDividend(period) kiểm tra quyền snapshot, chưa claim và kỳ đã fund; redeem/liquidate theo pháp lý. D_i=netDistribution×balance_i(snapshot)/eligibleSupply(snapshot), xử lý rounding và phần dư.\n\n**5. Dòng tiền (0,2đ):** Investor → SPV/escrow theo quy định → tài sản thật; SPV → investor token. Người thuê → SPV (off-chain) → quỹ lợi nhuận đã xác minh → investor qua claim. Chuyển đổi VND/stablecoin cần tỷ giá và quy trình được phép.\n\n**6. Rủi ro và bảo mật (0,2đ):** RWA không có bảo chứng, pháp lý/lưu ký, oracle/tỷ giá, KYC, phân phối trùng, quản trị. Audit tài sản, hợp đồng pháp lý, xác thực báo cáo, snapshot chống chuyển token nhận hai lần, multisig, SafeERC20/CEI; bảo mật PII ngoài chain.",
+        "en": "**1. Parties and objective (0.2 points):** Company/SPV holding the asset, custodian, KYC-approved investors, rental manager/auditor, contract and relevant legal authorities. The token represents economic rights in a VND 20 billion property; it is not automatically a property title.\n\n**2. Business process (0.4 points):** The SPV establishes legal rights and distribution terms. Design a permissioned ERC-20; for example, 2 million tokens at a nominal value of VND 10,000 each (assuming the entire VND 20 billion is tokenized). Investors complete KYC/AML and their addresses are whitelisted. They contribute through an approved payment method and receive tokens according to their subscriptions. Transfers are restricted to eligible wallets. The company collects rent off-chain, verifies net revenue after expenses and funds a stablecoin distribution pool. Use a snapshot/checkpoint at each record date; investors claim according to the balance held at that date. On sale of the property or project termination, distribute proceeds under the legal agreement.\n\n**3. States (0.2 points):** `Offering → Active → Closed/Liquidating`; investor status `PendingKYC/Whitelisted/Revoked`; distribution period `Pending → Funded → Claimable/Closed`. Revocation must follow the rules and must not arbitrarily confiscate assets.\n\n**4. Functions and conditions (0.3 points):** `approveInvestor/revokeInvestor`—compliance role; `subscribe(amount)`—whitelisted address and within cap; `mint`—issuer only; `transfer` checks that both `from` and `to` are eligible (with controlled mint/burn exceptions); `fundDistribution(period,amount)`—fund role; `setRecordDate/snapshot`; `claimDividend(period)` checks snapshot entitlement, unpaid status and funded period; `redeem/liquidate` under legal terms. `D_i = netDistribution × balance_i(snapshot)/eligibleSupply(snapshot)`, with rounding and residual handling.\n\n**5. Flow of funds/assets (0.2 points):** Investor → SPV/escrow through an approved process → real asset; SPV → investor token. Tenant → SPV off-chain → verified profit pool → investor through claims. Conversion between VND and stablecoins requires an authorized exchange-rate and payment process.\n\n**6. Risks and security (0.2 points):** RWA without real backing, legal/custody risks, oracle/exchange-rate risk, KYC, duplicate distributions and governance. Audit the asset, use legal contracts, verify reports, use snapshots to prevent duplicate claims, multisig, SafeERC20/CEI and keep PII off-chain."
+      },
+      "answer_format": "markdown",
+      "max_points": 1.5,
+      "rubric": [
+        {
+          "id": "parties_objective",
+          "criterion": {
+            "vi": "Xác định các bên tham gia và mục tiêu nghiệp vụ",
+            "en": "Identify parties and business objective"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Công ty/SPV nắm tài sản, custodian, investor đã KYC, đơn vị quản lý cho thuê/kiểm toán, contract và cơ quan pháp lý. Token đại diện quyền lợi kinh tế của bất động sản 20 tỷ VND, không mặc định là giấy chứng nhận sở hữu.",
+            "en": "Company/SPV holding the asset, custodian, KYC-approved investors, rental manager/auditor, contract and relevant legal authorities. The token represents economic rights in a VND 20 billion property; it is not automatically a property title."
+          }
+        },
+        {
+          "id": "business_process",
+          "criterion": {
+            "vi": "Mô tả quy trình nghiệp vụ theo các bước",
+            "en": "Describe the business process step by step"
+          },
+          "max_points": 0.4,
+          "reference_answer": {
+            "vi": "SPV xác lập quyền pháp lý và điều khoản phân chia; thiết kế ERC-20 permissioned, ví dụ 2 triệu token × 10.000 VND giá danh nghĩa (giả định toàn bộ 20 tỷ được token hóa). Investor KYC/AML, whitelist địa chỉ, nạp phương tiện thanh toán hợp lệ → mint/phân phối theo số đăng ký; hạn chế chuyển chỉ giữa ví đủ điều kiện. Công ty thu tiền thuê off-chain, xác minh doanh thu ròng sau chi phí, nạp quỹ phân phối stablecoin. Chốt quyền theo snapshot/checkpoint tại kỳ, investor claim theo tỷ lệ nắm giữ tại thời điểm chốt. Nếu bán tài sản/kết thúc dự án, phân bổ theo hợp đồng pháp lý.",
+            "en": "The SPV establishes legal rights and distribution terms. Design a permissioned ERC-20; for example, 2 million tokens at a nominal value of VND 10,000 each (assuming the entire VND 20 billion is tokenized). Investors complete KYC/AML and their addresses are whitelisted. They contribute through an approved payment method and receive tokens according to their subscriptions. Transfers are restricted to eligible wallets. The company collects rent off-chain, verifies net revenue after expenses and funds a stablecoin distribution pool. Use a snapshot/checkpoint at each record date; investors claim according to the balance held at that date. On sale of the property or project termination, distribute proceeds under the legal agreement."
+          }
+        },
+        {
+          "id": "states",
+          "criterion": {
+            "vi": "Xác định các trạng thái của Smart Contract",
+            "en": "Define smart contract states"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Offering → Active → Closed/Liquidating; investor PendingKYC/Whitelisted/Revoked; kỳ phân phối Pending → Funded → Claimable/Closed. Revoked xử lý theo quy định, không tước tài sản tùy ý.",
+            "en": "`Offering → Active → Closed/Liquidating`; investor status `PendingKYC/Whitelisted/Revoked`; distribution period `Pending → Funded → Claimable/Closed`. Revocation must follow the rules and must not arbitrarily confiscate assets."
+          }
+        },
+        {
+          "id": "functions_conditions",
+          "criterion": {
+            "vi": "Đề xuất các hàm và điều kiện thực thi",
+            "en": "Propose functions and execution conditions"
+          },
+          "max_points": 0.3,
+          "reference_answer": {
+            "vi": "approveInvestor/revokeInvestor chỉ compliance; subscribe(amount) đúng whitelist/cap; mint chỉ issuer; transfer kiểm tra cả from/to được phép (ngoại lệ mint/burn được kiểm soát); fundDistribution(period,amount) chỉ quỹ; setRecordDate/snapshot; claimDividend(period) kiểm tra quyền snapshot, chưa claim và kỳ đã fund; redeem/liquidate theo pháp lý. D_i=netDistribution×balance_i(snapshot)/eligibleSupply(snapshot), xử lý rounding và phần dư.",
+            "en": "`approveInvestor/revokeInvestor`—compliance role; `subscribe(amount)`—whitelisted address and within cap; `mint`—issuer only; `transfer` checks that both `from` and `to` are eligible (with controlled mint/burn exceptions); `fundDistribution(period,amount)`—fund role; `setRecordDate/snapshot`; `claimDividend(period)` checks snapshot entitlement, unpaid status and funded period; `redeem/liquidate` under legal terms. `D_i = netDistribution × balance_i(snapshot)/eligibleSupply(snapshot)`, with rounding and residual handling."
+          }
+        },
+        {
+          "id": "funds_assets",
+          "criterion": {
+            "vi": "Mô tả dòng tiền hoặc tài sản",
+            "en": "Describe flow of funds or assets"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Investor → SPV/escrow theo quy định → tài sản thật; SPV → investor token. Người thuê → SPV (off-chain) → quỹ lợi nhuận đã xác minh → investor qua claim. Chuyển đổi VND/stablecoin cần tỷ giá và quy trình được phép.",
+            "en": "Investor → SPV/escrow through an approved process → real asset; SPV → investor token. Tenant → SPV off-chain → verified profit pool → investor through claims. Conversion between VND and stablecoins requires an authorized exchange-rate and payment process."
+          }
+        },
+        {
+          "id": "risks_security",
+          "criterion": {
+            "vi": "Phân tích rủi ro và giải pháp bảo mật",
+            "en": "Analyze risks and security measures"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "RWA không có bảo chứng, pháp lý/lưu ký, oracle/tỷ giá, KYC, phân phối trùng, quản trị. Audit tài sản, hợp đồng pháp lý, xác thực báo cáo, snapshot chống chuyển token nhận hai lần, multisig, SafeERC20/CEI; bảo mật PII ngoài chain.",
+            "en": "RWA without real backing, legal/custody risks, oracle/exchange-rate risk, KYC, duplicate distributions and governance. Audit the asset, use legal contracts, verify reports, use snapshots to prevent duplicate claims, multisig, SafeERC20/CEI and keep PII off-chain."
+          }
+        }
+      ],
+      "grading_mode": "self_assessment_rubric",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q59",
+      "number": 59,
+      "type": "written",
+      "category": "smart_contract_design",
+      "question": {
+        "vi": "Thiết kế Smart Contract trả lương tự động\n\nMột doanh nghiệp trả lương hàng tháng cho 100 nhân viên bằng stablecoin. Hãy thiết kế hệ thống Smart Contract quản lý danh sách nhân viên, mức lương, kỳ trả lương, quỹ tiền lương và việc rút lương của từng nhân viên.\n\n(Yêu cầu: Đề xuất các hàm đăng ký nhân viên, nạp quỹ, xác nhận kỳ lương, claimSalary() và xử lý nghỉ việc, thay đổi lương hoặc thiếu ngân sách).",
+        "en": "Design an automated payroll smart contract.\n\nA company pays 100 employees monthly in stablecoins. Design a smart-contract system to manage the employee list, salaries, payroll periods, payroll funding and each employee's salary withdrawal.\n\n**Requirements:** Propose employee-registration, funding and payroll-period confirmation functions, `claimSalary()`, and handling of termination, salary changes or insufficient funds."
+      },
+      "model_answer": {
+        "vi": "**1. Các bên và mục tiêu (0,2đ):** Employer/HR, finance/payroll admin, 100 nhân viên và contract. Trả lương stablecoin hàng tháng chính xác, từng người tự claim, không rút trùng.\n\n**2. Quy trình nghiệp vụ (0,4đ):** HR đăng ký wallet, mức lương, ngày hiệu lực. Finance xác nhận kỳ lương và tạo entitlement riêng cho mỗi nhân viên theo mức lương/điều chỉnh đã duyệt tại kỳ; nạp đủ tổng payroll. Sau khi khóa bảng lương và tới ngày trả, mỗi nhân viên gọi claimSalary(period). Thay đổi lương chỉ có hiệu lực kỳ tương lai hoặc theo quyết toán rõ ràng; nghỉ việc chốt lương đến ngày nghỉ và giữ quyền claim đã phát sinh. Thiếu quỹ: không mở kỳ claim cho đến khi đủ tiền (giả định không trả một phần), báo finance bổ sung.\n\n**3. Trạng thái (0,2đ):** Employee Active/Inactive; kỳ Draft → Confirmed → Funded → Claimable → Closed; nếu thiếu quỹ FundingPending. Claim individual Unclaimed/Claimed; có thể đóng khi tất cả entitlement đã thanh toán hoặc theo quy định công bố.\n\n**4. Hàm và điều kiện (0,3đ):** addEmployee(addr,salary) onlyHR; updateSalary(addr,new,fromPeriod); deactivateEmployee(addr); fundPayroll(amount) finance; confirmPeriod(period,entitlements) kiểm tra chưa khóa, lưu snapshot/mapping hoặc Merkle root; openClaims(period) đến hạn và reserve đủ; claimSalary(period[,proof]) chỉ người có quyền, chưa claim, cập nhật claimed trước transfer. Hàm rescue chỉ tiền dư ngoài nghĩa vụ, không rút reserve. Không loop thanh toán tất cả trong một transaction.\n\n**5. Dòng tiền (0,2đ):** Employer → payroll contract quỹ stablecoin; khi claim, contract → từng nhân viên đúng số entitlement. Reserve theo kỳ; tổng chi≤quỹ kỳ, tránh dùng quỹ kỳ khác.\n\n**6. Rủi ro và bảo mật (0,2đ):** Lộ lương, HR thay dữ liệu, thiếu quỹ, địa chỉ sai, double claim, DoS. Role tách HR/finance, duyệt multisig, snapshot bất biến sau xác nhận, pull claim, CEI/SafeERC20, kiểm thử tổng nghĩa vụ. Blockchain công khai: hạn chế dữ liệu cá nhân, dùng commitment/giải pháp quyền riêng tư phù hợp; Merkle proof không tự làm số tiền bí mật.",
+        "en": "**1. Parties and objective (0.2 points):** Employer/HR, finance/payroll administrator, 100 employees and the contract. Pay stablecoin salaries accurately each month; let each employee claim individually and prevent duplicate withdrawals.\n\n**2. Business process (0.4 points):** HR registers each wallet, salary and effective date. Finance confirms the payroll period and creates an entitlement for each employee based on the salary/adjustments approved for that period; the employer funds the full payroll. Once the payroll is locked and the payment date arrives, each employee calls `claimSalary(period)`. Salary changes apply only to future periods or through a clearly defined settlement. On termination, calculate salary through the termination date and preserve already-earned claims. If funds are insufficient, do not open the claim period until fully funded (assuming partial payments are not supported); notify finance to add funds.\n\n**3. States (0.2 points):** Employee: `Active/Inactive`. Payroll period: `Draft → Confirmed → Funded → Claimable → Closed`; if underfunded, `FundingPending`. Each employee's claim: `Unclaimed/Claimed`. A period may close when all entitlements are paid or under the published rules.\n\n**4. Functions and conditions (0.3 points):** `addEmployee(addr,salary)`—HR only; `updateSalary(addr,new,fromPeriod)`; `deactivateEmployee(addr)`; `fundPayroll(amount)`—finance; `confirmPeriod(period,entitlements)` checks that the period is not locked and stores a snapshot/mapping or Merkle root; `openClaims(period)` only when due and fully reserved; `claimSalary(period[,proof])` only by an entitled employee who has not claimed, setting `claimed` before transfer. A rescue function may withdraw only surplus funds outside liabilities, never reserved payroll. Do not loop through all employees to pay them in one transaction.\n\n**5. Flow of funds/assets (0.2 points):** Employer → payroll contract's stablecoin pool; when claimed, contract → each employee for the exact entitlement. Reserve funds by period; total payments must not exceed that period's pool, and one period's funds must not be used for another.\n\n**6. Risks and security (0.2 points):** Salary disclosure, HR data manipulation, insufficient funds, wrong addresses, duplicate claims and DoS. Separate HR/finance roles, use multisig approval, make snapshots immutable after confirmation, use pull claims and CEI/SafeERC20, and test total liabilities. Blockchain is public: minimize personal data and use commitments/privacy solutions where suitable; a Merkle proof does not make the salary amount secret by itself."
+      },
+      "answer_format": "markdown",
+      "max_points": 1.5,
+      "rubric": [
+        {
+          "id": "parties_objective",
+          "criterion": {
+            "vi": "Xác định các bên tham gia và mục tiêu nghiệp vụ",
+            "en": "Identify parties and business objective"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Employer/HR, finance/payroll admin, 100 nhân viên và contract. Trả lương stablecoin hàng tháng chính xác, từng người tự claim, không rút trùng.",
+            "en": "Employer/HR, finance/payroll administrator, 100 employees and the contract. Pay stablecoin salaries accurately each month; let each employee claim individually and prevent duplicate withdrawals."
+          }
+        },
+        {
+          "id": "business_process",
+          "criterion": {
+            "vi": "Mô tả quy trình nghiệp vụ theo các bước",
+            "en": "Describe the business process step by step"
+          },
+          "max_points": 0.4,
+          "reference_answer": {
+            "vi": "HR đăng ký wallet, mức lương, ngày hiệu lực. Finance xác nhận kỳ lương và tạo entitlement riêng cho mỗi nhân viên theo mức lương/điều chỉnh đã duyệt tại kỳ; nạp đủ tổng payroll. Sau khi khóa bảng lương và tới ngày trả, mỗi nhân viên gọi claimSalary(period). Thay đổi lương chỉ có hiệu lực kỳ tương lai hoặc theo quyết toán rõ ràng; nghỉ việc chốt lương đến ngày nghỉ và giữ quyền claim đã phát sinh. Thiếu quỹ: không mở kỳ claim cho đến khi đủ tiền (giả định không trả một phần), báo finance bổ sung.",
+            "en": "HR registers each wallet, salary and effective date. Finance confirms the payroll period and creates an entitlement for each employee based on the salary/adjustments approved for that period; the employer funds the full payroll. Once the payroll is locked and the payment date arrives, each employee calls `claimSalary(period)`. Salary changes apply only to future periods or through a clearly defined settlement. On termination, calculate salary through the termination date and preserve already-earned claims. If funds are insufficient, do not open the claim period until fully funded (assuming partial payments are not supported); notify finance to add funds."
+          }
+        },
+        {
+          "id": "states",
+          "criterion": {
+            "vi": "Xác định các trạng thái của Smart Contract",
+            "en": "Define smart contract states"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Employee Active/Inactive; kỳ Draft → Confirmed → Funded → Claimable → Closed; nếu thiếu quỹ FundingPending. Claim individual Unclaimed/Claimed; có thể đóng khi tất cả entitlement đã thanh toán hoặc theo quy định công bố.",
+            "en": "Employee: `Active/Inactive`. Payroll period: `Draft → Confirmed → Funded → Claimable → Closed`; if underfunded, `FundingPending`. Each employee's claim: `Unclaimed/Claimed`. A period may close when all entitlements are paid or under the published rules."
+          }
+        },
+        {
+          "id": "functions_conditions",
+          "criterion": {
+            "vi": "Đề xuất các hàm và điều kiện thực thi",
+            "en": "Propose functions and execution conditions"
+          },
+          "max_points": 0.3,
+          "reference_answer": {
+            "vi": "addEmployee(addr,salary) onlyHR; updateSalary(addr,new,fromPeriod); deactivateEmployee(addr); fundPayroll(amount) finance; confirmPeriod(period,entitlements) kiểm tra chưa khóa, lưu snapshot/mapping hoặc Merkle root; openClaims(period) đến hạn và reserve đủ; claimSalary(period[,proof]) chỉ người có quyền, chưa claim, cập nhật claimed trước transfer. Hàm rescue chỉ tiền dư ngoài nghĩa vụ, không rút reserve. Không loop thanh toán tất cả trong một transaction.",
+            "en": "`addEmployee(addr,salary)`—HR only; `updateSalary(addr,new,fromPeriod)`; `deactivateEmployee(addr)`; `fundPayroll(amount)`—finance; `confirmPeriod(period,entitlements)` checks that the period is not locked and stores a snapshot/mapping or Merkle root; `openClaims(period)` only when due and fully reserved; `claimSalary(period[,proof])` only by an entitled employee who has not claimed, setting `claimed` before transfer. A rescue function may withdraw only surplus funds outside liabilities, never reserved payroll. Do not loop through all employees to pay them in one transaction."
+          }
+        },
+        {
+          "id": "funds_assets",
+          "criterion": {
+            "vi": "Mô tả dòng tiền hoặc tài sản",
+            "en": "Describe flow of funds or assets"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Employer → payroll contract quỹ stablecoin; khi claim, contract → từng nhân viên đúng số entitlement. Reserve theo kỳ; tổng chi≤quỹ kỳ, tránh dùng quỹ kỳ khác.",
+            "en": "Employer → payroll contract's stablecoin pool; when claimed, contract → each employee for the exact entitlement. Reserve funds by period; total payments must not exceed that period's pool, and one period's funds must not be used for another."
+          }
+        },
+        {
+          "id": "risks_security",
+          "criterion": {
+            "vi": "Phân tích rủi ro và giải pháp bảo mật",
+            "en": "Analyze risks and security measures"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Lộ lương, HR thay dữ liệu, thiếu quỹ, địa chỉ sai, double claim, DoS. Role tách HR/finance, duyệt multisig, snapshot bất biến sau xác nhận, pull claim, CEI/SafeERC20, kiểm thử tổng nghĩa vụ. Blockchain công khai: hạn chế dữ liệu cá nhân, dùng commitment/giải pháp quyền riêng tư phù hợp; Merkle proof không tự làm số tiền bí mật.",
+            "en": "Salary disclosure, HR data manipulation, insufficient funds, wrong addresses, duplicate claims and DoS. Separate HR/finance roles, use multisig approval, make snapshots immutable after confirmation, use pull claims and CEI/SafeERC20, and test total liabilities. Blockchain is public: minimize personal data and use commitments/privacy solutions where suitable; a Merkle proof does not make the salary amount secret by itself."
+          }
+        }
+      ],
+      "grading_mode": "self_assessment_rubric",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q60",
+      "number": 60,
+      "type": "written",
+      "category": "smart_contract_design",
+      "question": {
+        "vi": "Thiết kế Smart Contract DAO quản lý ngân sách\n\nMột tổ chức DAO có ngân sách 1 triệu USDC. Các thành viên được quyền đề xuất khoản chi và biểu quyết trước khi giải ngân. Hãy thiết kế quy trình tạo đề xuất, kiểm tra quyền biểu quyết, bỏ phiếu, xác định kết quả và thực hiện thanh toán.\n\n( Yêu cầu: Xác định cơ chế voting power, quorum, thời gian biểu quyết, timelock, chống thực thi trùng lặp và quyền dừng khẩn cấp).",
+        "en": "Design a DAO treasury-management smart contract.\n\nA DAO has a budget of 1 million USDC. Members can propose expenditures and vote before funds are released. Design proposal creation, voting-power verification, voting, outcome determination and payment execution.\n\n**Requirements:** Define voting power, quorum, voting period, timelock, duplicate-execution prevention and emergency-pause authority."
+      },
+      "model_answer": {
+        "vi": "**1. Các bên và mục tiêu (0,2đ):** DAO members/delegates, Governor, Timelock, Treasury chứa 1 triệu USDC, guardian có quyền dừng giới hạn. Khoản chi chỉ giải ngân sau đề xuất hợp lệ và biểu quyết.\n\n**2. Quy trình nghiệp vụ (0,4đ):** Thành viên đạt proposalThreshold tạo đề xuất recipient, amount, mục đích và calldata/hash. Sau votingDelay, chốt voting power tại snapshot/checkpoint và mở votingPeriod; mỗi địa chỉ bỏ phiếu theo quyền đã chốt. Hết hạn, kiểm tra quorum và tỷ lệ ủng hộ theo quy tắc, nếu đạt thì queue Timelock, hết delay thì execute chi tiền đúng proposal; nếu không đạt Defeated. Guardian chỉ pause/cancel theo điều kiện khẩn cấp, không tự duyệt chi.\n\n**3. Trạng thái (0,2đ):** Pending → Active → Succeeded → Queued → Executed; nhánh Defeated/Cancelled/Expired. Treasury Active/Paused. Mỗi proposalId duy nhất và thực thi một lần.\n\n**4. Hàm và điều kiện (0,3đ):** propose(to,amount,descriptionHash) votingPower≥threshold; castVote(id,support) trong thời gian, chưa vote hoặc quy tắc đổi phiếu được kiểm soát, dùng getPastVotes; finalize/state(id) sau kỳ; queue(id) chỉ Succeeded; execute(id) chỉ Timelock đủ delay, chưa executed, amount≤availableBudget, đúng calldata; emergencyPause chỉ guardian/multisig, có giới hạn và quy trình unpause. Ví dụ quorum 20% tổng voting power, pass khi for>against, timelock 48h (tham số minh họa, đề không ấn định).\n\n**5. Dòng tiền (0,2đ):** Treasury giữ 1 triệu USDC → người nhận chỉ theo proposal đã thông qua; ghi chi đã thực thi và ngân sách còn lại. Nếu nhiều proposal được duyệt, reserve/kiểm tra ngân sách lúc execute để không chi vượt quỹ.\n\n**6. Rủi ro và bảo mật (0,2đ):** Flash-loan governance, vote buying, low-turnout capture, thao túng admin, replay execution. ERC20Votes checkpoint, delay/quorum/timelock, multisig, proposal hash, CEI/SafeERC20 và invariant không giải ngân ngoài proposal. Guardian không được có quyền rút tiền tùy ý.",
+        "en": "**1. Parties and objective (0.2 points):** DAO members/delegates, Governor, Timelock, Treasury holding 1 million USDC and a guardian with limited pause authority. Funds may be released only after a valid proposal and vote.\n\n**2. Business process (0.4 points):** A member meeting `proposalThreshold` creates a proposal specifying recipient, amount, purpose and calldata/hash. After `votingDelay`, voting power is fixed at a snapshot/checkpoint and `votingPeriod` begins. Each address votes using the fixed voting power. At the end, check quorum and the support ratio under the rules. If passed, queue the proposal in Timelock; after the delay, execute the exact approved payment. Otherwise, mark it `Defeated`. The guardian may pause/cancel only under emergency conditions and cannot approve spending independently.\n\n**3. States (0.2 points):** `Pending → Active → Succeeded → Queued → Executed`, with branches `Defeated/Cancelled/Expired`. Treasury state is `Active/Paused`. Each proposal ID is unique and can be executed only once.\n\n**4. Functions and conditions (0.3 points):** `propose(to,amount,descriptionHash)` requires voting power ≥ threshold; `castVote(id,support)` only during the voting period and subject to one-vote/change-vote rules, using `getPastVotes`; `finalize/state(id)` after the period; `queue(id)` only for `Succeeded`; `execute(id)` only after the Timelock delay, if not already executed, `amount ≤ availableBudget` and calldata matches; `emergencyPause` only by guardian/multisig under limited conditions, with an unpause process. Example parameters: quorum = 20% of total voting power, pass if for > against, Timelock = 48 hours. These are illustrative; the question does not prescribe them.\n\n**5. Flow of funds/assets (0.2 points):** Treasury holds 1 million USDC → recipient receives funds only under an approved proposal. Record executed spending and remaining budget. If multiple proposals pass, reserve/check the budget at execution to prevent overspending.\n\n**6. Risks and security (0.2 points):** Flash-loan governance, vote buying, low-turnout capture, admin manipulation and replayed execution. Use ERC20Votes checkpoints, delay/quorum/timelock, multisig, proposal hashes, CEI/SafeERC20 and an invariant that no payment occurs outside an approved proposal. The guardian must not have unrestricted withdrawal power."
+      },
+      "answer_format": "markdown",
+      "max_points": 1.5,
+      "rubric": [
+        {
+          "id": "parties_objective",
+          "criterion": {
+            "vi": "Xác định các bên tham gia và mục tiêu nghiệp vụ",
+            "en": "Identify parties and business objective"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "DAO members/delegates, Governor, Timelock, Treasury chứa 1 triệu USDC, guardian có quyền dừng giới hạn. Khoản chi chỉ giải ngân sau đề xuất hợp lệ và biểu quyết.",
+            "en": "DAO members/delegates, Governor, Timelock, Treasury holding 1 million USDC and a guardian with limited pause authority. Funds may be released only after a valid proposal and vote."
+          }
+        },
+        {
+          "id": "business_process",
+          "criterion": {
+            "vi": "Mô tả quy trình nghiệp vụ theo các bước",
+            "en": "Describe the business process step by step"
+          },
+          "max_points": 0.4,
+          "reference_answer": {
+            "vi": "Thành viên đạt proposalThreshold tạo đề xuất recipient, amount, mục đích và calldata/hash. Sau votingDelay, chốt voting power tại snapshot/checkpoint và mở votingPeriod; mỗi địa chỉ bỏ phiếu theo quyền đã chốt. Hết hạn, kiểm tra quorum và tỷ lệ ủng hộ theo quy tắc, nếu đạt thì queue Timelock, hết delay thì execute chi tiền đúng proposal; nếu không đạt Defeated. Guardian chỉ pause/cancel theo điều kiện khẩn cấp, không tự duyệt chi.",
+            "en": "A member meeting `proposalThreshold` creates a proposal specifying recipient, amount, purpose and calldata/hash. After `votingDelay`, voting power is fixed at a snapshot/checkpoint and `votingPeriod` begins. Each address votes using the fixed voting power. At the end, check quorum and the support ratio under the rules. If passed, queue the proposal in Timelock; after the delay, execute the exact approved payment. Otherwise, mark it `Defeated`. The guardian may pause/cancel only under emergency conditions and cannot approve spending independently."
+          }
+        },
+        {
+          "id": "states",
+          "criterion": {
+            "vi": "Xác định các trạng thái của Smart Contract",
+            "en": "Define smart contract states"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Pending → Active → Succeeded → Queued → Executed; nhánh Defeated/Cancelled/Expired. Treasury Active/Paused. Mỗi proposalId duy nhất và thực thi một lần.",
+            "en": "`Pending → Active → Succeeded → Queued → Executed`, with branches `Defeated/Cancelled/Expired`. Treasury state is `Active/Paused`. Each proposal ID is unique and can be executed only once."
+          }
+        },
+        {
+          "id": "functions_conditions",
+          "criterion": {
+            "vi": "Đề xuất các hàm và điều kiện thực thi",
+            "en": "Propose functions and execution conditions"
+          },
+          "max_points": 0.3,
+          "reference_answer": {
+            "vi": "propose(to,amount,descriptionHash) votingPower≥threshold; castVote(id,support) trong thời gian, chưa vote hoặc quy tắc đổi phiếu được kiểm soát, dùng getPastVotes; finalize/state(id) sau kỳ; queue(id) chỉ Succeeded; execute(id) chỉ Timelock đủ delay, chưa executed, amount≤availableBudget, đúng calldata; emergencyPause chỉ guardian/multisig, có giới hạn và quy trình unpause. Ví dụ quorum 20% tổng voting power, pass khi for>against, timelock 48h (tham số minh họa, đề không ấn định).",
+            "en": "`propose(to,amount,descriptionHash)` requires voting power ≥ threshold; `castVote(id,support)` only during the voting period and subject to one-vote/change-vote rules, using `getPastVotes`; `finalize/state(id)` after the period; `queue(id)` only for `Succeeded`; `execute(id)` only after the Timelock delay, if not already executed, `amount ≤ availableBudget` and calldata matches; `emergencyPause` only by guardian/multisig under limited conditions, with an unpause process. Example parameters: quorum = 20% of total voting power, pass if for > against, Timelock = 48 hours. These are illustrative; the question does not prescribe them."
+          }
+        },
+        {
+          "id": "funds_assets",
+          "criterion": {
+            "vi": "Mô tả dòng tiền hoặc tài sản",
+            "en": "Describe flow of funds or assets"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Treasury giữ 1 triệu USDC → người nhận chỉ theo proposal đã thông qua; ghi chi đã thực thi và ngân sách còn lại. Nếu nhiều proposal được duyệt, reserve/kiểm tra ngân sách lúc execute để không chi vượt quỹ.",
+            "en": "Treasury holds 1 million USDC → recipient receives funds only under an approved proposal. Record executed spending and remaining budget. If multiple proposals pass, reserve/check the budget at execution to prevent overspending."
+          }
+        },
+        {
+          "id": "risks_security",
+          "criterion": {
+            "vi": "Phân tích rủi ro và giải pháp bảo mật",
+            "en": "Analyze risks and security measures"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Flash-loan governance, vote buying, low-turnout capture, thao túng admin, replay execution. ERC20Votes checkpoint, delay/quorum/timelock, multisig, proposal hash, CEI/SafeERC20 và invariant không giải ngân ngoài proposal. Guardian không được có quyền rút tiền tùy ý.",
+            "en": "Flash-loan governance, vote buying, low-turnout capture, admin manipulation and replayed execution. Use ERC20Votes checkpoints, delay/quorum/timelock, multisig, proposal hashes, CEI/SafeERC20 and an invariant that no payment occurs outside an approved proposal. The guardian must not have unrestricted withdrawal power."
+          }
+        }
+      ],
+      "grading_mode": "self_assessment_rubric",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q61",
+      "number": 61,
+      "type": "written",
+      "category": "smart_contract_design",
+      "question": {
+        "vi": "Thiết kế Smart Contract thanh toán thương mại xuyên biên giới\n\nDoanh nghiệp Việt Nam nhập hàng từ nhà cung cấp nước ngoài và muốn thanh toán bằng stablecoin sau khi chứng từ giao hàng được xác minh. Hãy thiết kế quy trình khóa tiền, kiểm tra chứng từ, xác nhận giao hàng và giải ngân cho nhà xuất khẩu.\n\n(Yêu cầu: Phân tích vai trò của các bên, Oracle hoặc tổ chức xác minh, rủi ro tỷ giá, tuân thủ pháp lý và cơ chế giải quyết tranh chấp).",
+        "en": "Design a cross-border trade-payment smart contract.\n\nA Vietnamese company imports goods from an overseas supplier and wants to pay in stablecoins after shipping documents are verified. Design the process for locking funds, checking documents, confirming delivery and releasing payment to the exporter.\n\n**Requirements:** Analyze the roles of the parties, an Oracle or verification organization, exchange-rate risks, legal compliance and dispute resolution."
+      },
+      "model_answer": {
+        "vi": "**1. Các bên và mục tiêu (0,2đ):** Importer Việt Nam, exporter nước ngoài, ngân hàng/PSP hoặc đơn vị chuyển đổi được phép, logistics, oracle/đơn vị xác minh chứng từ, trọng tài. Thanh toán stablecoin sau khi bộ chứng từ hợp lệ và điều kiện giao hàng được xác nhận.\n\n**2. Quy trình nghiệp vụ (0,4đ):** Hai bên thống nhất hợp đồng, giá/currency, stablecoin/chain, điều kiện Incoterms, chứng từ (invoice, bill of lading, chứng nhận giao hàng) và deadline. Hoàn thành KYC/AML và kiểm tra tuân thủ. Importer nạp stablecoin hợp lệ vào escrow; exporter giao hàng, nộp hash chứng từ; đơn vị xác minh kiểm tra bản thật và ký attestation gắn orderId, hash, thời gian. Khi đủ điều kiện, buyer xác nhận hoặc keeper kích hoạt release theo quy tắc; thiếu/sai chứng từ mở dispute, trọng tài giải quyết, hoàn tiền hoặc chia quỹ. Nếu quá hạn, áp dụng timeout đã thỏa thuận.\n\n**3. Trạng thái (0,2đ):** Created → Compliant/Funded → Shipped → DocumentsSubmitted → Verified → Released; nhánh Disputed → Settled/Refunded; Expired theo điều kiện.\n\n**4. Hàm và điều kiện (0,3đ):** createTrade(...); fund(id) chỉ importer và đủ KYC/amount; submitDocuments(id,hash) chỉ exporter; verifyDocuments(id,attestation) chỉ verifier, đúng chữ ký/nonce/deadline; confirmDelivery(id) theo quyền đã quy định; release(id) chỉ Verified và đủ điều kiện, chưa paid; dispute/resolve/refundExpired theo quyền. Nếu định giá bằng VND/USD, quy định oracle tỷ giá, thời điểm khóa giá, giới hạn depeg và cách xử lý chênh lệch trước khi fund.\n\n**5. Dòng tiền (0,2đ):** Importer đổi/nạp stablecoin qua kênh hợp pháp → escrow → exporter khi release; exporter có thể đổi sang tiền pháp định qua kênh được phép. Phí network/chuyển đổi phân bổ theo hợp đồng; refund quay về importer. Không coi stablecoin luôn bằng 1 USD.\n\n**6. Rủi ro và bảo mật (0,2đ):** Rủi ro tỷ giá/depeg, issuer đóng băng, oracle/chứng từ giả, sai chain, sanctions/KYC/AML và quy định thanh toán xuyên biên giới. Định giá và điều kiện rõ, verifier độc lập, role/multisig, chống replay, CEI/SafeERC20, dữ liệu nhạy cảm off-chain, cơ chế pháp lý/trọng tài. Mô hình là thiết kế học thuật, không khẳng định stablecoin được phép dùng thanh toán tại Việt Nam.",
+        "en": "**1. Parties and objective (0.2 points):** Vietnamese importer, foreign exporter, bank/PSP or authorized conversion provider, logistics provider, oracle/document verifier and arbitrator. Pay in stablecoins only after the document set is valid and delivery conditions are confirmed.\n\n**2. Business process (0.4 points):** The parties agree on the contract, price/currency, stablecoin/chain, Incoterms, documents (invoice, bill of lading, delivery certificate) and deadlines. Complete KYC/AML and compliance checks. The importer deposits valid stablecoins into escrow. The exporter ships the goods and submits document hashes. The verifier checks the originals and signs an attestation linked to `orderId`, hash and timestamp. Once conditions are met, the buyer confirms or a keeper triggers release under the rules. Missing/invalid documents open a dispute; the arbitrator decides on refund or split settlement. Apply the agreed timeout if a deadline expires.\n\n**3. States (0.2 points):** `Created → Compliant/Funded → Shipped → DocumentsSubmitted → Verified → Released`; alternative branch: `Disputed → Settled/Refunded`; `Expired` under defined conditions.\n\n**4. Functions and conditions (0.3 points):** `createTrade(...)`; `fund(id)`—importer only and after KYC/amount checks; `submitDocuments(id,hash)`—exporter only; `verifyDocuments(id,attestation)`—authorized verifier only, with signature/nonce/deadline checks; `confirmDelivery(id)` under defined permissions; `release(id)` only if `Verified`, all conditions are met and payment has not occurred; `dispute/resolve/refundExpired` under permissions. If priced in VND/USD, specify the exchange-rate oracle, price-lock time, depeg limits and treatment of exchange-rate differences before funding.\n\n**5. Flow of funds/assets (0.2 points):** Importer converts/deposits stablecoins through a lawful channel → escrow → exporter on release. The exporter may convert to fiat through an authorized channel. Allocate network/conversion fees under the contract; refunds go back to the importer. Do not assume a stablecoin is always worth exactly USD 1.\n\n**6. Risks and security (0.2 points):** Exchange-rate/depeg risk, issuer freezing, fake oracle/documents, wrong chain, sanctions/KYC/AML and cross-border payment regulations. Define pricing and conditions, use an independent verifier, roles/multisig, replay protection, CEI/SafeERC20, off-chain storage for sensitive data and legal/arbitration procedures. This is an academic design and does not claim that stablecoin payments are legally permitted in Vietnam."
+      },
+      "answer_format": "markdown",
+      "max_points": 1.5,
+      "rubric": [
+        {
+          "id": "parties_objective",
+          "criterion": {
+            "vi": "Xác định các bên tham gia và mục tiêu nghiệp vụ",
+            "en": "Identify parties and business objective"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Importer Việt Nam, exporter nước ngoài, ngân hàng/PSP hoặc đơn vị chuyển đổi được phép, logistics, oracle/đơn vị xác minh chứng từ, trọng tài. Thanh toán stablecoin sau khi bộ chứng từ hợp lệ và điều kiện giao hàng được xác nhận.",
+            "en": "Vietnamese importer, foreign exporter, bank/PSP or authorized conversion provider, logistics provider, oracle/document verifier and arbitrator. Pay in stablecoins only after the document set is valid and delivery conditions are confirmed."
+          }
+        },
+        {
+          "id": "business_process",
+          "criterion": {
+            "vi": "Mô tả quy trình nghiệp vụ theo các bước",
+            "en": "Describe the business process step by step"
+          },
+          "max_points": 0.4,
+          "reference_answer": {
+            "vi": "Hai bên thống nhất hợp đồng, giá/currency, stablecoin/chain, điều kiện Incoterms, chứng từ (invoice, bill of lading, chứng nhận giao hàng) và deadline. Hoàn thành KYC/AML và kiểm tra tuân thủ. Importer nạp stablecoin hợp lệ vào escrow; exporter giao hàng, nộp hash chứng từ; đơn vị xác minh kiểm tra bản thật và ký attestation gắn orderId, hash, thời gian. Khi đủ điều kiện, buyer xác nhận hoặc keeper kích hoạt release theo quy tắc; thiếu/sai chứng từ mở dispute, trọng tài giải quyết, hoàn tiền hoặc chia quỹ. Nếu quá hạn, áp dụng timeout đã thỏa thuận.",
+            "en": "The parties agree on the contract, price/currency, stablecoin/chain, Incoterms, documents (invoice, bill of lading, delivery certificate) and deadlines. Complete KYC/AML and compliance checks. The importer deposits valid stablecoins into escrow. The exporter ships the goods and submits document hashes. The verifier checks the originals and signs an attestation linked to `orderId`, hash and timestamp. Once conditions are met, the buyer confirms or a keeper triggers release under the rules. Missing/invalid documents open a dispute; the arbitrator decides on refund or split settlement. Apply the agreed timeout if a deadline expires."
+          }
+        },
+        {
+          "id": "states",
+          "criterion": {
+            "vi": "Xác định các trạng thái của Smart Contract",
+            "en": "Define smart contract states"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Created → Compliant/Funded → Shipped → DocumentsSubmitted → Verified → Released; nhánh Disputed → Settled/Refunded; Expired theo điều kiện.",
+            "en": "`Created → Compliant/Funded → Shipped → DocumentsSubmitted → Verified → Released`; alternative branch: `Disputed → Settled/Refunded`; `Expired` under defined conditions."
+          }
+        },
+        {
+          "id": "functions_conditions",
+          "criterion": {
+            "vi": "Đề xuất các hàm và điều kiện thực thi",
+            "en": "Propose functions and execution conditions"
+          },
+          "max_points": 0.3,
+          "reference_answer": {
+            "vi": "createTrade(...); fund(id) chỉ importer và đủ KYC/amount; submitDocuments(id,hash) chỉ exporter; verifyDocuments(id,attestation) chỉ verifier, đúng chữ ký/nonce/deadline; confirmDelivery(id) theo quyền đã quy định; release(id) chỉ Verified và đủ điều kiện, chưa paid; dispute/resolve/refundExpired theo quyền. Nếu định giá bằng VND/USD, quy định oracle tỷ giá, thời điểm khóa giá, giới hạn depeg và cách xử lý chênh lệch trước khi fund.",
+            "en": "`createTrade(...)`; `fund(id)`—importer only and after KYC/amount checks; `submitDocuments(id,hash)`—exporter only; `verifyDocuments(id,attestation)`—authorized verifier only, with signature/nonce/deadline checks; `confirmDelivery(id)` under defined permissions; `release(id)` only if `Verified`, all conditions are met and payment has not occurred; `dispute/resolve/refundExpired` under permissions. If priced in VND/USD, specify the exchange-rate oracle, price-lock time, depeg limits and treatment of exchange-rate differences before funding."
+          }
+        },
+        {
+          "id": "funds_assets",
+          "criterion": {
+            "vi": "Mô tả dòng tiền hoặc tài sản",
+            "en": "Describe flow of funds or assets"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Importer đổi/nạp stablecoin qua kênh hợp pháp → escrow → exporter khi release; exporter có thể đổi sang tiền pháp định qua kênh được phép. Phí network/chuyển đổi phân bổ theo hợp đồng; refund quay về importer. Không coi stablecoin luôn bằng 1 USD.",
+            "en": "Importer converts/deposits stablecoins through a lawful channel → escrow → exporter on release. The exporter may convert to fiat through an authorized channel. Allocate network/conversion fees under the contract; refunds go back to the importer. Do not assume a stablecoin is always worth exactly USD 1."
+          }
+        },
+        {
+          "id": "risks_security",
+          "criterion": {
+            "vi": "Phân tích rủi ro và giải pháp bảo mật",
+            "en": "Analyze risks and security measures"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Rủi ro tỷ giá/depeg, issuer đóng băng, oracle/chứng từ giả, sai chain, sanctions/KYC/AML và quy định thanh toán xuyên biên giới. Định giá và điều kiện rõ, verifier độc lập, role/multisig, chống replay, CEI/SafeERC20, dữ liệu nhạy cảm off-chain, cơ chế pháp lý/trọng tài. Mô hình là thiết kế học thuật, không khẳng định stablecoin được phép dùng thanh toán tại Việt Nam.",
+            "en": "Exchange-rate/depeg risk, issuer freezing, fake oracle/documents, wrong chain, sanctions/KYC/AML and cross-border payment regulations. Define pricing and conditions, use an independent verifier, roles/multisig, replay protection, CEI/SafeERC20, off-chain storage for sensitive data and legal/arbitration procedures. This is an academic design and does not claim that stablecoin payments are legally permitted in Vietnam."
+          }
+        }
+      ],
+      "grading_mode": "self_assessment_rubric",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    },
+    {
+      "id": "W-Q62",
+      "number": 62,
+      "type": "written",
+      "category": "smart_contract_design",
+      "question": {
+        "vi": "Thiết kế Smart Contract phát hành và thanh toán trái phiếu số\n\nMột doanh nghiệp phát hành trái phiếu số kỳ hạn 12 tháng, trả lãi mỗi 3 tháng và hoàn trả gốc khi đáo hạn. Hãy thiết kế quy trình phát hành, phân phối, quản lý người sở hữu, trả lãi định kỳ và thanh toán gốc.\n\n(Yêu cầu: Xác định cấu trúc dữ liệu trái phiếu, cơ chế tính lãi, ngày chốt quyền, nguồn tiền thanh toán, kiểm soát chuyển nhượng và xử lý khi tổ chức phát hành mất khả năng thanh toán).",
+        "en": "Design a digital-bond issuance and payment smart contract.\n\nA company issues a 12-month digital bond, pays interest every three months and repays principal at maturity. Design issuance, distribution, holder management, periodic interest payments and principal repayment.\n\n**Requirements:** Define the bond data structure, interest calculation, record dates, payment source, transfer restrictions and handling of issuer insolvency."
+      },
+      "model_answer": {
+        "vi": "**1. Các bên và mục tiêu (0,2đ):** Issuer, investor đủ điều kiện, registrar/custodian, paying agent, verifier/đại diện trái chủ. Phát hành trái phiếu số kỳ hạn 12 tháng, trả coupon mỗi 3 tháng, hoàn principal khi đáo hạn.\n\n**2. Quy trình nghiệp vụ (0,4đ):** Khởi tạo series gồm faceValue F, issueDate, maturity=12 tháng, annualCouponRate r, bốn record/payment dates, cap, currency và điều kiện chuyển nhượng. Investor KYC, subscribe/mua, nhận token đại diện mệnh giá. Tại từng record date chốt số token n_i bằng snapshot/checkpoint; issuer nạp đủ quỹ coupon trước payment date. Nếu coupon cố định trả quý, C_i=n_i×F×r/4 (giả định các kỳ bằng nhau, nếu day count khác dùng hợp đồng). Investor claim coupon từng kỳ. Đáo hạn issuer nạp principal, chốt quyền, holder redeem principal và burn/đánh dấu token đã tất toán; coupon cuối trả riêng, không lặp. Thiếu quỹ quá hạn → Default, ghi nghĩa vụ chưa trả, tạm dừng redemption nếu cần, xử lý theo điều khoản và đại diện trái chủ.\n\n**3. Trạng thái (0,2đ):** Offering → Active → Matured → Redeemed/Closed; nhánh Default/Restructuring. Mỗi kỳ coupon Unfunded → Funded → Claimable → Paid/Closed theo từng holder; principal Unclaimed/Claimed.\n\n**4. Hàm và điều kiện (0,3đ):** createSeries(params) issuer; whitelistInvestor(); subscribe(qty) trong offering, cap và KYC; transfer chỉ giữa investor hợp lệ; snapshotCoupon(period) theo mốc đã cố định; fundCoupon(period,amount) issuer; claimCoupon(period) holder tại record date, đến hạn, chưa claim, đủ reserve; fundPrincipal(); redeem(qty) sau maturity, đúng quyền chốt, chưa trả và đủ quỹ, burn trước chuyển. markDefault() sau hạn thiếu quỹ; không cho issuer sửa tùy ý coupon/rate/maturity. Có thể dùng ERC-20 hạn chế chuyển nhượng cho một series, ERC-1155 nếu nhiều series.\n\n**5. Dòng tiền (0,2đ):** Investor → issuer/escrow khi mua; issuer → quỹ coupon mỗi quý → holder theo snapshot; issuer → quỹ principal → holder khi redemption. Ví dụ F=1.000 USDC, r=8%/năm, 1 token: coupon quý=20 USDC, cả năm=80, gốc=1.000 (minh họa). Tổng nghĩa vụ coupon và principal quản lý riêng, không trả vượt reserve.\n\n**6. Rủi ro và bảo mật (0,2đ):** Issuer mất khả năng trả nợ (smart contract không tự tạo tiền), transfer quanh record date, double claim/redeem, sai rounding, KYC/luật chứng khoán và lưu ký. Snapshot, trạng thái đã trả, burn/lock khi tất toán, CEI/SafeERC20, multisig, lịch bất biến, kiểm toán và cơ chế default/restructuring thực thi ngoài chain theo hợp đồng pháp lý.",
+        "en": "**1. Parties and objective (0.2 points):** Issuer, eligible investors, registrar/custodian, paying agent and verifier/bondholder representative. Issue a 12-month digital bond with quarterly coupons and principal repayment at maturity.\n\n**2. Business process (0.4 points):** Initialize a series with face value `F`, issue date, 12-month maturity, annual coupon rate `r`, four record/payment dates, cap, currency and transfer terms. Investors complete KYC, subscribe/purchase and receive tokens representing face value. On each record date, snapshot the number of tokens `n_i` using a checkpoint. The issuer funds the coupon pool before the payment date. For a fixed quarterly coupon, `C_i = n_i × F × r/4` (assuming equal periods; use the contract's day-count convention if periods differ). Investors claim each coupon. At maturity, the issuer funds principal, the holder entitlement is snapshotted, and holders redeem principal; tokens are burned or marked as settled. Pay the final coupon separately and prevent duplicate payment. If the issuer fails to fund an overdue payment, mark `Default`, record the unpaid obligation, pause redemption if necessary and follow the bond terms and bondholder-representative process.\n\n**3. States (0.2 points):** `Offering → Active → Matured → Redeemed/Closed`, with `Default/Restructuring` branches. Each coupon period has `Unfunded → Funded → Claimable → Paid/Closed` per holder; principal is `Unclaimed/Claimed`.\n\n**4. Functions and conditions (0.3 points):** `createSeries(params)`—issuer; `whitelistInvestor()`; `subscribe(qty)` during offering, subject to cap and KYC; transfers only between eligible investors; `snapshotCoupon(period)` at the fixed record point; `fundCoupon(period,amount)`—issuer; `claimCoupon(period)`—holder at the record date, after due date, not previously claimed and with sufficient reserve; `fundPrincipal()`; `redeem(qty)` after maturity, for eligible holders, unpaid and sufficiently funded, burning before transfer; `markDefault()` after an overdue funding failure. Do not allow the issuer to change coupon/rate/maturity arbitrarily. A transfer-restricted ERC-20 may represent one series; ERC-1155 may be used for multiple series.\n\n**5. Flow of funds/assets (0.2 points):** Investor → issuer/escrow at purchase; issuer → quarterly coupon pool → holders according to snapshot; issuer → principal pool → holders on redemption. Example: `F = 1,000 USDC`, `r = 8%` annually, one token: quarterly coupon = 20 USDC, annual coupon total = 80 USDC, principal = 1,000 USDC. This is illustrative. Manage coupon and principal liabilities separately; never pay more than the reserve.\n\n**6. Risks and security (0.2 points):** Issuer insolvency (a smart contract cannot create funds), transfers around record dates, duplicate coupon claims/redemptions, rounding errors, KYC/securities law and custody. Use snapshots, paid-state tracking, burn/lock on settlement, CEI/SafeERC20, multisig, immutable schedules, audits and off-chain default/restructuring mechanisms under the legal bond agreement."
+      },
+      "answer_format": "markdown",
+      "max_points": 1.5,
+      "rubric": [
+        {
+          "id": "parties_objective",
+          "criterion": {
+            "vi": "Xác định các bên tham gia và mục tiêu nghiệp vụ",
+            "en": "Identify parties and business objective"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Issuer, investor đủ điều kiện, registrar/custodian, paying agent, verifier/đại diện trái chủ. Phát hành trái phiếu số kỳ hạn 12 tháng, trả coupon mỗi 3 tháng, hoàn principal khi đáo hạn.",
+            "en": "Issuer, eligible investors, registrar/custodian, paying agent and verifier/bondholder representative. Issue a 12-month digital bond with quarterly coupons and principal repayment at maturity."
+          }
+        },
+        {
+          "id": "business_process",
+          "criterion": {
+            "vi": "Mô tả quy trình nghiệp vụ theo các bước",
+            "en": "Describe the business process step by step"
+          },
+          "max_points": 0.4,
+          "reference_answer": {
+            "vi": "Khởi tạo series gồm faceValue F, issueDate, maturity=12 tháng, annualCouponRate r, bốn record/payment dates, cap, currency và điều kiện chuyển nhượng. Investor KYC, subscribe/mua, nhận token đại diện mệnh giá. Tại từng record date chốt số token n_i bằng snapshot/checkpoint; issuer nạp đủ quỹ coupon trước payment date. Nếu coupon cố định trả quý, C_i=n_i×F×r/4 (giả định các kỳ bằng nhau, nếu day count khác dùng hợp đồng). Investor claim coupon từng kỳ. Đáo hạn issuer nạp principal, chốt quyền, holder redeem principal và burn/đánh dấu token đã tất toán; coupon cuối trả riêng, không lặp. Thiếu quỹ quá hạn → Default, ghi nghĩa vụ chưa trả, tạm dừng redemption nếu cần, xử lý theo điều khoản và đại diện trái chủ.",
+            "en": "Initialize a series with face value `F`, issue date, 12-month maturity, annual coupon rate `r`, four record/payment dates, cap, currency and transfer terms. Investors complete KYC, subscribe/purchase and receive tokens representing face value. On each record date, snapshot the number of tokens `n_i` using a checkpoint. The issuer funds the coupon pool before the payment date. For a fixed quarterly coupon, `C_i = n_i × F × r/4` (assuming equal periods; use the contract's day-count convention if periods differ). Investors claim each coupon. At maturity, the issuer funds principal, the holder entitlement is snapshotted, and holders redeem principal; tokens are burned or marked as settled. Pay the final coupon separately and prevent duplicate payment. If the issuer fails to fund an overdue payment, mark `Default`, record the unpaid obligation, pause redemption if necessary and follow the bond terms and bondholder-representative process."
+          }
+        },
+        {
+          "id": "states",
+          "criterion": {
+            "vi": "Xác định các trạng thái của Smart Contract",
+            "en": "Define smart contract states"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Offering → Active → Matured → Redeemed/Closed; nhánh Default/Restructuring. Mỗi kỳ coupon Unfunded → Funded → Claimable → Paid/Closed theo từng holder; principal Unclaimed/Claimed.",
+            "en": "`Offering → Active → Matured → Redeemed/Closed`, with `Default/Restructuring` branches. Each coupon period has `Unfunded → Funded → Claimable → Paid/Closed` per holder; principal is `Unclaimed/Claimed`."
+          }
+        },
+        {
+          "id": "functions_conditions",
+          "criterion": {
+            "vi": "Đề xuất các hàm và điều kiện thực thi",
+            "en": "Propose functions and execution conditions"
+          },
+          "max_points": 0.3,
+          "reference_answer": {
+            "vi": "createSeries(params) issuer; whitelistInvestor(); subscribe(qty) trong offering, cap và KYC; transfer chỉ giữa investor hợp lệ; snapshotCoupon(period) theo mốc đã cố định; fundCoupon(period,amount) issuer; claimCoupon(period) holder tại record date, đến hạn, chưa claim, đủ reserve; fundPrincipal(); redeem(qty) sau maturity, đúng quyền chốt, chưa trả và đủ quỹ, burn trước chuyển. markDefault() sau hạn thiếu quỹ; không cho issuer sửa tùy ý coupon/rate/maturity. Có thể dùng ERC-20 hạn chế chuyển nhượng cho một series, ERC-1155 nếu nhiều series.",
+            "en": "`createSeries(params)`—issuer; `whitelistInvestor()`; `subscribe(qty)` during offering, subject to cap and KYC; transfers only between eligible investors; `snapshotCoupon(period)` at the fixed record point; `fundCoupon(period,amount)`—issuer; `claimCoupon(period)`—holder at the record date, after due date, not previously claimed and with sufficient reserve; `fundPrincipal()`; `redeem(qty)` after maturity, for eligible holders, unpaid and sufficiently funded, burning before transfer; `markDefault()` after an overdue funding failure. Do not allow the issuer to change coupon/rate/maturity arbitrarily. A transfer-restricted ERC-20 may represent one series; ERC-1155 may be used for multiple series."
+          }
+        },
+        {
+          "id": "funds_assets",
+          "criterion": {
+            "vi": "Mô tả dòng tiền hoặc tài sản",
+            "en": "Describe flow of funds or assets"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Investor → issuer/escrow khi mua; issuer → quỹ coupon mỗi quý → holder theo snapshot; issuer → quỹ principal → holder khi redemption. Ví dụ F=1.000 USDC, r=8%/năm, 1 token: coupon quý=20 USDC, cả năm=80, gốc=1.000 (minh họa). Tổng nghĩa vụ coupon và principal quản lý riêng, không trả vượt reserve.",
+            "en": "Investor → issuer/escrow at purchase; issuer → quarterly coupon pool → holders according to snapshot; issuer → principal pool → holders on redemption. Example: `F = 1,000 USDC`, `r = 8%` annually, one token: quarterly coupon = 20 USDC, annual coupon total = 80 USDC, principal = 1,000 USDC. This is illustrative. Manage coupon and principal liabilities separately; never pay more than the reserve."
+          }
+        },
+        {
+          "id": "risks_security",
+          "criterion": {
+            "vi": "Phân tích rủi ro và giải pháp bảo mật",
+            "en": "Analyze risks and security measures"
+          },
+          "max_points": 0.2,
+          "reference_answer": {
+            "vi": "Issuer mất khả năng trả nợ (smart contract không tự tạo tiền), transfer quanh record date, double claim/redeem, sai rounding, KYC/luật chứng khoán và lưu ký. Snapshot, trạng thái đã trả, burn/lock khi tất toán, CEI/SafeERC20, multisig, lịch bất biến, kiểm toán và cơ chế default/restructuring thực thi ngoài chain theo hợp đồng pháp lý.",
+            "en": "Issuer insolvency (a smart contract cannot create funds), transfers around record dates, duplicate coupon claims/redemptions, rounding errors, KYC/securities law and custody. Use snapshots, paid-state tracking, burn/lock on settlement, CEI/SafeERC20, multisig, immutable schedules, audits and off-chain default/restructuring mechanisms under the legal bond agreement."
+          }
+        }
+      ],
+      "grading_mode": "self_assessment_rubric",
+      "source": {
+        "question_file": "TựLuận_62câu_SV.docx",
+        "vi_answer_guide": "Blockchain_62_cau_tu_luan.md",
+        "en_answer_guide": "Blockchain_618_Questions_English.md",
+        "status": "reference_answer_not_official"
+      },
+      "notes": null
+    }
+  ]
+}

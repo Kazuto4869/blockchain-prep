@@ -1,0 +1,141 @@
+{
+  "count": 17,
+  "questions": [
+    {
+      "id": "S01-Q11",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Ba thông tin cơ bản để cấu hình mạng trong ví là gì?",
+        "en": "What are the three basic pieces of information needed to configure a network in a wallet?"
+      }
+    },
+    {
+      "id": "S01-Q24",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Nêu hai ứng dụng NFT được nhắc đến trong slide.",
+        "en": "Name two NFT applications mentioned in the slides."
+      }
+    },
+    {
+      "id": "S01-Q26",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Airdrop là gì trong bối cảnh bài thực hành?",
+        "en": "What is an airdrop in the context of the practical exercise?"
+      }
+    },
+    {
+      "id": "S04-Q30",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.",
+        "en": "In Lab 4.1, what steps are used to verify the PoW of block 840,000?"
+      }
+    },
+    {
+      "id": "S05-Q06",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?",
+        "en": "What is the Python library installation command used in Lab 5.2?"
+      }
+    },
+    {
+      "id": "S05-Q10",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?",
+        "en": "According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?"
+      }
+    },
+    {
+      "id": "S05-Q44",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?",
+        "en": "Which two screenshots does Lab 5.4 require?"
+      }
+    },
+    {
+      "id": "S06-Q14",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?",
+        "en": "What error occurs when an account other than the owner calls `deregister`?"
+      }
+    },
+    {
+      "id": "S06-Q18",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Lệnh đăng ký sau deploy sử dụng script nào?",
+        "en": "Which script is used for registration after deployment?"
+      }
+    },
+    {
+      "id": "S06-Q24",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Khi deregister một địa chỉ chưa có trong danh sách, lỗi nào được yêu cầu?",
+        "en": "What error is required when deregistering an address that is not in the list?"
+      }
+    },
+    {
+      "id": "S06-Q30",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?",
+        "en": "Which Solidity version does the handout require in the Hardhat configuration?"
+      }
+    },
+    {
+      "id": "S06-Q32",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Trình bày lệnh bật báo cáo gas khi chạy test theo phiếu?",
+        "en": "What command enables the gas report when running tests according to the handout?"
+      }
+    },
+    {
+      "id": "S06-Q33",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Hàm register nhận tham số theo khai báo nào?",
+        "en": "What is the parameter declaration of the `register` function?"
+      }
+    },
+    {
+      "id": "S06-Q40",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Bài nộp cần kèm thông tin on-chain nào?",
+        "en": "Which on-chain information must be included in the submission?"
+      }
+    },
+    {
+      "id": "S06-Q48",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Điều kiện đạt lab bao gồm nội dung nào?",
+        "en": "What does the lab completion requirement include?"
+      }
+    },
+    {
+      "id": "S09-Q47",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Công cụ nào được giới thiệu để index dữ liệu lịch sử với thông lượng cao?",
+        "en": "Which tool was introduced for high-throughput indexing of historical data?"
+      }
+    },
+    {
+      "id": "S12-Q39",
+      "source_status": "needs_lab_confirmation",
+      "question": {
+        "vi": "Tính Market Cap, FDV và FDV/MC của LEARN token.",
+        "en": "Calculate the Market Cap, FDV and FDV/MC of the LEARN token."
+      }
+    }
+  ]
+}

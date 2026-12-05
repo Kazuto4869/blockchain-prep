@@ -1,0 +1,238 @@
+import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
+import { HashRouter } from 'react-router-dom'
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
+import App from './App'
+import { McqOptions } from './components'
+import { loadBanks, type Banks } from './data'
+import { createExam, gradeDesignSelf, gradeMcq } from './data/blockchain/integration/exam.mjs'
+import { translate } from './i18n'
+import { storageKey, type Attempt } from './storage'
+
+let bank: Banks
+beforeAll(async () => {
+  bank = await loadBanks()
+})
+beforeEach(() => {
+  localStorage.clear()
+  vi.spyOn(window, 'scrollTo').mockImplementation(() => {})
+  if (!HTMLDialogElement.prototype.showModal) {
+    Object.defineProperty(HTMLDialogElement.prototype, 'showModal', {
+      configurable: true,
+      value(this: HTMLDialogElement) { this.setAttribute('open', '') },
+    })
+  }
+})
+afterEach(() => {
+  cleanup()
+  vi.useRealTimers()
+  vi.restoreAllMocks()
+})
+
+function open(path: string) {
+  window.location.hash = path
+  return render(<HashRouter><App /></HashRouter>)
+}
+
+function setEnglish() {
+  localStorage.setItem(storageKey('settings'), JSON.stringify({ language: 'en' }))
+}
+
+function makeAttempt(): Attempt {
+  const exam = createExam(bank.mcq, bank.written)
+  return {
+    exam, currentId: exam.mcq[0].id, answers: {}, responses: {}, flagged: [], scores: {},
+    startedAt: Date.now(), duration: null, submitted: false,
+  }
+}
+
+describe('question banks', () => {
+  it('loads the original counts, IDs, categories and known source gaps', () => {
+    const mcq = bank.mcq.questions
+    const written = bank.written.questions
+    expect(mcq).toHaveLength(556)
+    expect(written).toHaveLength(62)
+    expect(new Set([...mcq, ...written].map(q => q.id)).size).toBe(618)
+    expect(mcq.filter(q => q.source_status === 'needs_lab_confirmation')).toHaveLength(17)
+    expect(mcq.some(q => q.session === 2 || q.id === 'S12-Q46')).toBe(false)
+    expect(['theory', 'application', 'smart_contract_design'].map(category =>
+      written.filter(q => q.category === category).length)).toEqual([25, 25, 12])
+  })
+
+  it('creates a 40+2+1 exam without duplicates or lab questions by default', () => {
+    const { exam } = makeAttempt()
+    expect([exam.mcq.length, exam.written.length, exam.design.length]).toEqual([40, 2, 1])
+    expect(new Set([...exam.mcq, ...exam.written, ...exam.design].map(q => q.id)).size).toBe(43)
+    expect(exam.mcq.every(q => bank.mcqById.get(q.id)?.source_status !== 'needs_lab_confirmation')).toBe(true)
+    expect(exam.written.every(q => ['theory', 'application'].includes(bank.writtenById.get(q.id)!.category))).toBe(true)
+    expect(bank.writtenById.get(exam.design[0].id)?.category).toBe('smart_contract_design')
+  })
+
+  it.each([0, 1, 2, 3])('grades the option ID when the correct choice renders at position %i', position => {
+    const q = bank.mcq.questions[0]
+    const order = q.options.map(o => o.id).filter(id => id !== q.correct_option)
+    order.splice(position, 0, q.correct_option)
+    const answers: Record<string, string> = {}
+    render(<McqOptions q={q} order={order} selected={null} choose={id => { answers[q.id] = id }}
+      lang="en" t={key => translate('en', key)} />)
+    fireEvent.click(screen.getAllByRole('button')[position])
+    expect(answers[q.id]).toBe(q.correct_option)
+    expect(gradeMcq({ mcq: [{ id: q.id, option_order: order }], written: [], design: [] }, answers, bank.mcq).correct).toBe(1)
+  })
+
+  it('uses six criteria worth 1.5 for each design question', () => {
+    for (const q of bank.written.questions) {
+      if (q.category !== 'smart_contract_design') {
+        expect(q.rubric).toBeNull()
+        expect(q.max_points).toBeNull()
+        continue
+      }
+      expect(q.rubric).toHaveLength(6)
+      const scores = Object.fromEntries(q.rubric!.map(r => [r.id, r.max_points]))
+      expect(gradeDesignSelf(q, scores)).toEqual({ score: 1.5, max_points: 1.5 })
+    }
+  })
+})
+
+describe('review updates', () => {
+  it('identifies the selected wrong option and the correct option after reveal', () => {
+    const q = bank.mcq.questions[0]
+    const selected = q.options.find(option => option.id !== q.correct_option)!
+    const { container } = render(<McqOptions q={q} order={q.options.map(option => option.id)}
+      selected={selected.id} reveal lang="en" t={key => translate('en', key)} />)
+    expect(container.querySelector('.option[data-state="wrong"]')?.textContent).toContain(selected.text.en)
+    expect(container.querySelector('.option[data-state="wrong"]')?.textContent).toContain('✕ Your choice')
+    expect(container.querySelector('.option[data-state="correct"]')?.textContent).toContain('✓ Correct answer')
+  })
+
+  it('shows the same bank question and link when reopened on the same date', async () => {
+    vi.useFakeTimers({ toFake: ['Date'] })
+    vi.setSystemTime(new Date(2026, 11, 5, 9))
+    setEnglish()
+    const view = open('/')
+    const link = await screen.findByRole('link', { name: 'Answer this question' })
+    const href = link.getAttribute('href')!
+    const id = new URLSearchParams(href.split('?')[1]).get('q')!
+    const question = bank.mcqById.get(id)!
+    expect(href).toBe('#/study/mcq?q=' + question.id)
+    expect(screen.getByText(question.question.en)).toBeTruthy()
+    expect(document.querySelectorAll('.daily-question .option')).toHaveLength(4)
+    expect(document.querySelector('.daily-question [data-state]')).toBeNull()
+    view.unmount()
+    vi.setSystemTime(new Date(2026, 11, 5, 21))
+    open('/')
+    expect((await screen.findByRole('link', { name: 'Answer this question' })).getAttribute('href')).toBe(href)
+  })
+
+  it('filters Session 1 to 40 questions and keeps changes in the hash URL', async () => {
+    setEnglish()
+    open('/study/mcq?session=1')
+    const jump = await screen.findByLabelText<HTMLSelectElement>('Jump to question')
+    expect(jump.options).toHaveLength(40)
+    const session = screen.getByLabelText('Session', { selector: 'select' })
+    fireEvent.change(session, { target: { value: '3' } })
+    expect(location.hash).toContain('session=3')
+    expect(jump.options).toHaveLength(50)
+  })
+})
+
+describe('study and exam routes', () => {
+  it('keeps MCQ order and selection across language changes and reload', async () => {
+    const view = open('/study/mcq')
+    const q = bank.mcq.questions[0]
+    await screen.findByRole('heading', { name: q.question.vi })
+    const option = await waitFor(() => {
+      const button = document.querySelector<HTMLButtonElement>('.option')
+      expect(button).toBeTruthy()
+      return button!
+    })
+    fireEvent.click(option)
+    const raw = localStorage.getItem(storageKey('mcq-progress'))!
+    const saved = JSON.parse(raw)[q.id]
+    expect(saved.selected).toBe(saved.option_order[0])
+    expect(document.querySelectorAll('.analysis li')).toHaveLength(4)
+    fireEvent.change(screen.getByRole('combobox', { name: 'Ngôn ngữ' }), { target: { value: 'en' } })
+    expect(screen.getByRole('heading', { name: q.question.en })).toBeTruthy()
+    expect(localStorage.getItem(storageKey('mcq-progress'))).toBe(raw)
+    view.unmount()
+    open(location.hash.slice(1))
+    await screen.findByRole('heading', { name: q.question.en })
+    const selected = document.querySelector('.option[data-selected=true]')
+    expect(selected?.textContent).toContain(q.options.find(o => o.id === saved.selected)!.text.en)
+    expect(selected?.querySelector('.letter')?.textContent).toBe('A')
+  })
+
+  it('keeps a written draft and reveals the design reference on request', async () => {
+    setEnglish()
+    const view = open('/study/written')
+    fireEvent.change(await screen.findByLabelText('Category'), { target: { value: 'smart_contract_design' } })
+    fireEvent.change(screen.getByLabelText('Your response'), { target: { value: 'My design' } })
+    expect(screen.queryByRole('heading', { name: 'Model answer' })).toBeNull()
+    expect(screen.getAllByRole('spinbutton')).toHaveLength(6)
+    fireEvent.change(screen.getAllByRole('spinbutton')[0], { target: { value: '8' } })
+    expect((screen.getAllByRole('spinbutton')[0] as HTMLInputElement).value).toBe('0.2')
+    fireEvent.click(screen.getByRole('button', { name: 'Show reference answer' }))
+    expect(screen.getByRole('heading', { name: 'Model answer' })).toBeTruthy()
+    view.unmount()
+    open('/study/written')
+    fireEvent.change(await screen.findByLabelText('Category'), { target: { value: 'smart_contract_design' } })
+    expect((screen.getByLabelText('Your response') as HTMLTextAreaElement).value).toBe('My design')
+  })
+
+  it('restores an attempt, hides solutions until submit, then reviews and retries a wrong answer', async () => {
+    setEnglish()
+    const attempt = makeAttempt()
+    const id = attempt.currentId
+    const q = bank.mcqById.get(id)!
+    attempt.answers[id] = q.options.find(o => o.id !== q.correct_option)!.id
+    attempt.flagged = [id]
+    localStorage.setItem(storageKey('exam-attempt'), JSON.stringify(attempt))
+    open('/exam/results')
+    await screen.findByRole('heading', { name: q.question.en })
+    expect(location.hash).toBe('#/exam/attempt')
+    expect(screen.getByRole('button', { name: 'Question 1 · Answered · Marked for review' })).toBeTruthy()
+    expect(document.querySelector('.option[aria-pressed=true]')?.textContent).toContain(q.options.find(o => o.id === attempt.answers[id])!.text.en)
+    expect(document.querySelector('[data-state="correct"], [data-state="wrong"]')).toBeNull()
+    expect(screen.queryByText('Analysis of each option')).toBeNull()
+    expect(screen.queryByText('Correct answer')).toBeNull()
+    expect(screen.queryByText('Model answer')).toBeNull()
+    fireEvent.click(screen.getAllByRole('button', { name: 'Submit' })[0])
+    const dialog = screen.getByRole('dialog', { name: 'Confirm submission' })
+    expect(within(dialog).getByText('42/43')).toBeTruthy()
+    fireEvent.click(within(dialog).getByRole('button', { name: 'Submit' }))
+    expect(await screen.findByText('0/40')).toBeTruthy()
+    expect(document.querySelectorAll('.review-row')).toHaveLength(40)
+    expect(document.querySelectorAll('.analysis li')).toHaveLength(160)
+    expect(document.querySelectorAll('.essay-result .reference')).toHaveLength(3)
+    expect(screen.getAllByRole('spinbutton')).toHaveLength(6)
+    fireEvent.click(screen.getByLabelText('Only incorrect answers'))
+    expect(document.querySelectorAll('.review-row')).toHaveLength(1)
+    fireEvent.click(screen.getByRole('button', { name: 'Retry incorrect answers' }))
+    await screen.findByRole('heading', { name: q.question.en })
+    expect(location.hash).toContain(id)
+    expect(screen.queryByText('Analysis of each option')).toBeNull()
+  })
+
+  it('auto-submits an expired attempt after reload', async () => {
+    setEnglish()
+    const attempt = { ...makeAttempt(), duration: 60, startedAt: Date.now() - 3_601_000 }
+    localStorage.setItem(storageKey('exam-attempt'), JSON.stringify(attempt))
+    open('/exam/attempt')
+    expect(await screen.findByText('0/40')).toBeTruthy()
+    expect(JSON.parse(localStorage.getItem(storageKey('exam-attempt'))!).submitted).toBe(true)
+  })
+
+  it('falls back for invalid JSON and invalid saved shapes and can reset them', async () => {
+    localStorage.setItem(storageKey('settings'), '{broken')
+    localStorage.setItem(storageKey('bookmarks'), '["invalid"]')
+    localStorage.setItem(storageKey('exam-attempt'), '{"exam":{"mcq":[]}}')
+    vi.spyOn(window, 'confirm').mockReturnValue(true)
+    open('/')
+    const alert = await screen.findByRole('alert')
+    fireEvent.click(within(alert).getByRole('button', { name: 'Đặt lại dữ liệu học tập' }))
+    await screen.findByRole('heading', { name: 'Về ngân hàng câu hỏi' })
+    expect(screen.queryByRole('alert')).toBeNull()
+    expect(localStorage.getItem(storageKey('settings'))).toBeNull()
+    expect(localStorage.getItem(storageKey('exam-attempt'))).toBeNull()
+  })
+})
+

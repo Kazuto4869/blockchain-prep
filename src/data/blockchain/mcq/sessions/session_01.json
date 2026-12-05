@@ -1,0 +1,3421 @@
+{
+  "schema_version": "1.1.0",
+  "course": "Blockchain",
+  "language_support": [
+    "vi",
+    "en"
+  ],
+  "question_type": "mcq",
+  "question_count": 40,
+  "sessions": {
+    "1": 40
+  },
+  "editorial_status": "draft_for_practice",
+  "notes": {
+    "vi": "A–D là phương án biên soạn; 516 câu ngoài Buổi 1 sử dụng phương án nhiễu sinh từ câu liên quan, chưa rà soát ngữ nghĩa từng câu.",
+    "en": "Options were authored for practice; the 516 items outside Session 1 reuse related answers as distractors and have not been individually reviewed for semantic ambiguity."
+  },
+  "session": 1,
+  "questions": [
+    {
+      "id": "S01-Q01",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Ví blockchain thực chất lưu trữ gì?",
+        "en": "What does a blockchain wallet actually store?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Các đồng coin và token được lưu trực tiếp bên trong ứng dụng ví.",
+            "en": "The coins and tokens are stored directly inside the wallet app."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Số dư và quyền sở hữu tài sản được ghi nhận trên blockchain; ví quản lý thông tin giúp người dùng kiểm soát tài sản.",
+            "en": "Incorrect. Balances and ownership are recorded on the blockchain; the wallet manages the information used to control the assets."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Các khóa mật mã (private key hoặc seed để dẫn xuất khóa); tài sản được ghi trên blockchain.",
+            "en": "Cryptographic keys (a private key or a seed used to derive keys). The assets themselves are recorded on the blockchain."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Các khóa mật mã (private key hoặc seed để dẫn xuất khóa); tài sản được ghi trên blockchain.",
+            "en": "Correct. Cryptographic keys (a private key or a seed used to derive keys). The assets themselves are recorded on the blockchain."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Một bản sao đầy đủ của toàn bộ blockchain.",
+            "en": "A complete local copy of the entire blockchain."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Một full node có thể lưu dữ liệu blockchain; ví thông thường không cần lưu toàn bộ chuỗi để quản lý khóa.",
+            "en": "Incorrect. A full node may store blockchain data; an ordinary wallet does not need a full copy of the chain to manage keys."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Tên đăng nhập và mật khẩu do ngân hàng cấp.",
+            "en": "A username and password issued by a bank."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Ví self-custody không cần ngân hàng cấp tài khoản; quyền kiểm soát giao dịch dựa trên khóa mật mã.",
+            "en": "Incorrect. A self-custody wallet does not require a bank-issued account; transaction control relies on cryptographic keys."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "B",
+      "answer_explanation": {
+        "vi": "Các khóa mật mã (private key hoặc seed để dẫn xuất khóa); tài sản được ghi trên blockchain.",
+        "en": "Cryptographic keys (a private key or a seed used to derive keys). The assets themselves are recorded on the blockchain."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 1,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q02",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Địa chỉ ví được hình thành theo trình tự nào?",
+        "en": "In what order is a wallet address generated?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Địa chỉ ví → private key → public key.",
+            "en": "Wallet address → private key → public key."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây là thứ tự ngược; địa chỉ không được dùng để khôi phục private key.",
+            "en": "Incorrect. This reverses the derivation direction; an address cannot be used to recover the private key."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Public key → private key → địa chỉ ví.",
+            "en": "Public key → private key → wallet address."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Public key không được dùng để suy ngược private key trong hệ mật mã khóa công khai.",
+            "en": "Incorrect. A public key is not used to derive the private key in public-key cryptography."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Private key → địa chỉ ví → public key.",
+            "en": "Private key → wallet address → public key."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Public key được tạo từ private key trước khi tính địa chỉ theo quy tắc của blockchain.",
+            "en": "Incorrect. The public key is derived from the private key before the address is computed according to the blockchain's rules."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Private key → public key → địa chỉ (băm/mã hóa theo quy tắc của mạng).",
+            "en": "Private key → public key → address (hashed/encoded according to the network's rules)."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Private key → public key → địa chỉ (băm/mã hóa theo quy tắc của mạng).",
+            "en": "Correct. Private key → public key → address (hashed/encoded according to the network's rules)."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "D",
+      "answer_explanation": {
+        "vi": "Private key → public key → địa chỉ (băm/mã hóa theo quy tắc của mạng).",
+        "en": "Private key → public key → address (hashed/encoded according to the network's rules)."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 2,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q03",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Điều gì cho phép chủ ví ký giao dịch?",
+        "en": "What enables a wallet owner to sign a transaction?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Private key, dùng để tạo chữ ký số hợp lệ.",
+            "en": "The private key, which is used to create a valid digital signature."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Private key, dùng để tạo chữ ký số hợp lệ.",
+            "en": "Correct. The private key, which is used to create a valid digital signature."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Địa chỉ ví.",
+            "en": "The wallet address."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Địa chỉ dùng để nhận diện tài khoản; nó không phải bí mật dùng để ký giao dịch.",
+            "en": "Incorrect. The address identifies an account; it is not the secret used to sign transactions."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Public key.",
+            "en": "The public key."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Public key được dùng để kiểm tra chữ ký, không dùng để tạo chữ ký.",
+            "en": "Incorrect. The public key is used to verify a signature, not to create one."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Mã giao dịch (transaction hash).",
+            "en": "The transaction hash."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Transaction hash định danh giao dịch đã được tạo; nó không cấp quyền ký giao dịch.",
+            "en": "Incorrect. A transaction hash identifies a created transaction; it does not authorize signing."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "A",
+      "answer_explanation": {
+        "vi": "Private key, dùng để tạo chữ ký số hợp lệ.",
+        "en": "The private key, which is used to create a valid digital signature."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 3,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q04",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Địa chỉ ví tự giữ khóa có thể được tạo mà không cần ngân hàng cấp không? Vì sao?",
+        "en": "Can a self-custody wallet address be created without a bank issuing it? Why?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Không, mọi địa chỉ blockchain phải được ngân hàng xác nhận.",
+            "en": "No. Every blockchain address must be approved by a bank."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Blockchain công khai không yêu cầu ngân hàng cấp địa chỉ ví cá nhân.",
+            "en": "Incorrect. Public blockchains do not require a bank to issue a personal wallet address."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Không, phải đăng ký với sàn giao dịch trước.",
+            "en": "No. The user must register with an exchange first."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Người dùng có thể tự tạo ví mà không cần mở tài khoản trên sàn.",
+            "en": "Incorrect. A user can create a wallet without opening an exchange account."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Có. Ví có thể sinh khóa và địa chỉ bằng thuật toán mật mã mà không cần bên cấp phép.",
+            "en": "Yes. A wallet can generate keys and an address using cryptographic algorithms without permission from an issuing institution."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Có. Ví có thể sinh khóa và địa chỉ bằng thuật toán mật mã mà không cần bên cấp phép.",
+            "en": "Correct. Yes. A wallet can generate keys and an address using cryptographic algorithms without permission from an issuing institution."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Có, nhưng chỉ khi ngân hàng giữ private key thay người dùng.",
+            "en": "Yes, but only if a bank holds the private key for the user."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Điều kiện này mô tả mô hình lưu ký, không phải điều kiện để tạo ví self-custody.",
+            "en": "Incorrect. This describes a custodial arrangement, not a requirement for creating a self-custody wallet."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "C",
+      "answer_explanation": {
+        "vi": "Có. Ví có thể sinh khóa và địa chỉ bằng thuật toán mật mã mà không cần bên cấp phép.",
+        "en": "Yes. A wallet can generate keys and an address using cryptographic algorithms without permission from an issuing institution."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 4,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q05",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Vì sao cùng một khóa có thể hiển thị cùng địa chỉ trên nhiều ứng dụng ví tương thích?",
+        "en": "Why can the same key display the same address in multiple compatible wallet applications?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Vì mọi ứng dụng ví dùng chung một cơ sở dữ liệu địa chỉ toàn cầu.",
+            "en": "Because all wallet apps share one global address database."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Địa chỉ được tính từ khóa và quy tắc dẫn xuất, không phải tra cứu từ cơ sở dữ liệu chung.",
+            "en": "Incorrect. The address is derived from the key and derivation rules, not looked up in a shared global database."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Cùng private key và cùng thuật toán, mạng, quy tắc tạo địa chỉ thì cho cùng địa chỉ.",
+            "en": "The same private key, together with the same algorithm, network and address-generation rules, produces the same address."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Cùng private key và cùng thuật toán, mạng, quy tắc tạo địa chỉ thì cho cùng địa chỉ.",
+            "en": "Correct. The same private key, together with the same algorithm, network and address-generation rules, produces the same address."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Vì địa chỉ ví được gắn cố định với tên ứng dụng.",
+            "en": "Because a wallet address is permanently tied to the app's name."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Địa chỉ không phụ thuộc thương hiệu ứng dụng ví.",
+            "en": "Incorrect. An address is not determined by the wallet application's brand."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Vì ứng dụng ví tự động sao chép địa chỉ từ sàn giao dịch.",
+            "en": "Because the wallet app automatically copies the address from an exchange."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Ví có thể tự tính địa chỉ từ khóa; không cần sao chép địa chỉ từ sàn.",
+            "en": "Incorrect. A wallet can derive the address from its keys; it does not need to copy it from an exchange."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "B",
+      "answer_explanation": {
+        "vi": "Cùng private key và cùng thuật toán, mạng, quy tắc tạo địa chỉ thì cho cùng địa chỉ.",
+        "en": "The same private key, together with the same algorithm, network and address-generation rules, produces the same address."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 5,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q06",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Trong mô hình custodial trên CEX, ai thường giữ khóa bí mật?",
+        "en": "In a custodial CEX model, who usually holds the private keys?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "CEX giữ private key thay người dùng.",
+            "en": "The centralized exchange (CEX) holds the private keys on behalf of users."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. CEX giữ private key thay người dùng.",
+            "en": "Correct. The centralized exchange (CEX) holds the private keys on behalf of users."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Người dùng luôn tự giữ private key.",
+            "en": "The user always holds the private key."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây là đặc trưng của self-custody, không phải custodial CEX.",
+            "en": "Incorrect. This is characteristic of self-custody, not a custodial CEX."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Ngân hàng trung ương của quốc gia.",
+            "en": "The country's central bank."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. CEX thường tự quản lý hệ thống ví lưu ký; ngân hàng trung ương không giữ khóa cho tài khoản CEX.",
+            "en": "Incorrect. A CEX generally manages its own custodial wallet system; the central bank does not hold keys for CEX accounts."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Những người xác thực (validators) của blockchain.",
+            "en": "The blockchain's validators."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Validators xác thực hoặc đề xuất block theo cơ chế đồng thuận; họ không giữ private key của khách hàng CEX.",
+            "en": "Incorrect. Validators validate or propose blocks under the consensus mechanism; they do not hold CEX customers' private keys."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "A",
+      "answer_explanation": {
+        "vi": "CEX giữ private key thay người dùng.",
+        "en": "The centralized exchange (CEX) holds the private keys on behalf of users."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 6,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q07",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "BIP39, BIP32 và BIP44 lần lượt liên quan đến nội dung gì?",
+        "en": "What do BIP39, BIP32 and BIP44 relate to, respectively?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "BIP39: mã hóa giao dịch; BIP32: chữ ký số; BIP44: đồng thuận.",
+            "en": "BIP39: transaction encryption; BIP32: digital signatures; BIP44: consensus."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Ba BIP này liên quan đến mnemonic và dẫn xuất khóa trong ví HD, không phải mã hóa giao dịch hay đồng thuận.",
+            "en": "Incorrect. These BIPs concern mnemonics and hierarchical key derivation, not transaction encryption or consensus."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "BIP39: địa chỉ ví; BIP32: gas; BIP44: smart contract.",
+            "en": "BIP39: wallet addresses; BIP32: gas; BIP44: smart contracts."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Các mô tả này không phản ánh vai trò của ba chuẩn.",
+            "en": "Incorrect. These descriptions do not reflect the roles of the three standards."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "BIP39: seed phrase; BIP32: cấu trúc block; BIP44: xác thực validator.",
+            "en": "BIP39: seed phrase; BIP32: block structure; BIP44: validator authentication."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai một phần. BIP39 liên quan mnemonic, nhưng BIP32 và BIP44 không định nghĩa cấu trúc block hay xác thực validator.",
+            "en": "Partly incorrect. BIP39 concerns mnemonics, but BIP32 and BIP44 do not define block structure or validator authentication."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "BIP39: mnemonic và seed; BIP32: ví HD dẫn xuất khóa theo cây; BIP44: cấu trúc đường dẫn dẫn xuất.",
+            "en": "BIP39: mnemonic phrases and seed generation; BIP32: hierarchical deterministic (HD) key derivation; BIP44: the derivation-path structure."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. BIP39: mnemonic và seed; BIP32: ví HD dẫn xuất khóa theo cây; BIP44: cấu trúc đường dẫn dẫn xuất.",
+            "en": "Correct. BIP39: mnemonic phrases and seed generation; BIP32: hierarchical deterministic (HD) key derivation; BIP44: the derivation-path structure."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "D",
+      "answer_explanation": {
+        "vi": "BIP39: mnemonic và seed; BIP32: ví HD dẫn xuất khóa theo cây; BIP44: cấu trúc đường dẫn dẫn xuất.",
+        "en": "BIP39: mnemonic phrases and seed generation; BIP32: hierarchical deterministic (HD) key derivation; BIP44: the derivation-path structure."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 7,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q08",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Cách sao lưu 12 từ khôi phục an toàn theo bài học là gì?",
+        "en": "According to the lesson, how should a 12-word recovery phrase be backed up safely?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Chụp ảnh màn hình rồi lưu trong album điện thoại.",
+            "en": "Take a screenshot and save it in the phone's photo gallery."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Ảnh có thể bị đồng bộ, sao lưu hoặc truy cập trái phép qua tài khoản thiết bị.",
+            "en": "Incorrect. The image may be synced, backed up, or accessed through a compromised device account."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Gửi qua email cho chính mình để dễ tìm lại.",
+            "en": "Email the phrase to yourself for easy retrieval."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Email là kênh trực tuyến; tài khoản hoặc hộp thư bị xâm nhập có thể làm lộ seed phrase.",
+            "en": "Incorrect. Email is an online channel; a compromised account or mailbox can expose the seed phrase."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Ghi 12 từ đúng thứ tự, cất ngoại tuyến ở nơi an toàn; không chụp ảnh, không lưu cloud hay chia sẻ.",
+            "en": "Write down all 12 words in the correct order and store them offline in a secure place. Do not photograph them, store them in cloud services or share them."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Ghi 12 từ đúng thứ tự, cất ngoại tuyến ở nơi an toàn; không chụp ảnh, không lưu cloud hay chia sẻ.",
+            "en": "Correct. Write down all 12 words in the correct order and store them offline in a secure place. Do not photograph them, store them in cloud services or share them."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Chia sẻ 12 từ với người hỗ trợ kỹ thuật để họ giữ hộ.",
+            "en": "Share the 12 words with technical support so they can keep them for you."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Bất kỳ ai có seed phrase đều có thể khôi phục ví và kiểm soát tài sản.",
+            "en": "Incorrect. Anyone with the seed phrase can restore the wallet and control its assets."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "C",
+      "answer_explanation": {
+        "vi": "Ghi 12 từ đúng thứ tự, cất ngoại tuyến ở nơi an toàn; không chụp ảnh, không lưu cloud hay chia sẻ.",
+        "en": "Write down all 12 words in the correct order and store them offline in a secure place. Do not photograph them, store them in cloud services or share them."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 8,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q09",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Điều gì có thể xảy ra nếu mất seed phrase và không còn khóa bí mật?",
+        "en": "What may happen if the seed phrase is lost and no private key remains?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Có thể mất quyền truy cập tài sản vĩnh viễn nếu không còn cách khôi phục khóa.",
+            "en": "Access to the assets may be permanently lost if there is no other way to recover the keys."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Có thể mất quyền truy cập tài sản vĩnh viễn nếu không còn cách khôi phục khóa.",
+            "en": "Correct. Access to the assets may be permanently lost if there is no other way to recover the keys."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Blockchain tự động gửi tài sản về ngân hàng.",
+            "en": "The blockchain automatically sends the assets back to a bank."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Blockchain không tự hoàn trả tài sản khi người dùng mất khóa.",
+            "en": "Incorrect. The blockchain does not automatically return assets when a user loses their keys."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Sàn giao dịch có thể luôn khôi phục ví bằng địa chỉ công khai.",
+            "en": "An exchange can always recover the wallet using its public address."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Địa chỉ công khai không đủ để tái tạo private key.",
+            "en": "Incorrect. A public address is not sufficient to reconstruct the private key."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Tài sản tự động chuyển sang địa chỉ mới.",
+            "en": "The assets automatically move to a new address."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Tài sản không tự chuyển đi; chúng vẫn được ghi nhận trên blockchain tại địa chỉ cũ.",
+            "en": "Incorrect. Assets do not move automatically; they remain recorded on the blockchain at the original address."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "A",
+      "answer_explanation": {
+        "vi": "Có thể mất quyền truy cập tài sản vĩnh viễn nếu không còn cách khôi phục khóa.",
+        "en": "Access to the assets may be permanently lost if there is no other way to recover the keys."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 9,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q10",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Phân biệt self-custody và custodial.",
+        "en": "Distinguish self-custody from custodial wallets."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Self-custody: sàn giữ khóa; custodial: người dùng giữ khóa.",
+            "en": "Self-custody: the exchange holds the keys; custodial: the user holds the keys."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Các định nghĩa bị đảo ngược.",
+            "en": "Incorrect. The definitions are reversed."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Self-custody: người dùng tự giữ khóa; custodial: bên thứ ba giữ khóa và quản lý giao dịch.",
+            "en": "Self-custody: the user controls the keys. Custodial: a third party holds the keys and manages transactions."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Self-custody: người dùng tự giữ khóa; custodial: bên thứ ba giữ khóa và quản lý giao dịch.",
+            "en": "Correct. Self-custody: the user controls the keys. Custodial: a third party holds the keys and manages transactions."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Cả hai mô hình đều yêu cầu ngân hàng giữ khóa.",
+            "en": "Both models require a bank to hold the keys."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Self-custody không cần ngân hàng giữ khóa.",
+            "en": "Incorrect. Self-custody does not require a bank to hold the keys."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Hai mô hình chỉ khác nhau về giao diện ứng dụng.",
+            "en": "The two models differ only in application interface."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Khác biệt liên quan đến quyền kiểm soát khóa và sự phụ thuộc vào bên lưu ký.",
+            "en": "Incorrect. The difference concerns key control and dependence on a custodian."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "B",
+      "answer_explanation": {
+        "vi": "Self-custody: người dùng tự giữ khóa; custodial: bên thứ ba giữ khóa và quản lý giao dịch.",
+        "en": "Self-custody: the user controls the keys. Custodial: a third party holds the keys and manages transactions."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 10,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q11",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Ba thông tin cơ bản để cấu hình mạng trong ví là gì?",
+        "en": "What are the three basic pieces of information needed to configure a network in a wallet?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Tên người dùng, mật khẩu và email.",
+            "en": "Username, password, and email."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây là thông tin đăng nhập tài khoản, không phải thông số kết nối mạng blockchain.",
+            "en": "Incorrect. These are account-login details, not blockchain network-connection parameters."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Địa chỉ ví, private key và seed phrase.",
+            "en": "Wallet address, private key, and seed phrase."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây là dữ liệu nhạy cảm hoặc định danh ví; không phải ba thông số cấu hình mạng.",
+            "en": "Incorrect. These are wallet identifiers or sensitive wallet credentials, not network-configuration parameters."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "RPC URL, Chain ID và ký hiệu native coin (ngoài ra ví cần tên mạng).",
+            "en": "RPC URL, Chain ID and native-coin symbol (the wallet also needs a network name)."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. RPC URL, Chain ID và ký hiệu native coin (ngoài ra ví cần tên mạng).",
+            "en": "Correct. RPC URL, Chain ID and native-coin symbol (the wallet also needs a network name)."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Transaction hash, block number và gas limit.",
+            "en": "Transaction hash, block number, and gas limit."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây là dữ liệu liên quan đến giao dịch/block, không phải thông tin để thêm một mạng vào ví.",
+            "en": "Incorrect. These are transaction or block data, not the details used to add a network to a wallet."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "C",
+      "answer_explanation": {
+        "vi": "RPC URL, Chain ID và ký hiệu native coin (ngoài ra ví cần tên mạng).",
+        "en": "RPC URL, Chain ID and native-coin symbol (the wallet also needs a network name)."
+      },
+      "source_status": "needs_lab_confirmation",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 11,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q12",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Chain ID của TrustKeys L1 TestNet trong slide là bao nhiêu?",
+        "en": "What is the Chain ID of the TrustKeys L1 TestNet shown in the slides?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "1",
+            "en": "1"
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. 1 là Chain ID của Ethereum Mainnet.",
+            "en": "Incorrect. 1 is the Chain ID for Ethereum Mainnet."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "11155111",
+            "en": "11155111"
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây là Chain ID thường dùng cho Sepolia testnet.",
+            "en": "Incorrect. This is the commonly used Chain ID for the Sepolia testnet."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "31337",
+            "en": "31337"
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây là Chain ID mặc định thường gặp của mạng Hardhat cục bộ.",
+            "en": "Incorrect. This is a commonly used default Chain ID for a local Hardhat network."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "11968 (Session 7, slide tài liệu tham khảo).",
+            "en": "11968 (Session 7, reference-material slide)."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. 11968 (Session 7, slide tài liệu tham khảo).",
+            "en": "Correct. 11968 (Session 7, reference-material slide)."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "D",
+      "answer_explanation": {
+        "vi": "11968 (Session 7, slide tài liệu tham khảo).",
+        "en": "11968 (Session 7, reference-material slide)."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 12,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q13",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "RPC endpoint có chức năng gì?",
+        "en": "What is the function of an RPC endpoint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Cổng giao tiếp với node để đọc dữ liệu, gửi giao dịch đã ký và truy vấn trạng thái.",
+            "en": "It provides an interface to a node for reading data, sending signed transactions and querying blockchain state."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Cổng giao tiếp với node để đọc dữ liệu, gửi giao dịch đã ký và truy vấn trạng thái.",
+            "en": "Correct. It provides an interface to a node for reading data, sending signed transactions and querying blockchain state."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Lưu private key của mọi người dùng trên mạng.",
+            "en": "It stores every user's private key on the network."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. RPC endpoint không phải nơi lưu private key; ví thường ký giao dịch cục bộ trước khi gửi raw transaction.",
+            "en": "Incorrect. An RPC endpoint is not a private-key store; wallets typically sign transactions locally before submitting the raw transaction."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Cấp quyền sở hữu token cho người dùng.",
+            "en": "It grants token ownership to users."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Quyền sở hữu token được ghi nhận bởi trạng thái blockchain và logic smart contract, không do RPC endpoint cấp.",
+            "en": "Incorrect. Token ownership is represented by blockchain state and smart-contract logic, not granted by an RPC endpoint."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Tạo seed phrase và khôi phục ví.",
+            "en": "It creates seed phrases and restores wallets."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Seed phrase được tạo và quản lý bởi phần mềm ví; RPC endpoint không thực hiện chức năng khôi phục khóa.",
+            "en": "Incorrect. Seed phrases are generated and managed by wallet software; an RPC endpoint does not restore keys."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "A",
+      "answer_explanation": {
+        "vi": "Cổng giao tiếp với node để đọc dữ liệu, gửi giao dịch đã ký và truy vấn trạng thái.",
+        "en": "It provides an interface to a node for reading data, sending signed transactions and querying blockchain state."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 13,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q14",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "TrustKeys L1 TestNet sử dụng cơ chế đồng thuận nào theo slide?",
+        "en": "Which consensus mechanism does TrustKeys L1 TestNet use according to the slides?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Proof of Work (PoW).",
+            "en": "Proof of Work (PoW)."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. PoW yêu cầu thợ đào thực hiện công việc tính toán; tài liệu lab liên quan đến TrustKeys nêu Clique.",
+            "en": "Incorrect. PoW requires miners to perform computational work; the TrustKeys lab material refers to Clique."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Proof of Authority (PoA), Clique (theo câu hỏi Buổi 5).",
+            "en": "Proof of Authority (PoA), using Clique (as referenced in the Session 5 questions)."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Proof of Authority (PoA), Clique (theo câu hỏi Buổi 5).",
+            "en": "Correct. Proof of Authority (PoA), using Clique (as referenced in the Session 5 questions)."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Proof of Stake (PoS).",
+            "en": "Proof of Stake (PoS)."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. PoS chọn validator dựa trên stake; đây không phải cơ chế được nêu trong câu hỏi lab TrustKeys.",
+            "en": "Incorrect. PoS selects validators based on stake; this is not the mechanism referred to in the TrustKeys lab question."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Delegated Proof of Stake (DPoS).",
+            "en": "Delegated Proof of Stake (DPoS)."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. DPoS dựa trên cơ chế ủy quyền/bầu chọn đại biểu; không phải câu trả lời được gợi ra từ lab Clique.",
+            "en": "Incorrect. DPoS relies on delegated or elected validators; it is not the answer indicated by the Clique lab."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "B",
+      "answer_explanation": {
+        "vi": "Proof of Authority (PoA), Clique (theo câu hỏi Buổi 5).",
+        "en": "Proof of Authority (PoA), using Clique (as referenced in the Session 5 questions)."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 14,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q15",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Coin TrustKeys testnet có giá trị tiền thật không?",
+        "en": "Does the TrustKeys testnet coin have real monetary value?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Có giá trị ngang với native coin trên mainnet.",
+            "en": "It has the same value as the mainnet native coin."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Testnet coin không mặc nhiên có giá trị hoặc tỷ giá như coin mainnet.",
+            "en": "Incorrect. A testnet coin does not automatically have the value or exchange rate of a mainnet coin."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Luôn có thể bán trên sàn giao dịch tập trung.",
+            "en": "It can always be sold on centralized exchanges."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Testnet coin được tạo để thử nghiệm và không được bảo đảm có thị trường giao dịch.",
+            "en": "Incorrect. Testnet coins are created for testing and are not guaranteed to have a trading market."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Có thể đổi thành tiền pháp định nếu ví hiển thị số dư.",
+            "en": "It can be exchanged for fiat currency whenever a wallet displays a balance."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Số dư hiển thị không chứng minh tài sản có giá trị quy đổi.",
+            "en": "Incorrect. A displayed balance does not prove that the asset has redeemable value."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Không có giá trị tiền thật được bảo đảm; chỉ phục vụ thử nghiệm.",
+            "en": "No real monetary value is guaranteed; it is intended for testing."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Không có giá trị tiền thật được bảo đảm; chỉ phục vụ thử nghiệm.",
+            "en": "Correct. No real monetary value is guaranteed; it is intended for testing."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "D",
+      "answer_explanation": {
+        "vi": "Không có giá trị tiền thật được bảo đảm; chỉ phục vụ thử nghiệm.",
+        "en": "No real monetary value is guaranteed; it is intended for testing."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 15,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q16",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Phân biệt native coin và token.",
+        "en": "Distinguish a native coin from a token."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Native coin luôn được phát hành bởi một ERC-20 contract; token được tích hợp sẵn vào giao thức.",
+            "en": "A native coin is always issued by an ERC-20 contract; a token is built into the protocol."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây là sự đảo ngược khái niệm; native coin không phải token ERC-20.",
+            "en": "Incorrect. This reverses the concepts; a native coin is not an ERC-20 token."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Hai khái niệm giống nhau, chỉ khác tên gọi.",
+            "en": "The two concepts are identical and differ only in name."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Chúng khác nhau về cách được tạo và quản lý trong mạng.",
+            "en": "Incorrect. They differ in how they are created and managed on a network."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Native coin là tài sản gốc của mạng, thường dùng trả gas; token do smart contract phát hành/quản lý.",
+            "en": "A native coin is the network's native asset and is commonly used to pay gas. A token is issued and managed by a smart contract."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Native coin là tài sản gốc của mạng, thường dùng trả gas; token do smart contract phát hành/quản lý.",
+            "en": "Correct. A native coin is the network's native asset and is commonly used to pay gas. A token is issued and managed by a smart contract."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Native coin chỉ dùng để nhận airdrop; token chỉ dùng để trả gas.",
+            "en": "A native coin is only used to receive airdrops; a token is only used to pay gas."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây không phải ranh giới chức năng của hai loại tài sản.",
+            "en": "Incorrect. This is not the functional distinction between the two asset types."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "C",
+      "answer_explanation": {
+        "vi": "Native coin là tài sản gốc của mạng, thường dùng trả gas; token do smart contract phát hành/quản lý.",
+        "en": "A native coin is the network's native asset and is commonly used to pay gas. A token is issued and managed by a smart contract."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 16,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q17",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Gas là gì trong blockchain?",
+        "en": "What is gas in a blockchain?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Đơn vị đo lượng tài nguyên tính toán cần cho giao dịch/thực thi hợp đồng.",
+            "en": "A unit that measures the computational resources required by a transaction or contract execution."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Đơn vị đo lượng tài nguyên tính toán cần cho giao dịch/thực thi hợp đồng.",
+            "en": "Correct. A unit that measures the computational resources required by a transaction or contract execution."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Tên gọi khác của private key.",
+            "en": "Another name for a private key."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Private key là bí mật dùng ký giao dịch; gas đo tài nguyên thực thi.",
+            "en": "Incorrect. A private key is a secret used to sign transactions; gas measures execution resources."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Số lượng token mà ví đang nắm giữ.",
+            "en": "The number of tokens held by a wallet."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Số dư token là trạng thái tài khoản/hợp đồng, không phải gas.",
+            "en": "Incorrect. A token balance is account or contract state, not gas."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Một cơ chế đồng thuận độc lập.",
+            "en": "An independent consensus mechanism."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Gas không phải cơ chế đồng thuận; nó là đơn vị đo tài nguyên thực thi.",
+            "en": "Incorrect. Gas is not a consensus mechanism; it is a unit for measuring execution resources."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "A",
+      "answer_explanation": {
+        "vi": "Đơn vị đo lượng tài nguyên tính toán cần cho giao dịch/thực thi hợp đồng.",
+        "en": "A unit that measures the computational resources required by a transaction or contract execution."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 17,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q18",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Vì sao có USDT trong ví vẫn có thể không chuyển được USDT?",
+        "en": "Why might a wallet containing USDT still be unable to transfer USDT?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Vì USDT không thể được chuyển giữa hai địa chỉ ví.",
+            "en": "Because USDT cannot be transferred between wallet addresses."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. USDT được thiết kế để chuyển giữa các địa chỉ trên những mạng được hỗ trợ.",
+            "en": "Incorrect. USDT is designed to be transferred between addresses on supported networks."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Vì mọi giao dịch USDT đều cần ngân hàng phê duyệt thủ công.",
+            "en": "Because every USDT transaction requires manual bank approval."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Giao dịch token on-chain thường được thực hiện qua blockchain và smart contract, không cần ngân hàng duyệt từng lần.",
+            "en": "Incorrect. On-chain token transfers are generally executed through the blockchain and smart contract, not manually approved by a bank."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Ví có thể thiếu native coin để trả gas, dù có đủ USDT.",
+            "en": "The wallet may lack the network's native coin to pay gas, even if it has enough USDT."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Ví có thể thiếu native coin để trả gas, dù có đủ USDT.",
+            "en": "Correct. The wallet may lack the network's native coin to pay gas, even if it has enough USDT."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Vì USDT chỉ hoạt động khi người nhận đang trực tuyến.",
+            "en": "Because USDT works only when the recipient is online."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Địa chỉ nhận không cần người dùng trực tuyến để blockchain ghi nhận giao dịch.",
+            "en": "Incorrect. The recipient does not need to be online for the blockchain to record the transaction."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "C",
+      "answer_explanation": {
+        "vi": "Ví có thể thiếu native coin để trả gas, dù có đủ USDT.",
+        "en": "The wallet may lack the network's native coin to pay gas, even if it has enough USDT."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 18,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q19",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Smart contract là gì?",
+        "en": "What is a smart contract?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Một tài khoản ngân hàng có thể tự động chuyển tiền.",
+            "en": "A bank account that can transfer money automatically."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Smart contract là chương trình chạy trên blockchain, không phải tài khoản ngân hàng.",
+            "en": "Incorrect. A smart contract is a program executed on a blockchain, not a bank account."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Chương trình lưu trên blockchain, thực thi quy tắc khi được gọi.",
+            "en": "A program stored on a blockchain that executes rules when called."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Chương trình lưu trên blockchain, thực thi quy tắc khi được gọi.",
+            "en": "Correct. A program stored on a blockchain that executes rules when called."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Một tệp văn bản chỉ dùng để mô tả thỏa thuận pháp lý.",
+            "en": "A text file used only to describe a legal agreement."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Smart contract là mã có thể thực thi on-chain; không chỉ là văn bản mô tả.",
+            "en": "Incorrect. A smart contract is executable on-chain code, not merely a descriptive legal document."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Một loại ví không có địa chỉ blockchain.",
+            "en": "A type of wallet without a blockchain address."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Smart contract có địa chỉ trên blockchain và có thể lưu trạng thái, nắm giữ tài sản.",
+            "en": "Incorrect. A smart contract has a blockchain address and can store state or hold assets."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "B",
+      "answer_explanation": {
+        "vi": "Chương trình lưu trên blockchain, thực thi quy tắc khi được gọi.",
+        "en": "A program stored on a blockchain that executes rules when called."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 19,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q20",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "ERC-20 được dùng để chuẩn hóa loại token nào?",
+        "en": "What type of token does ERC-20 standardize?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "NFT có token ID riêng.",
+            "en": "NFTs with unique token IDs."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. NFT thường dùng ERC-721 hoặc ERC-1155, không phải ERC-20.",
+            "en": "Incorrect. NFTs commonly use ERC-721 or ERC-1155, not ERC-20."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Token chỉ có thể chuyển một lần.",
+            "en": "Tokens that can be transferred only once."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. ERC-20 không giới hạn token ở một lần chuyển.",
+            "en": "Incorrect. ERC-20 does not limit a token to a single transfer."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Token không thể chuyển nhượng.",
+            "en": "Non-transferable tokens."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. ERC-20 định nghĩa giao diện token đồng nhất có thể chuyển, không phải chuẩn token bị khóa chuyển nhượng.",
+            "en": "Incorrect. ERC-20 defines a transferable fungible-token interface, not a non-transferable token standard."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Fungible token (token đồng nhất, thay thế được).",
+            "en": "Fungible tokens, whose units are interchangeable."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Fungible token (token đồng nhất, thay thế được).",
+            "en": "Correct. Fungible tokens, whose units are interchangeable."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "D",
+      "answer_explanation": {
+        "vi": "Fungible token (token đồng nhất, thay thế được).",
+        "en": "Fungible tokens, whose units are interchangeable."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 20,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q21",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "NFT là viết tắt của cụm từ nào và có ý nghĩa gì?",
+        "en": "What does NFT stand for, and what does it mean?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Non-Fungible Token: token không thể thay thế tương đương một cách tùy ý, có định danh riêng.",
+            "en": "Non-Fungible Token: a token that is not freely interchangeable with another token on a one-to-one basis and has its own identifier."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Non-Fungible Token: token không thể thay thế tương đương một cách tùy ý, có định danh riêng.",
+            "en": "Correct. Non-Fungible Token: a token that is not freely interchangeable with another token on a one-to-one basis and has its own identifier."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Network Finance Transfer – giao dịch tài chính qua mạng.",
+            "en": "Network Finance Transfer — a financial transfer over a network."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây không phải tên đầy đủ của NFT.",
+            "en": "Incorrect. This is not the expansion of NFT."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "New Fungible Token – token đồng nhất mới.",
+            "en": "New Fungible Token — a new fungible token."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. NFT là non-fungible, không phải fungible.",
+            "en": "Incorrect. NFT means non-fungible, not fungible."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Non-Financial Transaction – giao dịch phi tài chính.",
+            "en": "Non-Financial Transaction — a non-financial transaction."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây không phải tên đầy đủ của NFT.",
+            "en": "Incorrect. This is not the expansion of NFT."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "A",
+      "answer_explanation": {
+        "vi": "Non-Fungible Token: token không thể thay thế tương đương một cách tùy ý, có định danh riêng.",
+        "en": "Non-Fungible Token: a token that is not freely interchangeable with another token on a one-to-one basis and has its own identifier."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 21,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q22",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Hai chuẩn NFT phổ biến được nhắc đến trong bài là gì?",
+        "en": "Which two common NFT standards are mentioned in the lesson?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "ERC-20 và ERC-777.",
+            "en": "ERC-20 and ERC-777."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây là các chuẩn liên quan đến token đồng nhất/fungible, không phải cặp chuẩn NFT được hỏi.",
+            "en": "Incorrect. These are standards related to fungible tokens, not the NFT standards asked for."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "BIP-32 và BIP-44.",
+            "en": "BIP-32 and BIP-44."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây là chuẩn ví HD và đường dẫn dẫn xuất khóa.",
+            "en": "Incorrect. These are standards for HD wallets and key derivation paths."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "PoW và PoS.",
+            "en": "PoW and PoS."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây là các cơ chế đồng thuận, không phải chuẩn token.",
+            "en": "Incorrect. These are consensus mechanisms, not token standards."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "ERC-721 và ERC-1155.",
+            "en": "ERC-721 and ERC-1155."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. ERC-721 và ERC-1155.",
+            "en": "Correct. ERC-721 and ERC-1155."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "D",
+      "answer_explanation": {
+        "vi": "ERC-721 và ERC-1155.",
+        "en": "ERC-721 and ERC-1155."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 22,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q23",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Sở hữu NFT tác phẩm nghệ thuật có tự động đồng nghĩa sở hữu bản quyền tác phẩm không?",
+        "en": "Does owning an NFT of an artwork automatically mean owning the copyright to that artwork?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Có. Sở hữu NFT luôn chuyển toàn bộ bản quyền cho người mua.",
+            "en": "Yes. Owning an NFT always transfers all copyright to the buyer."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Việc nắm giữ token không tự động chuyển quyền tác giả hoặc quyền khai thác tác phẩm.",
+            "en": "Incorrect. Holding the token does not automatically transfer copyright or exploitation rights."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Có. Blockchain tự động đăng ký người mua là chủ sở hữu bản quyền.",
+            "en": "Yes. The blockchain automatically registers the buyer as the copyright owner."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Blockchain ghi nhận trạng thái token; quyền sở hữu trí tuệ phụ thuộc luật và điều khoản chuyển giao.",
+            "en": "Incorrect. The blockchain records token state; intellectual-property rights depend on law and transfer terms."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Không. NFT ghi nhận token; bản quyền phụ thuộc quyền pháp lý được chuyển giao.",
+            "en": "No. The NFT records ownership of the token; copyright depends on the legal rights transferred."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Không. NFT ghi nhận token; bản quyền phụ thuộc quyền pháp lý được chuyển giao.",
+            "en": "Correct. No. The NFT records ownership of the token; copyright depends on the legal rights transferred."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Không. NFT không thể đại diện cho bất kỳ quyền nào.",
+            "en": "No. An NFT cannot represent any rights."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. NFT có thể đại diện hoặc liên kết với quyền, nhưng phạm vi quyền phải được xác định riêng.",
+            "en": "Incorrect. An NFT can represent or be linked to rights, but the scope of those rights must be specified separately."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "C",
+      "answer_explanation": {
+        "vi": "Không. NFT ghi nhận token; bản quyền phụ thuộc quyền pháp lý được chuyển giao.",
+        "en": "No. The NFT records ownership of the token; copyright depends on the legal rights transferred."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 23,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q24",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Nêu hai ứng dụng NFT được nhắc đến trong slide.",
+        "en": "Name two NFT applications mentioned in the slides."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Khai thác Bitcoin và xác thực validator.",
+            "en": "Bitcoin mining and validator authentication."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây không phải hai ứng dụng NFT được nêu trong phần ứng dụng NFT của tài liệu.",
+            "en": "Incorrect. These are not the two NFT applications identified in the NFT applications material."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Chứng chỉ/văn bằng và vé sự kiện (ví dụ trong tài liệu Buổi 12; chưa có slide thực hành Buổi 1 riêng).",
+            "en": "Certificates/diplomas and event tickets (examples in Session 12 material; no separate Session 1 lab slides were provided)."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Chứng chỉ/văn bằng và vé sự kiện (ví dụ trong tài liệu Buổi 12; chưa có slide thực hành Buổi 1 riêng).",
+            "en": "Correct. Certificates/diplomas and event tickets (examples in Session 12 material; no separate Session 1 lab slides were provided)."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Tăng tốc RPC và giảm gas.",
+            "en": "RPC acceleration and gas reduction."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây không phải ứng dụng NFT được nêu trong tài liệu.",
+            "en": "Incorrect. These are not NFT applications identified in the course material."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Đào coin và tạo block mới.",
+            "en": "Coin mining and block creation."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây là hoạt động liên quan đến mạng blockchain, không phải ứng dụng NFT.",
+            "en": "Incorrect. These are blockchain-network activities, not NFT applications."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "B",
+      "answer_explanation": {
+        "vi": "Chứng chỉ/văn bằng và vé sự kiện (ví dụ trong tài liệu Buổi 12; chưa có slide thực hành Buổi 1 riêng).",
+        "en": "Certificates/diplomas and event tickets (examples in Session 12 material; no separate Session 1 lab slides were provided)."
+      },
+      "source_status": "needs_lab_confirmation",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 24,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q25",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "NFT khác token ERC-20 đồng nhất ở điểm nào?",
+        "en": "How does an NFT differ from a fungible ERC-20 token?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "NFT luôn có giá trị cao hơn ERC-20.",
+            "en": "An NFT always has a higher value than an ERC-20 token."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Giá trị phụ thuộc tài sản, thị trường và nhu cầu; không được quyết định bởi chuẩn token.",
+            "en": "Incorrect. Value depends on the asset, market, and demand, not simply on the token standard."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "ERC-20 có token ID riêng cho từng đơn vị; NFT không có định danh.",
+            "en": "ERC-20 has a unique token ID for every unit; NFTs have no identity."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. NFT thường có token ID riêng; ERC-20 quản lý số dư theo địa chỉ.",
+            "en": "Incorrect. NFTs commonly have distinct token IDs; ERC-20 tracks balances by address."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "ERC-20 có đơn vị đồng nhất; NFT có token ID/thuộc tính riêng.",
+            "en": "ERC-20 units are interchangeable; an NFT has its own token ID and distinct attributes."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. ERC-20 có đơn vị đồng nhất; NFT có token ID/thuộc tính riêng.",
+            "en": "Correct. ERC-20 units are interchangeable; an NFT has its own token ID and distinct attributes."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "NFT không thể được chuyển giữa các địa chỉ.",
+            "en": "NFTs cannot be transferred between addresses."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. NFT tiêu chuẩn như ERC-721 có thể chuyển nhượng, trừ khi hợp đồng áp dụng giới hạn riêng.",
+            "en": "Incorrect. Standard NFTs such as ERC-721 can be transferred unless the contract applies specific restrictions."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "C",
+      "answer_explanation": {
+        "vi": "ERC-20 có đơn vị đồng nhất; NFT có token ID/thuộc tính riêng.",
+        "en": "ERC-20 units are interchangeable; an NFT has its own token ID and distinct attributes."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 25,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q26",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Airdrop là gì trong bối cảnh bài thực hành?",
+        "en": "What is an airdrop in the context of the practical exercise?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Phân phối token miễn phí đến các địa chỉ đáp ứng điều kiện; trong bài thực hành có thể là token testnet dùng để thử nghiệm.",
+            "en": "Distributing tokens to eligible addresses; in the practical exercise, this may refer to testnet tokens used for testing."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Airdrop là phân phối token đến địa chỉ đủ điều kiện; cần phân biệt với faucet, vốn thường cấp token testnet để thử nghiệm.",
+            "en": "Correct. An airdrop distributes tokens to eligible addresses; distinguish it from a faucet, which commonly supplies testnet tokens for testing."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Một giao dịch dùng để đốt toàn bộ token.",
+            "en": "A transaction used to burn all tokens."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đốt token là burn, không phải airdrop.",
+            "en": "Incorrect. Burning tokens is a burn operation, not an airdrop."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Một cơ chế trả phí gas cho validator.",
+            "en": "A mechanism for paying gas fees to validators."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Airdrop là phân phối token; phí gas là khoản phí giao dịch của mạng.",
+            "en": "Incorrect. An airdrop distributes tokens; gas is a network transaction fee."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Một phương pháp khôi phục private key.",
+            "en": "A method for recovering a private key."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Airdrop không khôi phục hoặc tiết lộ khóa ví.",
+            "en": "Incorrect. An airdrop does not recover or reveal wallet keys."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "A",
+      "answer_explanation": {
+        "vi": "Phân phối token miễn phí cho địa chỉ đáp ứng điều kiện, ví dụ token testnet dùng thực hành.",
+        "en": "A free distribution of tokens to eligible addresses, for example testnet tokens used in a lab."
+      },
+      "source_status": "needs_lab_confirmation",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 26,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q27",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Rút coin từ CEX về ví tự giữ khóa nghĩa là gì?",
+        "en": "What does withdrawing coins from a CEX to a self-custody wallet mean?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Chuyển số dư nội bộ giữa hai tài khoản trên cùng sàn.",
+            "en": "Moving an internal balance between two accounts on the same exchange."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Chuyển nội bộ trong sàn không nhất thiết tạo giao dịch on-chain ra ví riêng.",
+            "en": "Incorrect. An internal exchange transfer does not necessarily create an on-chain transaction to a self-custody wallet."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "CEX gửi tài sản on-chain đến địa chỉ ví do người dùng kiểm soát khóa.",
+            "en": "The CEX sends assets on-chain to a wallet address whose keys are controlled by the user."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. CEX gửi tài sản on-chain đến địa chỉ ví do người dùng kiểm soát khóa.",
+            "en": "Correct. The CEX sends assets on-chain to a wallet address whose keys are controlled by the user."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Người dùng gửi private key cho sàn để đổi lấy coin.",
+            "en": "The user sends the private key to the exchange in exchange for coins."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Không được chia sẻ private key; việc rút coin chỉ cần địa chỉ nhận và thông tin mạng phù hợp.",
+            "en": "Incorrect. A private key must not be shared; a withdrawal requires the receiving address and correct network details."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Sàn đổi coin thành tiền pháp định rồi chuyển vào ngân hàng.",
+            "en": "The exchange converts the coin to fiat and transfers it to a bank."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây là thao tác bán/rút tiền pháp định, không phải rút coin về ví self-custody.",
+            "en": "Incorrect. That describes selling or withdrawing fiat, not withdrawing coins to a self-custody wallet."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "B",
+      "answer_explanation": {
+        "vi": "CEX gửi tài sản on-chain đến địa chỉ ví do người dùng kiểm soát khóa.",
+        "en": "The CEX sends assets on-chain to a wallet address whose keys are controlled by the user."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 27,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q28",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "P2P trong hoạt động mua crypto có nghĩa là gì?",
+        "en": "What does P2P mean in crypto purchases?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Private-to-Public – chuyển từ khóa riêng sang khóa công khai.",
+            "en": "Private-to-Public — converting a private key into a public key."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây không phải cách mở rộng của P2P trong giao dịch mua bán.",
+            "en": "Incorrect. This is not the meaning of P2P in trading."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Proof-to-Pay – bằng chứng thanh toán.",
+            "en": "Proof-to-Pay — proof of payment."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây không phải thuật ngữ được hỏi.",
+            "en": "Incorrect. This is not the term being asked about."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Protocol Payment – thanh toán theo giao thức.",
+            "en": "Protocol Payment — protocol-based payment."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. P2P không có nghĩa này trong hoạt động mua crypto.",
+            "en": "Incorrect. P2P does not mean this in cryptocurrency trading."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Peer-to-peer: mua bán trực tiếp giữa các cá nhân, thường qua cơ chế hỗ trợ của sàn.",
+            "en": "Peer-to-peer: a direct trade between individuals, usually facilitated by an exchange's platform or escrow mechanism."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Peer-to-peer: mua bán trực tiếp giữa các cá nhân, thường qua cơ chế hỗ trợ của sàn.",
+            "en": "Correct. Peer-to-peer: a direct trade between individuals, usually facilitated by an exchange's platform or escrow mechanism."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "D",
+      "answer_explanation": {
+        "vi": "Peer-to-peer: mua bán trực tiếp giữa các cá nhân, thường qua cơ chế hỗ trợ của sàn.",
+        "en": "Peer-to-peer: a direct trade between individuals, usually facilitated by an exchange's platform or escrow mechanism."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 28,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q29",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Vì sao cần kiểm tra đúng mạng khi rút coin từ CEX?",
+        "en": "Why must the correct network be checked when withdrawing coins from a CEX?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Vì mạng quyết định tên hiển thị của ứng dụng ví.",
+            "en": "Because the network determines the wallet application's display name."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Tên ứng dụng ví không phải lý do chính để chọn mạng rút.",
+            "en": "Incorrect. The wallet application's name is not the main reason for selecting a withdrawal network."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Vì chọn mạng đúng sẽ làm giao dịch không mất phí.",
+            "en": "Because choosing the correct network makes the transaction fee disappear."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Giao dịch on-chain thường vẫn có phí; chọn đúng mạng không loại bỏ gas.",
+            "en": "Incorrect. On-chain transactions generally still incur fees; selecting the correct network does not eliminate gas."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Để tài sản tới đúng blockchain và địa chỉ có thể truy cập; sai mạng có thể khó hoặc không thể khôi phục.",
+            "en": "To ensure the assets arrive on the intended blockchain and can be accessed. A network mismatch may make recovery difficult or impossible."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Để tài sản tới đúng blockchain và địa chỉ có thể truy cập; sai mạng có thể khó hoặc không thể khôi phục.",
+            "en": "Correct. To ensure the assets arrive on the intended blockchain and can be accessed. A network mismatch may make recovery difficult or impossible."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Vì mạng quyết định private key của người dùng.",
+            "en": "Because the network determines the user's private key."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Private key không thay đổi chỉ vì chọn một mạng khác trong ví tương thích.",
+            "en": "Incorrect. The private key does not change simply because a different network is selected in a compatible wallet."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "C",
+      "answer_explanation": {
+        "vi": "Để tài sản tới đúng blockchain và địa chỉ có thể truy cập; sai mạng có thể khó hoặc không thể khôi phục.",
+        "en": "To ensure the assets arrive on the intended blockchain and can be accessed. A network mismatch may make recovery difficult or impossible."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 29,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q30",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Khác biệt chính giữa tài khoản CEX và ví self-custody khi chuyển tài sản là gì?",
+        "en": "What is the main difference between a CEX account and a self-custody wallet when transferring assets?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "CEX xử lý yêu cầu rút bằng khóa của sàn; self-custody tự ký và chịu trách nhiệm về giao dịch.",
+            "en": "A CEX processes withdrawals using the exchange's keys; a self-custody user signs transactions and is responsible for them."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. CEX xử lý yêu cầu rút bằng khóa của sàn; self-custody tự ký và chịu trách nhiệm về giao dịch.",
+            "en": "Correct. A CEX processes withdrawals using the exchange's keys; a self-custody user signs transactions and is responsible for them."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "CEX luôn yêu cầu người dùng nhập seed phrase; self-custody thì không.",
+            "en": "A CEX always requires users to enter a seed phrase; self-custody does not."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Không nên cung cấp seed phrase cho CEX; self-custody chính là mô hình người dùng kiểm soát seed/private key.",
+            "en": "Incorrect. A seed phrase should not be given to a CEX; self-custody is the model in which the user controls the seed or private key."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Cả hai đều để validator giữ private key của người dùng.",
+            "en": "Both let validators hold the user's private key."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Validator không phải chủ thể lưu ký khóa của người dùng trong hai mô hình này.",
+            "en": "Incorrect. Validators are not the custodians of users' private keys in either model."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "CEX luôn chuyển tài sản on-chain ngay cả khi chuyển giữa hai tài khoản cùng sàn.",
+            "en": "A CEX always transfers assets on-chain even when moving funds between two accounts on the same exchange."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Chuyển nội bộ cùng sàn có thể chỉ cập nhật sổ cái nội bộ, không tạo giao dịch on-chain.",
+            "en": "Incorrect. An internal transfer on the same exchange may only update its internal ledger without creating an on-chain transaction."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "A",
+      "answer_explanation": {
+        "vi": "CEX xử lý yêu cầu rút bằng khóa của sàn; self-custody tự ký và chịu trách nhiệm về giao dịch.",
+        "en": "A CEX processes withdrawals using the exchange's keys; a self-custody user signs transactions and is responsible for them."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 30,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q31",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "DEX cho phép người dùng thực hiện giao dịch như thế nào?",
+        "en": "How does a DEX allow users to trade?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Người dùng phải gửi toàn bộ tài sản vào tài khoản ngân hàng của sàn.",
+            "en": "Users must deposit all assets into the exchange's bank account."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây không phải cách giao dịch đặc trưng của DEX.",
+            "en": "Incorrect. This is not the characteristic trading model of a DEX."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Sàn giữ private key của tất cả người dùng và tự quyết định lệnh.",
+            "en": "The exchange holds every user's private key and decides how orders execute."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đây gần với mô hình lưu ký tập trung hơn là DEX non-custodial.",
+            "en": "Incorrect. This is closer to a centralized custodial model than a non-custodial DEX."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Người dùng gửi tài sản cho nhân viên sàn để đổi thủ công.",
+            "en": "Users send assets to exchange employees for manual conversion."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. DEX thường dùng smart contract để thực hiện logic giao dịch tự động.",
+            "en": "Incorrect. DEXs generally use smart contracts to execute trading logic."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Swap token trực tiếp qua smart contract, không cần gửi tài sản cho sàn tập trung giữ hộ.",
+            "en": "Users swap tokens directly through smart contracts without depositing assets with a centralized exchange for custody."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Swap token trực tiếp qua smart contract, không cần gửi tài sản cho sàn tập trung giữ hộ.",
+            "en": "Correct. Users swap tokens directly through smart contracts without depositing assets with a centralized exchange for custody."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "D",
+      "answer_explanation": {
+        "vi": "Swap token trực tiếp qua smart contract, không cần gửi tài sản cho sàn tập trung giữ hộ.",
+        "en": "Users swap tokens directly through smart contracts without depositing assets with a centralized exchange for custody."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 31,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q32",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Token approval trong DEX có ý nghĩa gì?",
+        "en": "What does token approval mean on a DEX?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Cho phép DEX thay đổi private key của người dùng.",
+            "en": "It allows the DEX to change the user's private key."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Approval không trao quyền truy cập hoặc thay đổi private key.",
+            "en": "Incorrect. Approval does not grant access to or change the private key."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Cho spender (ví dụ router DEX) quyền dùng transferFrom tối đa mức allowance được cấp.",
+            "en": "It grants a spender (for example, a DEX router) permission to use transferFrom up to the approved allowance."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Cho spender (ví dụ router DEX) quyền dùng transferFrom tối đa mức allowance được cấp.",
+            "en": "Correct. It grants a spender (for example, a DEX router) permission to use transferFrom up to the approved allowance."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Tự động chuyển toàn bộ token sang ví của DEX.",
+            "en": "It automatically transfers all tokens to the DEX wallet."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Approval tự nó không nhất thiết chuyển token; nó cấp quyền chi tiêu trong giới hạn đã đặt.",
+            "en": "Incorrect. Approval does not itself necessarily transfer tokens; it grants spending permission within the specified limit."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Cho phép người dùng hủy giao dịch đã xác nhận.",
+            "en": "It allows the user to cancel a confirmed transaction."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Approval không phải cơ chế hoàn tác giao dịch.",
+            "en": "Incorrect. Approval is not a transaction-reversal mechanism."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "B",
+      "answer_explanation": {
+        "vi": "Cho spender (ví dụ router DEX) quyền dùng transferFrom tối đa mức allowance được cấp.",
+        "en": "It grants a spender (for example, a DEX router) permission to use transferFrom up to the approved allowance."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 32,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q33",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Nêu biện pháp an toàn khi cấp approval trên DEX.",
+        "en": "Name a safety measure when granting approval on a DEX."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Kiểm tra spender, giới hạn allowance vừa đủ, thu hồi quyền không dùng.",
+            "en": "Verify the spender, set the allowance only as high as needed, and revoke permissions that are no longer used."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Kiểm tra spender, giới hạn allowance vừa đủ, thu hồi quyền không dùng.",
+            "en": "Correct. Verify the spender, set the allowance only as high as needed, and revoke permissions that are no longer used."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Luôn cấp unlimited approval cho mọi DEX để tránh thao tác nhiều lần.",
+            "en": "Always grant unlimited approval to every DEX to avoid repeated actions."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Unlimited approval tiện lợi nhưng có thể cho spender rút toàn bộ số dư token liên quan nếu bị xâm nhập.",
+            "en": "Incorrect. Unlimited approval is convenient but may let a compromised spender drain the relevant token balance."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Cấp approval cho mọi địa chỉ được website đề xuất mà không kiểm tra.",
+            "en": "Approve every address suggested by a website without checking it."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Cần xác minh địa chỉ spender và nguồn website trước khi ký.",
+            "en": "Incorrect. The spender address and website source must be verified before signing."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Chia sẻ seed phrase để DEX tự cấp quyền.",
+            "en": "Share the seed phrase so the DEX can grant permission automatically."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. DEX không cần seed phrase; không bao giờ chia sẻ seed phrase.",
+            "en": "Incorrect. A DEX does not need the seed phrase; never share it."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "A",
+      "answer_explanation": {
+        "vi": "Kiểm tra spender, giới hạn allowance vừa đủ, thu hồi quyền không dùng.",
+        "en": "Verify the spender, set the allowance only as high as needed, and revoke permissions that are no longer used."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 33,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q34",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Nên làm gì khi ví nhận token lạ kèm đường dẫn nhận thưởng?",
+        "en": "What should you do if your wallet receives an unknown token together with a reward-claim link?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Mở đường dẫn và kết nối ví để kiểm tra phần thưởng.",
+            "en": "Open the link and connect the wallet to check the reward."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Link có thể dẫn đến trang phishing yêu cầu ký giao dịch nguy hiểm hoặc tiết lộ thông tin.",
+            "en": "Incorrect. The link may lead to a phishing site that requests a dangerous signature or sensitive information."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Nhập seed phrase để xác minh quyền sở hữu token.",
+            "en": "Enter the seed phrase to verify ownership of the token."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Seed phrase không bao giờ cần thiết để nhận diện token; nhập nó có thể làm mất toàn bộ tài sản.",
+            "en": "Incorrect. A seed phrase is never needed merely to identify a token; entering it can expose all assets."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Không bấm link hoặc tương tác; bỏ qua/ẩn token, không ký giao dịch hay nhập seed.",
+            "en": "Do not click the link or interact with the token. Ignore or hide it, and do not sign transactions or enter your seed phrase."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Không bấm link hoặc tương tác; bỏ qua/ẩn token, không ký giao dịch hay nhập seed.",
+            "en": "Correct. Do not click the link or interact with the token. Ignore or hide it, and do not sign transactions or enter your seed phrase."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Chuyển token lạ sang mọi ví khác để kiểm tra.",
+            "en": "Transfer the unfamiliar token to other wallets for testing."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Tương tác với token hoặc giao dịch liên quan có thể tạo thêm rủi ro; không cần thử chuyển token lạ.",
+            "en": "Incorrect. Interacting with the token or related transactions can create additional risk; there is no need to test-transfer an unknown token."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "C",
+      "answer_explanation": {
+        "vi": "Không bấm link hoặc tương tác; bỏ qua/ẩn token, không ký giao dịch hay nhập seed.",
+        "en": "Do not click the link or interact with the token. Ignore or hide it, and do not sign transactions or enter your seed phrase."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 34,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q35",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Vì sao approval cũ vẫn là một rủi ro sau khi swap?",
+        "en": "Why can an old approval remain a risk after a swap?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Vì approval cũ làm private key tự động hết hạn.",
+            "en": "Because an old approval automatically expires the private key."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Approval không thay đổi thời hạn hoặc giá trị của private key.",
+            "en": "Incorrect. An approval does not change the validity or expiration of a private key."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Allowance có thể còn hiệu lực, cho spender tiếp tục rút token trong phạm vi quyền còn lại.",
+            "en": "The allowance may remain active, allowing the spender to continue transferring tokens within the remaining limit."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Allowance có thể còn hiệu lực, cho spender tiếp tục rút token trong phạm vi quyền còn lại.",
+            "en": "Correct. The allowance may remain active, allowing the spender to continue transferring tokens within the remaining limit."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Vì token đã swap sẽ tự động quay về ví sàn.",
+            "en": "Because swapped tokens automatically return to an exchange wallet."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Approval không làm token tự chuyển về sàn.",
+            "en": "Incorrect. Approval does not automatically move tokens back to an exchange."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Vì blockchain tự động nhân đôi allowance sau mỗi giao dịch.",
+            "en": "Because the blockchain automatically doubles the allowance after each transaction."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Allowance không tự nhân đôi; nó được quản lý theo logic của token contract.",
+            "en": "Incorrect. Allowances are not automatically doubled; they are managed by the token contract's logic."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "B",
+      "answer_explanation": {
+        "vi": "Allowance có thể còn hiệu lực, cho spender tiếp tục rút token trong phạm vi quyền còn lại.",
+        "en": "The allowance may remain active, allowing the spender to continue transferring tokens within the remaining limit."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 35,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q36",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Trước khi xác nhận gửi coin, cần kiểm tra thông tin nào?",
+        "en": "What information should be checked before confirming a coin transfer?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Chỉ cần kiểm tra tên hiển thị của người nhận.",
+            "en": "Only the recipient's display name needs to be checked."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Tên hiển thị có thể không đủ để xác định địa chỉ và mạng chính xác.",
+            "en": "Incorrect. A display name may not be sufficient to identify the correct address and network."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Chỉ cần kiểm tra số lượng coin.",
+            "en": "Only the coin amount needs to be checked."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Đúng số lượng nhưng sai địa chỉ hoặc mạng vẫn có thể làm mất tài sản.",
+            "en": "Incorrect. Even with the correct amount, a wrong address or network can result in loss."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Chỉ cần kiểm tra phí gas.",
+            "en": "Only the gas fee needs to be checked."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Phí gas là một phần cần xem, nhưng không thay thế việc kiểm tra địa chỉ, mạng và tài sản.",
+            "en": "Incorrect. Gas is one item to review, but it does not replace checking the address, network, and asset."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Địa chỉ người nhận, mạng, tài sản, số lượng và phí gas; kiểm tra toàn bộ địa chỉ.",
+            "en": "Recipient address, network, asset, amount and gas fee. Check the entire address."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Địa chỉ người nhận, mạng, tài sản, số lượng và phí gas; kiểm tra toàn bộ địa chỉ.",
+            "en": "Correct. Recipient address, network, asset, amount and gas fee. Check the entire address."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "D",
+      "answer_explanation": {
+        "vi": "Địa chỉ người nhận, mạng, tài sản, số lượng và phí gas; kiểm tra toàn bộ địa chỉ.",
+        "en": "Recipient address, network, asset, amount and gas fee. Check the entire address."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 36,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q37",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Vì sao nên gửi thử một lượng nhỏ trước giao dịch lớn?",
+        "en": "Why is it useful to send a small test amount before a large transfer?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Để blockchain ưu tiên giao dịch lớn sau đó.",
+            "en": "To make the blockchain prioritize the larger transaction afterward."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Giao dịch thử không tự tạo ưu tiên cho giao dịch tiếp theo.",
+            "en": "Incorrect. A test transaction does not automatically prioritize the next transaction."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Để tránh hoàn toàn mọi loại phí giao dịch.",
+            "en": "To avoid all transaction fees."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Giao dịch thử vẫn có thể phát sinh phí.",
+            "en": "Incorrect. A test transaction may still incur fees."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Giảm thiệt hại nếu địa chỉ/mạng sai và kiểm tra người nhận thực sự nhận được tài sản.",
+            "en": "It limits potential loss if the address or network is wrong and confirms that the recipient can receive the asset."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Giảm thiệt hại nếu địa chỉ/mạng sai và kiểm tra người nhận thực sự nhận được tài sản.",
+            "en": "Correct. It limits potential loss if the address or network is wrong and confirms that the recipient can receive the asset."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Để giao dịch lớn có thể được hoàn tác nếu gửi nhầm.",
+            "en": "To make the large transfer reversible if it is sent incorrectly."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Giao dịch thử không tạo cơ chế hoàn tác cho giao dịch sau.",
+            "en": "Incorrect. A test transfer does not create a reversal mechanism for later transactions."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "C",
+      "answer_explanation": {
+        "vi": "Giảm thiệt hại nếu địa chỉ/mạng sai và kiểm tra người nhận thực sự nhận được tài sản.",
+        "en": "It limits potential loss if the address or network is wrong and confirms that the recipient can receive the asset."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 37,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q38",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Thông tin nào có thể chia sẻ để người khác gửi coin cho mình?",
+        "en": "What information can be shared so that someone can send coins to you?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Địa chỉ ví công khai (kèm đúng mạng); không chia sẻ private key hay seed phrase.",
+            "en": "Your public wallet address (with the correct network). Never share your private key or seed phrase."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Địa chỉ ví công khai (kèm đúng mạng); không chia sẻ private key hay seed phrase.",
+            "en": "Correct. Your public wallet address (with the correct network). Never share your private key or seed phrase."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Private key.",
+            "en": "The private key."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Private key cho phép ký giao dịch và kiểm soát tài sản; không được chia sẻ.",
+            "en": "Incorrect. The private key allows transactions to be signed and assets to be controlled; it must not be shared."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Seed phrase 12 từ.",
+            "en": "The 12-word seed phrase."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Seed phrase có thể khôi phục ví; chia sẻ nó đồng nghĩa trao quyền kiểm soát tài sản.",
+            "en": "Incorrect. The seed phrase can restore the wallet; sharing it gives away control of the assets."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Mật khẩu đăng nhập ví cùng mã OTP.",
+            "en": "The wallet login password and one-time password."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Thông tin đăng nhập/OTP không cần thiết để người khác gửi coin và không nên chia sẻ.",
+            "en": "Incorrect. Login credentials and OTPs are not needed for someone to send coins and should not be shared."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "A",
+      "answer_explanation": {
+        "vi": "Địa chỉ ví công khai (kèm đúng mạng); không chia sẻ private key hay seed phrase.",
+        "en": "Your public wallet address (with the correct network). Never share your private key or seed phrase."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 38,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q39",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Giao dịch đã xác nhận trên blockchain có thể hoàn tác như chuyển khoản ngân hàng thông thường không?",
+        "en": "Can a confirmed blockchain transaction be reversed like an ordinary bank transfer?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Có. Người gửi có thể gọi ngân hàng để hủy giao dịch on-chain.",
+            "en": "Yes. The sender can call a bank to cancel the on-chain transaction."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Giao dịch blockchain không được xử lý như lệnh chuyển khoản ngân hàng qua hệ thống ngân hàng.",
+            "en": "Incorrect. Blockchain transactions are not processed like bank transfers through a banking system."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Có. Mọi ví đều có nút hoàn tác giao dịch đã xác nhận.",
+            "en": "Yes. Every wallet has an undo button for confirmed transactions."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Ví không có cơ chế chung để xóa hoặc hoàn tác giao dịch đã được xác nhận.",
+            "en": "Incorrect. Wallets do not have a general mechanism to delete or reverse confirmed transactions."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Không thể có bất kỳ thay đổi nào đối với lịch sử block trong mọi trường hợp.",
+            "en": "The block history can never change under any circumstances."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Một số mạng có thể xảy ra chain reorganization trước khi đạt finality; tuy nhiên đây không phải nút hoàn tác dành cho người gửi.",
+            "en": "Incorrect. Some networks may experience a chain reorganization before finality; however, this is not a sender-controlled undo function."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Thông thường không; khi đã xác nhận không có cơ chế tự hủy như yêu cầu ngân hàng đảo giao dịch. Reorg vẫn có thể xảy ra trước finality.",
+            "en": "Generally no. Once confirmed, there is no ordinary cancellation mechanism like asking a bank to reverse a transfer. A chain reorganization may still occur before finality."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Thông thường không; khi đã xác nhận không có cơ chế tự hủy như yêu cầu ngân hàng đảo giao dịch. Reorg vẫn có thể xảy ra trước finality.",
+            "en": "Correct. Generally no. Once confirmed, there is no ordinary cancellation mechanism like asking a bank to reverse a transfer. A chain reorganization may still occur before finality."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "D",
+      "answer_explanation": {
+        "vi": "Thông thường không; khi đã xác nhận không có cơ chế tự hủy như yêu cầu ngân hàng đảo giao dịch. Reorg vẫn có thể xảy ra trước finality.",
+        "en": "Generally no. Once confirmed, there is no ordinary cancellation mechanism like asking a bank to reverse a transfer. A chain reorganization may still occur before finality."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 39,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    },
+    {
+      "id": "S01-Q40",
+      "session": 1,
+      "session_title": {
+        "vi": "Ví blockchain, quản lý khóa, CEX và DEX",
+        "en": "Blockchain wallets, key management, CEX and DEX"
+      },
+      "type": "mcq",
+      "question": {
+        "vi": "Nếu website yêu cầu 12 từ seed để xác minh airdrop, phải xử lý thế nào?",
+        "en": "What should you do if a website asks for your 12-word seed phrase to verify an airdrop?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "vi": "Nhập seed phrase nếu website có giao diện chuyên nghiệp.",
+            "en": "Enter the seed phrase if the website looks professional."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Giao diện đẹp không chứng minh tính hợp pháp; seed phrase không cần để xác minh airdrop.",
+            "en": "Incorrect. A professional-looking interface does not prove legitimacy; a seed phrase is not needed to verify an airdrop."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "B",
+          "text": {
+            "vi": "Không nhập seed, thoát website và xác minh nguồn chính thức; đây là dấu hiệu lừa đảo.",
+            "en": "Do not enter the seed phrase. Leave the website and verify the offer through official sources; this is a phishing warning sign."
+          },
+          "is_correct": true,
+          "analysis": {
+            "vi": "Đúng. Không nhập seed, thoát website và xác minh nguồn chính thức; đây là dấu hiệu lừa đảo.",
+            "en": "Correct. Do not enter the seed phrase. Leave the website and verify the offer through official sources; this is a phishing warning sign."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "C",
+          "text": {
+            "vi": "Gửi một nửa số từ trước để kiểm tra.",
+            "en": "Send half of the words first as a test."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Một phần seed phrase vẫn có thể hỗ trợ kẻ tấn công; không được cung cấp bất kỳ phần nào.",
+            "en": "Incorrect. Part of a seed phrase may still help an attacker; do not provide any portion."
+          },
+          "origin_question_id": null
+        },
+        {
+          "id": "D",
+          "text": {
+            "vi": "Ký một thông điệp bất kỳ mà website yêu cầu rồi mới quyết định.",
+            "en": "Sign any message the website requests and decide afterward."
+          },
+          "is_correct": false,
+          "analysis": {
+            "vi": "Sai. Chữ ký có thể cấp quyền hoặc xác nhận hành động nguy hiểm; chỉ ký khi hiểu rõ nội dung và nguồn yêu cầu.",
+            "en": "Incorrect. A signature may grant permissions or authorize a dangerous action; sign only when you understand the message and its source."
+          },
+          "origin_question_id": null
+        }
+      ],
+      "correct_option": "B",
+      "answer_explanation": {
+        "vi": "Không nhập seed, thoát website và xác minh nguồn chính thức; đây là dấu hiệu lừa đảo.",
+        "en": "Do not enter the seed phrase. Leave the website and verify the offer through official sources; this is a phishing warning sign."
+      },
+      "source_status": "reference_answer_not_official",
+      "source": {
+        "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
+        "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
+        "english_reference": "Blockchain_618_Questions_English.md"
+      },
+      "review_note": {
+        "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
+        "en": "The A–D options were authored for this study version; the correct answer is taken from the reference answer guide."
+      },
+      "number": 40,
+      "editorial_status": "manual_draft",
+      "answer_key_is_official": false
+    }
+  ]
+}

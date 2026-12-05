@@ -1,0 +1,41 @@
+{
+  "version": "1.1.0",
+  "mcq": {
+    "path": "mcq/questions.json",
+    "count": 556,
+    "session_counts": {
+      "1": 40,
+      "3": 50,
+      "4": 50,
+      "5": 45,
+      "6": 50,
+      "7": 50,
+      "8": 50,
+      "9": 50,
+      "10": 60,
+      "11": 60,
+      "12": 51
+    },
+    "lab_confirmation_count": 17,
+    "unreviewed_generated_distractors_count": 516
+  },
+  "written": {
+    "path": "written/questions.json",
+    "count": 62,
+    "category_counts": {
+      "theory": 25,
+      "application": 25,
+      "smart_contract_design": 12
+    },
+    "design_points": 1.5
+  },
+  "config": "config/exam_config.json",
+  "localization": "config/ui_strings.json",
+  "notes": [
+    "No Session 2 or Session 12 Q46 in the source.",
+    "Written prompts preserve original Vietnamese scenario and requirements, with English translations from previous guide.",
+    "Written model answers are references, not instructor-issued keys.",
+    "MCQ structural checks do not prove all distractors are wrong.",
+    "One English answer parsing boundary was repaired (S12-Q52)."
+  ]
+}
