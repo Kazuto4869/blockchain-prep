@@ -117,7 +117,7 @@ function Workspace({ bank }: { bank: Banks }) {
   function reset() {
     if (!window.confirm(t('resetConfirm'))) return
     store.reset()
-    navigate('/about')
+    setMenu(false)
   }
   return <>
     <a className="skip" href="#main" onClick={event => { event.preventDefault(); document.getElementById('main')?.focus() }}>{t('skip')}</a>
@@ -131,6 +131,8 @@ function Workspace({ bank }: { bank: Banks }) {
       <nav id="site-nav" aria-label={t('menu')} data-open={menu}>
         <NavLink to="/" end onClick={() => setMenu(false)}>{t('home')}</NavLink>
         {studyLinks.map(([path, label]) => <NavLink to={path} key={path} onClick={() => setMenu(false)}>{t(label)}</NavLink>)}
+        {/* Clears all study progress on this device (asks for confirmation first). */}
+        <button type="button" className="nav-reset" onClick={reset}>{t('reset')}</button>
       </nav>
       <label className="language"><span className="sr-only">{t('language')}</span>
         <select value={lang} onChange={e => store.save('settings', { language: e.target.value === 'en' ? 'en' : 'vi' })}>

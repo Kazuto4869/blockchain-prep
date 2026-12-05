@@ -265,11 +265,30 @@ describe('study and exam routes', () => {
     vi.spyOn(window, 'confirm').mockReturnValue(true)
     open('/')
     const alert = await screen.findByRole('alert')
-    fireEvent.click(within(alert).getByRole('button', { name: 'Đặt lại dữ liệu học tập' }))
-    await screen.findByRole('heading', { name: 'Về ngân hàng câu hỏi' })
-    expect(screen.queryByRole('alert')).toBeNull()
+    fireEvent.click(within(alert).getByRole('button', { name: 'Reset all questions' }))
+    await waitFor(() => expect(screen.queryByRole('alert')).toBeNull())
     expect(localStorage.getItem(storageKey('settings'))).toBeNull()
     expect(localStorage.getItem(storageKey('exam-attempt'))).toBeNull()
   })
 })
 
+
+describe('reset all questions', () => {
+  it('lives in the top navigation and clears study progress after confirmation', async () => {
+    localStorage.setItem(storageKey('bookmarks'), JSON.stringify([bank.mcq.questions[0].id]))
+    localStorage.setItem(storageKey('wrong-questions'), JSON.stringify([bank.mcq.questions[1].id]))
+    open('/')
+    const nav = await screen.findByRole('navigation')
+    const button = within(nav).getByRole('button', { name: 'Reset all questions' })
+
+    const confirm = vi.spyOn(window, 'confirm').mockReturnValueOnce(false)
+    fireEvent.click(button)
+    expect(confirm).toHaveBeenCalledTimes(1)
+    expect(localStorage.getItem(storageKey('bookmarks'))).not.toBeNull()
+
+    confirm.mockReturnValueOnce(true)
+    fireEvent.click(button)
+    expect(localStorage.getItem(storageKey('bookmarks'))).toBeNull()
+    expect(localStorage.getItem(storageKey('wrong-questions'))).toBeNull()
+  })
+})

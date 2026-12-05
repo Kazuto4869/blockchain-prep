@@ -108,6 +108,10 @@ nav { display: flex; align-items: center; gap: 2px; margin-left: auto; }
 nav a { color: var(--body); font-size: .875rem; font-weight: 500; padding: 8px 14px; border-radius: var(--r-md); min-height: 40px; display: flex; align-items: center; }
 nav a:hover { color: var(--ink); text-decoration-color: transparent; background: var(--surface-soft); }
 nav a.active { background: var(--surface-card); color: var(--ink); }
+/* Reset all questions: last item in the top nav, outlined in the error colour so it reads as destructive */
+.nav-reset { margin-left: 8px; min-height: 40px; padding: 8px 14px; border-color: var(--error); background: transparent; color: var(--error); font-size: .875rem; }
+.nav-reset:hover:not(:disabled) { background: var(--error-tint); border-color: var(--error); color: var(--error); }
+.nav-reset:focus-visible { outline-color: var(--error); }
 .language { flex: 0 0 auto; }
 .language select { margin: 0 !important; font-size: .875rem; font-weight: 500; }
 .menu-button, .mobile-submit { display: none; }
@@ -299,20 +303,22 @@ dialog::backdrop { background: rgb(24 23 21 / 60%); }
   .board, .exam-nav { position: static; }
   .board-scroll { max-height: 50dvh; }
   .reading, .narrow { max-width: none; }
+  /* header: below 1024px the links + Reset button no longer fit one row, so use the Menu button */
+  .top-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; padding-block: 10px; }
+  .menu-button { display: block; }
+  .language { grid-column: 3; grid-row: 1; }
+  nav { grid-column: 1 / -1; margin: 0; display: none; }
+  nav[data-open=true] { display: grid; }
+  nav a { min-height: 44px; }
+  .nav-reset { margin: 8px 0 4px; min-height: 44px; width: 100%; }
 }
 /* phone */
 @media (max-width: 767px) {
   .container, .top-inner { width: calc(100% - 32px); }
   main.container { padding-block: 24px 64px; }
   button, .button, select, input:not([type=checkbox]) { min-height: 44px; }
-  .top-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; padding-block: 10px; }
   .wordmark { font-size: 1.35rem; }
   .wordmark svg { width: 20px; }
-  .menu-button { display: block; }
-  .language { grid-column: 3; grid-row: 1; }
-  nav { grid-column: 1 / -1; margin: 0; display: none; }
-  nav[data-open=true] { display: grid; }
-  nav a { min-height: 44px; }
   footer .container { flex-direction: column; align-items: flex-start; }
   .split { grid-template-columns: minmax(0, 1fr); }
   .filters .sidebar-body { display: grid; }
