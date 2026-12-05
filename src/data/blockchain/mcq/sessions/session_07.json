@@ -85,14 +85,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Cung cấp interface chuẩn gồm hàm và event chung để ví/DEX tương tác mà không cần viết riêng cho từng token.",
-        "en": "They define common interfaces, functions and events so wallets and DEXs can interact without custom code for every token."
+        "vi": "Cung cấp interface chuẩn gồm hàm và event chung để ví/DEX tương tác mà không cần viết riêng cho từng token.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "They define common interfaces, functions and events so wallets and DEXs can interact without custom code for every token.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -170,14 +174,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "1 token.",
-        "en": "1 token."
+        "vi": "1 token.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "1 token.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -255,14 +263,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Spender có thể lấy toàn bộ token được phép (kể cả token nhận thêm) nếu bị xâm phạm hoặc độc hại.",
-        "en": "The spender may take all tokens within the allowance, including tokens received later, if it is compromised or malicious."
+        "vi": "Spender có thể lấy toàn bộ token được phép (kể cả token nhận thêm) nếu bị xâm phạm hoặc độc hại.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "The spender may take all tokens within the allowance, including tokens received later, if it is compromised or malicious.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -340,14 +352,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Đặt giới hạn tổng cung tối đa khi mint.",
-        "en": "It sets a maximum total supply for minting."
+        "vi": "Đặt giới hạn tổng cung tối đa khi mint.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "It sets a maximum total supply for minting.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -425,14 +441,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Chủ token ký thông điệp EIP-712 ngoài chuỗi; permit xác minh chữ ký rồi cập nhật allowance on-chain.",
-        "en": "The token owner signs an EIP-712 message off-chain. The permit function verifies the signature and updates the on-chain allowance."
+        "vi": "Chủ token ký thông điệp EIP-712 ngoài chuỗi; permit xác minh chữ ký rồi cập nhật allowance on-chain.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "The token owner signs an EIP-712 message off-chain. The permit function verifies the signature and updates the on-chain allowance.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -510,14 +530,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Mỗi tokenId đại diện cho NFT riêng biệt, có quyền sở hữu độc lập.",
-        "en": "Each tokenId represents a distinct NFT with independent ownership."
+        "vi": "Mỗi tokenId đại diện cho NFT riêng biệt, có quyền sở hữu độc lập.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "Each tokenId represents a distinct NFT with independent ownership.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -595,14 +619,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "URI trỏ đến metadata của NFT, thường là JSON mô tả tên, ảnh, thuộc tính; có thể là data URI.",
-        "en": "A URI pointing to the NFT metadata, usually JSON describing its name, image and attributes; it may also be a data URI."
+        "vi": "URI trỏ đến metadata của NFT, thường là JSON mô tả tên, ảnh, thuộc tính; có thể là data URI.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "A URI pointing to the NFT metadata, usually JSON describing its name, image and attributes; it may also be a data URI.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -680,14 +708,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Quản lý nhiều token ID (fungible, NFT, bán đồng nhất) trong một contract; hỗ trợ batch transfer.",
-        "en": "One contract can manage multiple token IDs (fungible, NFT and semi-fungible assets) and supports batch transfers."
+        "vi": "Quản lý nhiều token ID (fungible, NFT, bán đồng nhất) trong một contract; hỗ trợ batch transfer.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "One contract can manage multiple token IDs (fungible, NFT and semi-fungible assets) and supports batch transfers.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -765,14 +797,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Trong proxy contract.",
-        "en": "In the proxy contract."
+        "vi": "Trong proxy contract.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "In the proxy contract.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -850,14 +886,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Tokenized Vault (tài sản cơ sở asset và share đại diện phần sở hữu).",
-        "en": "Tokenized Vaults, with underlying assets and shares representing ownership interests."
+        "vi": "Tokenized Vault (tài sản cơ sở asset và share đại diện phần sở hữu).\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "Tokenized Vaults, with underlying assets and shares representing ownership interests.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -935,14 +975,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "totalSupply() (tổng cung tồn tại, không nhất thiết bằng circulating supply thị trường).",
-        "en": "totalSupply() (the total existing supply, which is not necessarily the market's circulating supply)."
+        "vi": "totalSupply() (tổng cung tồn tại, không nhất thiết bằng circulating supply thị trường).\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "totalSupply() (the total existing supply, which is not necessarily the market's circulating supply).\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1020,14 +1064,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "2,5 token.",
-        "en": "2.5 tokens."
+        "vi": "2,5 token.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "2.5 tokens.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1105,14 +1153,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Approve đúng số lượng cần, đúng spender; kiểm tra và thu hồi allowance không dùng.",
-        "en": "Approve only the required amount and the correct spender; check and revoke unused allowances."
+        "vi": "Approve đúng số lượng cần, đúng spender; kiểm tra và thu hồi allowance không dùng.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "Approve only the required amount and the correct spender; check and revoke unused allowances.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1190,14 +1242,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Cho phép burn token của chính mình hoặc burnFrom theo allowance, giảm tổng cung.",
-        "en": "It allows users to burn their own tokens or use burnFrom under an allowance, reducing total supply."
+        "vi": "Cho phép burn token của chính mình hoặc burnFrom theo allowance, giảm tổng cung.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "It allows users to burn their own tokens or use burnFrom under an allowance, reducing total supply.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1275,14 +1331,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Bất kỳ relayer hoặc bên được phép gửi chữ ký permit on-chain đều có thể trả gas.",
-        "en": "Any relayer or permitted party submitting the permit signature on-chain can pay the gas."
+        "vi": "Bất kỳ relayer hoặc bên được phép gửi chữ ký permit on-chain đều có thể trả gas.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "Any relayer or permitted party submitting the permit signature on-chain can pay the gas.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1360,14 +1420,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Địa chỉ chủ sở hữu tokenId (revert nếu NFT không tồn tại theo triển khai chuẩn).",
-        "en": "The address that owns the specified token ID (it reverts if the NFT does not exist under a standard implementation)."
+        "vi": "Địa chỉ chủ sở hữu tokenId (revert nếu NFT không tồn tại theo triển khai chuẩn).\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "The address that owns the specified token ID (it reverts if the NFT does not exist under a standard implementation).\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1445,14 +1509,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Metadata có thể giải mã trực tiếp từ dữ liệu contract, không phụ thuộc máy chủ/gateway bên ngoài.",
-        "en": "The metadata can be decoded directly from contract data and does not depend on an external server or gateway."
+        "vi": "Metadata có thể giải mã trực tiếp từ dữ liệu contract, không phụ thuộc máy chủ/gateway bên ngoài.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "The metadata can be decoded directly from contract data and does not depend on an external server or gateway.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1530,14 +1598,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "safeBatchTransferFrom(from,to,ids,amounts,data).",
-        "en": "safeBatchTransferFrom(from,to,ids,amounts,data)."
+        "vi": "safeBatchTransferFrom(from,to,ids,amounts,data).\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "safeBatchTransferFrom(from,to,ids,amounts,data).\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1615,14 +1687,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Storage của proxy (caller thực hiện delegatecall), không phải của implementation.",
-        "en": "The proxy's storage (the contract performing the delegatecall), not the implementation's storage."
+        "vi": "Storage của proxy (caller thực hiện delegatecall), không phải của implementation.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "The proxy's storage (the contract performing the delegatecall), not the implementation's storage.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1700,14 +1776,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "deposit, mint, withdraw, redeem.",
-        "en": "deposit, mint, withdraw and redeem."
+        "vi": "deposit, mint, withdraw, redeem.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "deposit, mint, withdraw and redeem.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1785,14 +1865,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Số dư token của địa chỉ theo đơn vị cơ sở.",
-        "en": "The token balance of the address in base units."
+        "vi": "Số dư token của địa chỉ theo đơn vị cơ sở.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "The token balance of the address in base units.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1870,14 +1954,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "transfer(to,amount).",
-        "en": "transfer(to,amount)."
+        "vi": "transfer(to,amount).\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "transfer(to,amount).\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1955,14 +2043,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Khi owner đổi allowance từ giá trị khác 0 sang giá trị khác 0, spender có thể tiêu allowance cũ trước giao dịch cập nhật rồi dùng tiếp allowance mới.",
-        "en": "When an owner changes a non-zero allowance to another non-zero value. The spender may use the old allowance before the update transaction is confirmed and then use the new allowance."
+        "vi": "Khi owner đổi allowance từ giá trị khác 0 sang giá trị khác 0, spender có thể tiêu allowance cũ trước giao dịch cập nhật rồi dùng tiếp allowance mới.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "When an owner changes a non-zero allowance to another non-zero value. The spender may use the old allowance before the update transaction is confirmed and then use the new allowance.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2040,14 +2132,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Dừng hoạt động chuyển token (bao gồm mint/burn tùy triển khai) khi sự cố xảy ra.",
-        "en": "Pausing token transfers (and mint/burn operations, depending on the implementation) during an incident."
+        "vi": "Dừng hoạt động chuyển token (bao gồm mint/burn tùy triển khai) khi sự cố xảy ra.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "Pausing token transfers (and mint/burn operations, depending on the implementation) during an incident.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2125,14 +2221,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Mỗi permit dùng một nonce; nonce tăng sau khi thành công để chống replay.",
-        "en": "Each permit uses a nonce; the nonce increases after success to prevent replay."
+        "vi": "Mỗi permit dùng một nonce; nonce tăng sau khi thành công để chống replay.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "Each permit uses a nonce; the nonce increases after success to prevent replay.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2210,14 +2310,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Số NFT mà owner sở hữu, không phải giá trị tokenId.",
-        "en": "The number of NFTs owned by the address, not the value of a token ID."
+        "vi": "Số NFT mà owner sở hữu, không phải giá trị tokenId.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "The number of NFTs owned by the address, not the value of a token ID.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2295,14 +2399,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Dữ liệu có thể không còn node lưu/cung cấp; CID tồn tại nhưng nội dung không truy cập được.",
-        "en": "No node may continue storing or serving the data. The CID remains an identifier, but the content may become inaccessible."
+        "vi": "Dữ liệu có thể không còn node lưu/cung cấp; CID tồn tại nhưng nội dung không truy cập được.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "No node may continue storing or serving the data. The CID remains an identifier, but the content may become inaccessible.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2380,14 +2488,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "ERC-20.",
-        "en": "ERC-20."
+        "vi": "ERC-20.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "ERC-20.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2465,14 +2577,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Đổi địa chỉ implementation; giữ địa chỉ proxy, storage và số dư nếu layout tương thích.",
-        "en": "The implementation address changes; the proxy address, storage and balances are retained if the storage layout remains compatible."
+        "vi": "Đổi địa chỉ implementation; giữ địa chỉ proxy, storage và số dư nếu layout tương thích.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "The implementation address changes; the proxy address, storage and balances are retained if the storage layout remains compatible.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2550,14 +2666,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "ClassToken: ERC-20 capped; ClassBadge: ERC-721 với JSON on-chain (Session 7, Lab 7).",
-        "en": "ClassToken: capped ERC-20; ClassBadge: ERC-721 with on-chain JSON metadata (Session 7, Lab 7)."
+        "vi": "ClassToken: ERC-20 capped; ClassBadge: ERC-721 với JSON on-chain (Session 7, Lab 7).\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "ClassToken: capped ERC-20; ClassBadge: ERC-721 with on-chain JSON metadata (Session 7, Lab 7).\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2635,14 +2755,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Transfer(from,to,value).",
-        "en": "Transfer(from,to,value)."
+        "vi": "Transfer(from,to,value).\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "Transfer(from,to,value).\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2720,14 +2844,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "approve(router,amount) rồi router dùng transferFrom(owner,...,amount).",
-        "en": "The user calls approve(router,amount), then the router uses transferFrom(owner,...,amount)."
+        "vi": "approve(router,amount) rồi router dùng transferFrom(owner,...,amount).\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "The user calls approve(router,amount), then the router uses transferFrom(owner,...,amount).\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2805,14 +2933,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Đặt allowance về 0, chờ xác nhận rồi cấp mức mới; hoặc dùng tăng/giảm allowance phù hợp và hạn chế quyền cấp.",
-        "en": "Set the allowance to zero, wait for confirmation and then grant the new amount; alternatively, use suitable increase/decrease allowance functions and limit permissions."
+        "vi": "Đặt allowance về 0, chờ xác nhận rồi cấp mức mới; hoặc dùng tăng/giảm allowance phù hợp và hạn chế quyền cấp.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "Set the allowance to zero, wait for confirmation and then grant the new amount; alternatively, use suitable increase/decrease allowance functions and limit permissions.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2890,14 +3022,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Ownable quản lý một owner; AccessControl quản lý nhiều role với quyền và thành viên riêng.",
-        "en": "Ownable manages one owner; AccessControl manages multiple roles with separate permissions and members."
+        "vi": "Ownable quản lý một owner; AccessControl quản lý nhiều role với quyền và thành viên riêng.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "Ownable manages one owner; AccessControl manages multiple roles with separate permissions and members.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2975,14 +3111,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Hạn cuối chữ ký permit có hiệu lực; quá deadline phải bị từ chối.",
-        "en": "It defines the last time the permit signature is valid; after the deadline, it must be rejected."
+        "vi": "Hạn cuối chữ ký permit có hiệu lực; quá deadline phải bị từ chối.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "It defines the last time the permit signature is valid; after the deadline, it must be rejected.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3060,14 +3200,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Nếu to là contract, kiểm tra onERC721Received trả selector đúng; nếu không thì revert.",
-        "en": "If to is a contract, it checks that onERC721Received returns the correct selector; otherwise, the transaction reverts."
+        "vi": "Nếu to là contract, kiểm tra onERC721Received trả selector đúng; nếu không thì revert.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "If to is a contract, it checks that onERC721Received returns the correct selector; otherwise, the transaction reverts.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3145,14 +3289,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "data:application/json;base64,",
-        "en": "data:application/json;base64,"
+        "vi": "data:application/json;base64,\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "data:application/json;base64,\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3230,14 +3378,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "ERC-721.",
-        "en": "ERC-721."
+        "vi": "ERC-721.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "ERC-721.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3315,14 +3467,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Constructor chạy trên storage implementation khi deploy, không khởi tạo storage proxy; initialize chạy qua proxy một lần.",
-        "en": "The constructor runs against the implementation's storage when deployed and does not initialize the proxy's storage. initialize runs through the proxy once."
+        "vi": "Constructor chạy trên storage implementation khi deploy, không khởi tạo storage proxy; initialize chạy qua proxy một lần.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "The constructor runs against the implementation's storage when deployed and does not initialize the proxy's storage. initialize runs through the proxy once.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3400,14 +3556,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "TrustKeys không hỗ trợ các opcode Cancun như MCOPY được dùng ở bản OZ mới; ghim OZ 5.0.2 và EVM paris để tương thích (Session 7, Lab 7).",
-        "en": "TrustKeys does not support Cancun opcodes such as MCOPY used by newer OpenZeppelin builds. Pinning OpenZeppelin 5.0.2 and EVM Paris provides compatibility (Session 7, Lab 7)."
+        "vi": "TrustKeys không hỗ trợ các opcode Cancun như MCOPY được dùng ở bản OZ mới; ghim OZ 5.0.2 và EVM paris để tương thích (Session 7, Lab 7).\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "TrustKeys does not support Cancun opcodes such as MCOPY used by newer OpenZeppelin builds. Pinning OpenZeppelin 5.0.2 and EVM Paris provides compatibility (Session 7, Lab 7).\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3485,14 +3645,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Các đơn vị cùng loại có thể thay thế lẫn nhau theo giá trị.",
-        "en": "Units of the same token type can be exchanged for one another at equal value."
+        "vi": "Các đơn vị cùng loại có thể thay thế lẫn nhau theo giá trị.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "Units of the same token type can be exchanged for one another at equal value.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3570,14 +3734,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Số token spender còn được phép tiêu từ owner.",
-        "en": "The number of tokens the spender is still authorized to spend from the owner."
+        "vi": "Số token spender còn được phép tiêu từ owner.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "The number of tokens the spender is still authorized to spend from the owner.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3655,14 +3823,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Tương tác ERC-20 không đồng nhất về giá trị trả về; xử lý token trả false hoặc không trả dữ liệu đúng cách.",
-        "en": "When interacting with ERC-20 tokens that behave inconsistently in return values; it handles tokens that return false or no data in a non-standard way."
+        "vi": "Tương tác ERC-20 không đồng nhất về giá trị trả về; xử lý token trả false hoặc không trả dữ liệu đúng cách.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "When interacting with ERC-20 tokens that behave inconsistently in return values; it handles tokens that return false or no data in a non-standard way.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3740,14 +3912,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Giới hạn quyền mint (onlyOwner/MINTER_ROLE), kiểm tra cap và quy tắc phát hành.",
-        "en": "Restrict minting permissions (for example, onlyOwner or MINTER_ROLE), enforce any supply cap and follow issuance rules."
+        "vi": "Giới hạn quyền mint (onlyOwner/MINTER_ROLE), kiểm tra cap và quy tắc phát hành.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "Restrict minting permissions (for example, onlyOwner or MINTER_ROLE), enforce any supply cap and follow issuance rules.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3825,14 +4001,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Ràng buộc chữ ký theo chain và hợp đồng xác minh, chống replay sang domain khác.",
-        "en": "It binds the signature to a specific chain and verifying contract, preventing replay in another domain."
+        "vi": "Ràng buộc chữ ký theo chain và hợp đồng xác minh, chống replay sang domain khác.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "It binds the signature to a specific chain and verifying contract, preventing replay in another domain.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3910,14 +4090,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Cấp/thu hồi quyền cho operator quản lý toàn bộ NFT của owner trong contract đó.",
-        "en": "It grants or revokes an operator's permission to manage all of an owner's NFTs in that contract."
+        "vi": "Cấp/thu hồi quyền cho operator quản lý toàn bộ NFT của owner trong contract đó.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "It grants or revokes an operator's permission to manage all of an owner's NFTs in that contract.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3995,14 +4179,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Minimal Soulbound NFT, NFT khóa chuyển nhượng; locked(tokenId) xác định trạng thái khóa.",
-        "en": "Minimal Soulbound NFTs: NFTs whose transfers can be locked. locked(tokenId) reports the locked state."
+        "vi": "Minimal Soulbound NFT, NFT khóa chuyển nhượng; locked(tokenId) xác định trạng thái khóa.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "Minimal Soulbound NFTs: NFTs whose transfers can be locked. locked(tokenId) reports the locked state.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4080,14 +4268,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "ERC-1155: mỗi loại vàng/kiếm có ID và số lượng riêng.",
-        "en": "ERC-1155: each type of gold or sword has its own ID and quantity."
+        "vi": "ERC-1155: mỗi loại vàng/kiếm có ID và số lượng riêng.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "ERC-1155: each type of gold or sword has its own ID and quantity.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4165,14 +4357,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Giữ thứ tự/kiểu storage cũ, chỉ thêm biến phù hợp ở cuối hoặc dùng namespaced storage, kiểm tra layout trước upgrade.",
-        "en": "Preserve the order and types of existing storage variables, add compatible variables at the end or use namespaced storage, and validate the layout before upgrading."
+        "vi": "Giữ thứ tự/kiểu storage cũ, chỉ thêm biến phù hợp ở cuối hoặc dùng namespaced storage, kiểm tra layout trước upgrade.\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "Preserve the order and types of existing storage variables, add compatible variables at the end or use namespaced storage, and validate the layout before upgrading.\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4250,14 +4446,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Gọi tokenURI(tokenId), bỏ prefix data URI và decode Base64 để đọc JSON/ảnh SVG (Session 7, Lab 7).",
-        "en": "Call tokenURI(tokenId), remove the data-URI prefix and decode Base64 to read the JSON/SVG (Session 7, Lab 7)."
+        "vi": "Gọi tokenURI(tokenId), bỏ prefix data URI và decode Base64 để đọc JSON/ảnh SVG (Session 7, Lab 7).\n\nĐã đối chiếu: Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07.",
+        "en": "Call tokenURI(tokenId), remove the data-URI prefix and decode Base64 to read the JSON/SVG (Session 7, Lab 7).\n\nChecked against: Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi7_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 7 (Session07-slides.pdf) và phiếu Lab 07",
+          "en": "Session 7 slides (Session07-slides.pdf) and Lab 07 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",

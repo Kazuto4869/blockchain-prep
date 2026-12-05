@@ -33,7 +33,9 @@ export function Setup({ bank, store, t }: PageProps) {
           {config.exam.duration_choices_minutes.filter(value => value !== null).map(value =>
             <option key={value} value={value}>{value} {t('minutes')}</option>)}
         </select></label>
-        <label className="check"><input type="checkbox" checked={includeLabFlags} onChange={e => setInclude(e.target.checked)} />{t('includeLab')}</label>
+        {/* Only shown while some MCQs are still unconfirmed against the lab handouts (currently none). */}
+        {bank.mcq.questions.some(q => q.source_status === 'needs_lab_confirmation') &&
+          <label className="check"><input type="checkbox" checked={includeLabFlags} onChange={e => setInclude(e.target.checked)} />{t('includeLab')}</label>}
         <button className="primary" onClick={start}>{t('start')}</button>
       </div>}
   </section>

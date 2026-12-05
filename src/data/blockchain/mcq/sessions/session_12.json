@@ -85,14 +85,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Token không đồng nhất đại diện đối tượng/quyền riêng biệt; vé, chứng chỉ, danh tính và vật phẩm game.",
-        "en": "A non-fungible token represents a distinct object or right. Applications include event tickets, certificates, identity and in-game items."
+        "vi": "Token không đồng nhất đại diện đối tượng/quyền riêng biệt; vé, chứng chỉ, danh tính và vật phẩm game.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "A non-fungible token represents a distinct object or right. Applications include event tickets, certificates, identity and in-game items.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -170,14 +174,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Soulbound Token: NFT được khóa chuyển nhượng, phù hợp chứng chỉ/uy tín; NFT thông thường có thể chuyển hoặc bán.",
-        "en": "An SBT is an NFT whose transfer is locked, making it suitable for certificates and reputation. Ordinary NFTs can generally be transferred or sold."
+        "vi": "Soulbound Token: NFT được khóa chuyển nhượng, phù hợp chứng chỉ/uy tín; NFT thông thường có thể chuyển hoặc bán.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "An SBT is an NFT whose transfer is locked, making it suitable for certificates and reputation. Ordinary NFTs can generally be transferred or sold.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -255,14 +263,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Minimal Soulbound NFTs; mở rộng ERC-721 bằng locked(tokenId) để xác định khóa chuyển nhượng.",
-        "en": "Minimal Soulbound NFTs. It extends ERC-721 with locked(tokenId) to identify whether transfers are locked."
+        "vi": "Minimal Soulbound NFTs; mở rộng ERC-721 bằng locked(tokenId) để xác định khóa chuyển nhượng.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Minimal Soulbound NFTs. It extends ERC-721 with locked(tokenId) to identify whether transfers are locked.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -340,14 +352,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Ethereum Name Service: tên dễ nhớ liên kết địa chỉ ví. Identity = Address + Names + Attestations + History.",
-        "en": "Ethereum Name Service provides human-readable names linked to wallet addresses. Identity = Address + Names + Attestations + History."
+        "vi": "Ethereum Name Service: tên dễ nhớ liên kết địa chỉ ví. Identity = Address + Names + Attestations + History.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Ethereum Name Service provides human-readable names linked to wallet addresses. Identity = Address + Names + Attestations + History.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -425,14 +441,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "GameFi là game kết hợp blockchain/tài sản số; P2E là chơi để kiếm token hoặc tài sản số.",
-        "en": "GameFi combines games with blockchain/digital assets; P2E is a model in which players earn tokens or digital assets by playing."
+        "vi": "GameFi là game kết hợp blockchain/tài sản số; P2E là chơi để kiếm token hoặc tài sản số.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "GameFi combines games with blockchain/digital assets; P2E is a model in which players earn tokens or digital assets by playing.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -510,14 +530,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Faucet đưa token vào lưu thông (thưởng); sink tiêu thụ/loại token khỏi lưu thông (đốt, nâng cấp…).",
-        "en": "A faucet introduces tokens into circulation (rewards); a sink consumes or removes tokens from circulation (burning, upgrades, etc.)."
+        "vi": "Faucet đưa token vào lưu thông (thưởng); sink tiêu thụ/loại token khỏi lưu thông (đốt, nâng cấp…).\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "A faucet introduces tokens into circulation (rewards); a sink consumes or removes tokens from circulation (burning, upgrades, etc.).\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -595,14 +619,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Thưởng SLP nhiều hơn lượng tiêu thụ để breeding khi nhu cầu giảm, dẫn đến dư cung và áp lực giảm giá.",
-        "en": "SLP rewards exceeded the amount consumed for breeding as demand fell, creating oversupply and downward price pressure."
+        "vi": "Thưởng SLP nhiều hơn lượng tiêu thụ để breeding khi nhu cầu giảm, dẫn đến dư cung và áp lực giảm giá.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "SLP rewards exceeded the amount consumed for breeding as demand fell, creating oversupply and downward price pressure.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -680,14 +708,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Cân bằng faucet/sink, tạo nhu cầu thực cho token và trò chơi thay vì phụ thuộc thưởng phát hành.",
-        "en": "Balance faucets and sinks, create real demand for the token and the game, and avoid relying only on newly issued rewards."
+        "vi": "Cân bằng faucet/sink, tạo nhu cầu thực cho token và trò chơi thay vì phụ thuộc thưởng phát hành.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Balance faucets and sinks, create real demand for the token and the game, and avoid relying only on newly issued rewards.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -765,14 +797,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Real-World Assets: token hóa tài sản thực như vàng, bất động sản, trái phiếu, quỹ và khoản vay.",
-        "en": "RWA means tokenizing real-world assets such as gold, real estate, bonds, funds and loans."
+        "vi": "Real-World Assets: token hóa tài sản thực như vàng, bất động sản, trái phiếu, quỹ và khoản vay.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "RWA means tokenizing real-world assets such as gold, real estate, bonds, funds and loans.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -850,14 +886,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Settlement nhanh/24-7, fractionalization, transparency và composability nếu được phép.",
-        "en": "Faster settlement/24-7 operation, fractionalization, transparency and composability if permitted."
+        "vi": "Settlement nhanh/24-7, fractionalization, transparency và composability nếu được phép.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Faster settlement/24-7 operation, fractionalization, transparency and composability if permitted.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -935,14 +975,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Stablecoin giữ giá theo peg; fiat-backed stablecoin được hỗ trợ bởi tài sản dự trữ ngoài chuỗi nên có liên hệ RWA.",
-        "en": "A stablecoin is designed to maintain a peg. Fiat-backed stablecoins are supported by off-chain reserve assets and are therefore related to RWA."
+        "vi": "Stablecoin giữ giá theo peg; fiat-backed stablecoin được hỗ trợ bởi tài sản dự trữ ngoài chuỗi nên có liên hệ RWA.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "A stablecoin is designed to maintain a peg. Fiat-backed stablecoins are supported by off-chain reserve assets and are therefore related to RWA.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1020,14 +1064,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Pháp lý, lưu ký, oracle và KYC/AML.",
-        "en": "Legal recognition, custody, oracles and KYC/AML."
+        "vi": "Pháp lý, lưu ký, oracle và KYC/AML.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Legal recognition, custody, oracles and KYC/AML.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1105,14 +1153,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Quỹ token hóa (RWA) của BlackRock.",
-        "en": "A tokenized fund (RWA) from BlackRock."
+        "vi": "Quỹ token hóa (RWA) của BlackRock.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "A tokenized fund (RWA) from BlackRock.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1190,14 +1242,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Blockchain chỉ ghi nhận token; quyền sở hữu, quyền đòi tài sản, lưu ký và thực thi quyền phụ thuộc pháp luật/tổ chức ngoài chuỗi.",
-        "en": "Blockchain records tokens; ownership rights, claims to real assets, custody and enforcement depend on law and off-chain institutions."
+        "vi": "Blockchain chỉ ghi nhận token; quyền sở hữu, quyền đòi tài sản, lưu ký và thực thi quyền phụ thuộc pháp luật/tổ chức ngoài chuỗi.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Blockchain records tokens; ownership rights, claims to real assets, custody and enforcement depend on law and off-chain institutions.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1275,14 +1331,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Decentralized Physical Infrastructure Networks: thưởng token để khuyến khích cộng đồng cung cấp hạ tầng/tài nguyên vật lý.",
-        "en": "Decentralized Physical Infrastructure Networks: token incentives encourage communities to provide physical infrastructure or resources."
+        "vi": "Decentralized Physical Infrastructure Networks: thưởng token để khuyến khích cộng đồng cung cấp hạ tầng/tài nguyên vật lý.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Decentralized Physical Infrastructure Networks: token incentives encourage communities to provide physical infrastructure or resources.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1360,14 +1420,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Helium: mạng IoT/di động; Filecoin: lưu trữ; Render/Akash: GPU và tài nguyên tính toán.",
-        "en": "Helium: IoT/mobile connectivity; Filecoin: data storage; Render/Akash: GPUs and computing resources."
+        "vi": "Helium: mạng IoT/di động; Filecoin: lưu trữ; Render/Akash: GPU và tài nguyên tính toán.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Helium: IoT/mobile connectivity; Filecoin: data storage; Render/Akash: GPUs and computing resources.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1445,14 +1509,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Phụ thuộc trợ cấp token mà không có khách hàng trả phí; nếu ngừng thưởng, nhà cung cấp có thể rời hệ thống.",
-        "en": "Dependence on token subsidies without paying customers. If rewards stop, providers may leave the network."
+        "vi": "Phụ thuộc trợ cấp token mà không có khách hàng trả phí; nếu ngừng thưởng, nhà cung cấp có thể rời hệ thống.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Dependence on token subsidies without paying customers. If rewards stop, providers may leave the network.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1530,14 +1598,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Decentralized Science: tài trợ nghiên cứu qua DAO, quản lý IP-NFT và phản biện mở, ví dụ VitaDAO.",
-        "en": "Decentralized Science: funding research through DAOs, managing intellectual property through IP-NFTs and supporting open peer review; VitaDAO is an example."
+        "vi": "Decentralized Science: tài trợ nghiên cứu qua DAO, quản lý IP-NFT và phản biện mở, ví dụ VitaDAO.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Decentralized Science: funding research through DAOs, managing intellectual property through IP-NFTs and supporting open peer review; VitaDAO is an example.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1615,14 +1687,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Decentralized Autonomous Organization: thành viên cùng quản trị ngân quỹ/quy tắc qua biểu quyết; governance token trao quyền biểu quyết.",
-        "en": "A Decentralized Autonomous Organization lets members govern a treasury/rules through voting. A governance token grants voting power."
+        "vi": "Decentralized Autonomous Organization: thành viên cùng quản trị ngân quỹ/quy tắc qua biểu quyết; governance token trao quyền biểu quyết.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "A Decentralized Autonomous Organization lets members govern a treasury/rules through voting. A governance token grants voting power.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1700,14 +1776,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Ngân sách, phân bổ thưởng, thông số giao thức, nâng cấp, đề xuất phát triển và các khoản chi theo quyền quản trị.",
-        "en": "Budgets, reward allocation, protocol parameters, upgrades, development proposals and spending decisions within their governance powers."
+        "vi": "Ngân sách, phân bổ thưởng, thông số giao thức, nâng cấp, đề xuất phát triển và các khoản chi theo quyền quản trị.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Budgets, reward allocation, protocol parameters, upgrades, development proposals and spending decisions within their governance powers.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1785,14 +1865,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Propose → Vote → Queue (Timelock) → Execute.",
-        "en": "Propose → Vote → Queue (Timelock) → Execute."
+        "vi": "Propose → Vote → Queue (Timelock) → Execute.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Propose → Vote → Queue (Timelock) → Execute.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1870,14 +1954,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "proposalThreshold: quyền tối thiểu tạo đề xuất; votingDelay: chờ trước bỏ phiếu; votingPeriod: thời gian bỏ phiếu; quorum: mức tham gia tối thiểu.",
-        "en": "proposalThreshold: minimum voting power to create a proposal; votingDelay: waiting time before voting starts; votingPeriod: time allowed for voting; quorum: minimum participation required."
+        "vi": "proposalThreshold: quyền tối thiểu tạo đề xuất; votingDelay: chờ trước bỏ phiếu; votingPeriod: thời gian bỏ phiếu; quorum: mức tham gia tối thiểu.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "proposalThreshold: minimum voting power to create a proposal; votingDelay: waiting time before voting starts; votingPeriod: time allowed for voting; quorum: minimum participation required.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1955,14 +2043,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Khoảng chờ bắt buộc trước thực thi; cho cộng đồng thời gian giám sát/phản ứng với đề xuất nguy hiểm.",
-        "en": "A mandatory waiting period before execution. It gives the community time to monitor and respond to a potentially harmful proposal."
+        "vi": "Khoảng chờ bắt buộc trước thực thi; cho cộng đồng thời gian giám sát/phản ứng với đề xuất nguy hiểm.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "A mandatory waiting period before execution. It gives the community time to monitor and respond to a potentially harmful proposal.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2040,14 +2132,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Dùng vốn vay ngắn hạn để tạm thời tích lũy quyền biểu quyết và thao túng quản trị; giảm bằng checkpoint, delay, quorum, timelock.",
-        "en": "Using short-term borrowed capital to temporarily accumulate voting power and manipulate governance. Checkpoints, delays, quorum and timelocks can mitigate it."
+        "vi": "Dùng vốn vay ngắn hạn để tạm thời tích lũy quyền biểu quyết và thao túng quản trị; giảm bằng checkpoint, delay, quorum, timelock.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Using short-term borrowed capital to temporarily accumulate voting power and manipulate governance. Checkpoints, delays, quorum and timelocks can mitigate it.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2125,14 +2221,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Ghi lịch sử voting power theo block/timepoint; dùng snapshot quá khứ để không lấy quyền tạm thời vay ngay lúc biểu quyết.",
-        "en": "They record historical voting power by block/timepoint. A past snapshot can be used so temporary tokens borrowed at voting time do not count as voting power."
+        "vi": "Ghi lịch sử voting power theo block/timepoint; dùng snapshot quá khứ để không lấy quyền tạm thời vay ngay lúc biểu quyết.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "They record historical voting power by block/timepoint. A past snapshot can be used so temporary tokens borrowed at voting time do not count as voting power.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2210,14 +2310,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Công cụ bỏ phiếu off-chain bằng chữ ký, không mất gas; kết quả không tự động thực thi on-chain.",
-        "en": "An off-chain voting tool using signatures and no gas fee. Its result is not automatically executed on-chain."
+        "vi": "Công cụ bỏ phiếu off-chain bằng chữ ký, không mất gas; kết quả không tự động thực thi on-chain.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "An off-chain voting tool using signatures and no gas fee. Its result is not automatically executed on-chain.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2295,14 +2399,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Ít người tham gia bỏ phiếu khiến cá voi/nhóm nhỏ dễ chi phối kết quả.",
-        "en": "Low voter participation allows a whale or small group to dominate the result."
+        "vi": "Ít người tham gia bỏ phiếu khiến cá voi/nhóm nhỏ dễ chi phối kết quả.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Low voter participation allows a whale or small group to dominate the result.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2380,14 +2488,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Chi phí n phiếu là n²; hạn chế lợi thế mua thêm phiếu nhưng phải phòng Sybil (nhiều danh tính giả).",
-        "en": "The cost of n votes is n². It limits the advantage of buying more votes but must address Sybil attacks (fake identities)."
+        "vi": "Chi phí n phiếu là n²; hạn chế lợi thế mua thêm phiếu nhưng phải phòng Sybil (nhiều danh tính giả).\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "The cost of n votes is n². It limits the advantage of buying more votes but must address Sybil attacks (fake identities).\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2465,14 +2577,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Kết hợp AI với blockchain để thanh toán, mua dịch vụ, thuê GPU, xác minh dữ liệu/nội dung và danh tính.",
-        "en": "Combining AI with blockchain so AI can make payments, purchase services, rent GPUs and verify data/content or identity."
+        "vi": "Kết hợp AI với blockchain để thanh toán, mua dịch vụ, thuê GPU, xác minh dữ liệu/nội dung và danh tính.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Combining AI with blockchain so AI can make payments, purchase services, rent GPUs and verify data/content or identity.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2550,14 +2666,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Ví của AI agent dùng thanh toán tự động; spending limit giới hạn tiền agent được phép chi, giảm thiệt hại nếu lỗi/bị lạm dụng.",
-        "en": "A wallet used by an AI agent for automatic payments. A spending limit caps the amount the agent can spend and reduces losses from errors or abuse."
+        "vi": "Ví của AI agent dùng thanh toán tự động; spending limit giới hạn tiền agent được phép chi, giảm thiệt hại nếu lỗi/bị lạm dụng.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "A wallet used by an AI agent for automatic payments. A spending limit caps the amount the agent can spend and reduces losses from errors or abuse.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2635,14 +2755,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Giao thức dùng HTTP 402 Payment Required để yêu cầu và xử lý thanh toán web (ví dụ bằng stablecoin).",
-        "en": "A protocol using HTTP 402 Payment Required to request and process web payments, for example in stablecoins."
+        "vi": "Giao thức dùng HTTP 402 Payment Required để yêu cầu và xử lý thanh toán web (ví dụ bằng stablecoin).\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "A protocol using HTTP 402 Payment Required to request and process web payments, for example in stablecoins.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2720,14 +2844,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Request API → HTTP 402 yêu cầu thanh toán → agent pay → gửi proof → server xác minh và cấp access.",
-        "en": "API request → HTTP 402 payment request → agent pays → sends proof → server verifies and grants access."
+        "vi": "Request API → HTTP 402 yêu cầu thanh toán → agent pay → gửi proof → server xác minh và cấp access.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "API request → HTTP 402 payment request → agent pays → sends proof → server verifies and grants access.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2805,14 +2933,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "L2 thường phí thấp và thông lượng cao, giúp giao dịch giá trị nhỏ không bị chi phí L1 lấn át.",
-        "en": "L2 networks usually offer lower fees and higher throughput, so small-value transactions are less likely to be outweighed by L1 fees."
+        "vi": "L2 thường phí thấp và thông lượng cao, giúp giao dịch giá trị nhỏ không bị chi phí L1 lấn át.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "L2 networks usually offer lower fees and higher throughput, so small-value transactions are less likely to be outweighed by L1 fees.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2890,14 +3022,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Kiểm tra nhu cầu thực, người dùng trả phí, doanh thu, khả năng triển khai và rủi ro; demo/ý tưởng không chứng minh nhu cầu.",
-        "en": "Check for real demand, users willing to pay, revenue, deployability and risks. A demo or concept alone does not prove demand."
+        "vi": "Kiểm tra nhu cầu thực, người dùng trả phí, doanh thu, khả năng triển khai và rủi ro; demo/ý tưởng không chứng minh nhu cầu.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Check for real demand, users willing to pay, revenue, deployability and risks. A demo or concept alone does not prove demand.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2975,14 +3111,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Thiết kế và phân tích công dụng, nguồn cung, phân bổ, lịch mở khóa, incentive và cơ chế tích lũy giá trị của token.",
-        "en": "The design and analysis of a token's utility, supply, allocation, unlock schedule, incentives and value-accrual mechanisms."
+        "vi": "Thiết kế và phân tích công dụng, nguồn cung, phân bổ, lịch mở khóa, incentive và cơ chế tích lũy giá trị của token.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "The design and analysis of a token's utility, supply, allocation, unlock schedule, incentives and value-accrual mechanisms.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3060,14 +3200,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Market Cap (MC) = giá token × circulating supply.",
-        "en": "Market Cap (MC) = token price × circulating supply."
+        "vi": "Market Cap (MC) = giá token × circulating supply.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Market Cap (MC) = token price × circulating supply.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3145,14 +3289,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Fully Diluted Valuation (FDV) = giá token × max supply (theo quy ước slide).",
-        "en": "Fully Diluted Valuation (FDV) = token price × max supply (according to the slide's convention)."
+        "vi": "Fully Diluted Valuation (FDV) = giá token × max supply (theo quy ước slide).\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Fully Diluted Valuation (FDV) = token price × max supply (according to the slide's convention).\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3230,14 +3378,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "FDV/MC = max supply/circulating supply, phản ánh quy mô nguồn cung chưa lưu hành và pha loãng tiềm năng; không dự báo chắc chắn giá.",
-        "en": "FDV/MC = max supply/circulating supply. It indicates the scale of uncirculated supply and potential dilution; it is not a certain price forecast."
+        "vi": "FDV/MC = max supply/circulating supply, phản ánh quy mô nguồn cung chưa lưu hành và pha loãng tiềm năng; không dự báo chắc chắn giá.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "FDV/MC = max supply/circulating supply. It indicates the scale of uncirculated supply and potential dilution; it is not a certain price forecast.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3404,14 +3556,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "MC = 2 × 10 triệu = 20 triệu USD; FDV = 2 × 100 triệu = 200 triệu USD; FDV/MC = 10.",
-        "en": "MC = $2 × 10 million = $20 million; FDV = $2 × 100 million = $200 million; FDV/MC = 10."
+        "vi": "MC = 2 × 10 triệu = 20 triệu USD; FDV = 2 × 100 triệu = 200 triệu USD; FDV/MC = 10.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "MC = $2 × 10 million = $20 million; FDV = $2 × 100 million = $200 million; FDV/MC = 10.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3489,14 +3645,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Phân chia nguồn cung cho community, team, investors, treasury, liquidity/airdrop…",
-        "en": "The distribution of token supply among groups such as the community, team, investors, treasury, liquidity and airdrop recipients."
+        "vi": "Phân chia nguồn cung cho community, team, investors, treasury, liquidity/airdrop…\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "The distribution of token supply among groups such as the community, team, investors, treasury, liquidity and airdrop recipients.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3574,14 +3734,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Mở khóa/phân phối token theo lịch thời gian thay vì đưa toàn bộ vào lưu thông ngay.",
-        "en": "Releasing/distributing tokens according to a time schedule rather than putting the entire allocation into circulation immediately."
+        "vi": "Mở khóa/phân phối token theo lịch thời gian thay vì đưa toàn bộ vào lưu thông ngay.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Releasing/distributing tokens according to a time schedule rather than putting the entire allocation into circulation immediately.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3659,14 +3823,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Khoảng thời gian đầu chưa mở khóa token theo lịch vesting; có thể giải ngân tích lũy khi cliff kết thúc tùy hợp đồng.",
-        "en": "The initial period during which no tokens are unlocked under the vesting schedule. Depending on the contract, accumulated tokens may be released when the cliff ends."
+        "vi": "Khoảng thời gian đầu chưa mở khóa token theo lịch vesting; có thể giải ngân tích lũy khi cliff kết thúc tùy hợp đồng.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "The initial period during which no tokens are unlocked under the vesting schedule. Depending on the contract, accumulated tokens may be released when the cliff ends.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3744,14 +3912,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Mở khóa đều theo thời gian; lượng mỗi kỳ = phần phân bổ chia số kỳ nếu không có khoản cliff unlock khác.",
-        "en": "Tokens are unlocked evenly over time. Each period's amount equals the allocation divided by the number of periods, assuming no separate cliff unlock."
+        "vi": "Mở khóa đều theo thời gian; lượng mỗi kỳ = phần phân bổ chia số kỳ nếu không có khoản cliff unlock khác.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Tokens are unlocked evenly over time. Each period's amount equals the allocation divided by the number of periods, assuming no separate cliff unlock.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3829,14 +4001,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Lượng token lớn mở khóa cùng lúc, tăng cung có thể bán và áp lực thị trường.",
-        "en": "A large amount of tokens is unlocked at once, increasing the supply available for sale and potentially creating market pressure."
+        "vi": "Lượng token lớn mở khóa cùng lúc, tăng cung có thể bán và áp lực thị trường.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "A large amount of tokens is unlocked at once, increasing the supply available for sale and potentially creating market pressure.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3914,14 +4090,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Token mới được phát hành (thường làm phần thưởng cho validator/người tham gia).",
-        "en": "Newly issued tokens, commonly distributed as rewards to validators or participants."
+        "vi": "Token mới được phát hành (thường làm phần thưởng cho validator/người tham gia).\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Newly issued tokens, commonly distributed as rewards to validators or participants.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3999,14 +4179,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Burn là loại bỏ token khỏi nguồn cung tồn tại; fee burn dùng phí để đốt token, giảm cung ròng so với không đốt.",
-        "en": "Burning removes tokens from the existing supply. Fee burn uses fees to destroy tokens, reducing net supply compared with a no-burn scenario."
+        "vi": "Burn là loại bỏ token khỏi nguồn cung tồn tại; fee burn dùng phí để đốt token, giảm cung ròng so với không đốt.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Burning removes tokens from the existing supply. Fee burn uses fees to destroy tokens, reducing net supply compared with a no-burn scenario.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4084,14 +4268,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Tăng cung ròng = lượng phát hành/đưa vào lưu hành trừ lượng loại khỏi lưu hành; tỷ lệ tăng cung = (cung cuối − cung đầu)/cung đầu × 100%, theo quy ước slide.",
-        "en": "Net supply increase = tokens issued/introduced into circulation minus tokens removed from circulation. The supply growth rate is (ending supply − starting supply)/starting supply × 100%, according to the slide's convention."
+        "vi": "Tăng cung ròng = lượng phát hành/đưa vào lưu hành trừ lượng loại khỏi lưu hành; tỷ lệ tăng cung = (cung cuối − cung đầu)/cung đầu × 100%, theo quy ước slide.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Net supply increase = tokens issued/introduced into circulation minus tokens removed from circulation. The supply growth rate is (ending supply − starting supply)/starting supply × 100%, according to the slide's convention.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4169,14 +4357,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Thanh khoản đến chỉ vì phần thưởng/APY cao rồi rút đi khi phần thưởng giảm.",
-        "en": "Liquidity provided only to earn high rewards/APY and withdrawn when the rewards decrease."
+        "vi": "Thanh khoản đến chỉ vì phần thưởng/APY cao rồi rút đi khi phần thưởng giảm.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "Liquidity provided only to earn high rewards/APY and withdrawn when the rewards decrease.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4254,14 +4446,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "APY có thể từ emissions; giá token và pha loãng có thể làm giảm lợi nhuận thực. Ví dụ APY 40%, cung tăng 60% → tỷ trọng sở hữu 1,4/1,6=87,5% ban đầu.",
-        "en": "APY may come from token emissions; token-price declines and dilution can reduce the real return. For example, APY of 40% with circulating supply growth of 60% leaves ownership share at 1.4/1.6 = 87.5% of its initial proportion."
+        "vi": "APY có thể từ emissions; giá token và pha loãng có thể làm giảm lợi nhuận thực. Ví dụ APY 40%, cung tăng 60% → tỷ trọng sở hữu 1,4/1,6=87,5% ban đầu.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "APY may come from token emissions; token-price declines and dilution can reduce the real return. For example, APY of 40% with circulating supply growth of 60% leaves ownership share at 1.4/1.6 = 87.5% of its initial proportion.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4339,14 +4535,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "FDV/MC cao và cliff ngắn; team/investors phân bổ quá lớn; APY chủ yếu từ phát hành; quyền mint/upgrade không kiểm soát; cam kết lợi nhuận chắc chắn.",
-        "en": "High FDV/MC with a short cliff; excessive team/investor allocations; APY mainly funded by new issuance; uncontrolled minting/upgrade permissions; and guaranteed-profit promises."
+        "vi": "FDV/MC cao và cliff ngắn; team/investors phân bổ quá lớn; APY chủ yếu từ phát hành; quyền mint/upgrade không kiểm soát; cam kết lợi nhuận chắc chắn.\n\nĐã đối chiếu: Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12.",
+        "en": "High FDV/MC with a short cliff; excessive team/investor allocations; APY mainly funded by new issuance; uncontrolled minting/upgrade permissions; and guaranteed-profit promises.\n\nChecked against: Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 12 (Session12-slides.pdf) và phiếu Lab 12",
+          "en": "Session 12 slides (Session12-slides.pdf) and Lab 12 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",

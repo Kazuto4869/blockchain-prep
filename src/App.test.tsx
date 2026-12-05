@@ -52,9 +52,15 @@ describe('question banks', () => {
     expect(mcq).toHaveLength(556)
     expect(written).toHaveLength(62)
     expect(new Set([...mcq, ...written].map(q => q.id)).size).toBe(618)
-    expect(mcq.filter(q => q.source_status === 'needs_lab_confirmation').map(q => q.id))
-      .toEqual(['S06-Q18', 'S06-Q24', 'S06-Q32', 'S06-Q40', 'S06-Q48', 'S09-Q47'])
-    expect(mcq.filter(q => q.source_status === 'verified_against_lab_material')).toHaveLength(61)
+    // full review against the course slides + lab worksheets: 552 checked, 4 not stated in the materials
+    expect(mcq.some(q => q.source_status === 'needs_lab_confirmation')).toBe(false)
+    expect(mcq.filter(q => q.source_status === 'verified_against_lab_material')).toHaveLength(552)
+    expect(mcq.filter(q => q.source_status !== 'verified_against_lab_material').map(q => q.id))
+      .toEqual(['S01-Q37', 'S04-Q46', 'S10-Q18', 'S11-Q04'])
+    // every checked answer names its source, and no hedged 'not verified' answers remain
+    expect(mcq.filter(q => q.source_status === 'verified_against_lab_material')
+      .every(q => /Đã đối chiếu:/.test(q.answer_explanation.vi) && /Checked against:/.test(q.answer_explanation.en))).toBe(true)
+    expect(mcq.some(q => /chưa xác minh/.test(q.options.find(o => o.id === q.correct_option)!.text.vi))).toBe(false)
     // all 50 Session 3 answers were checked against Session03.pdf; no unverified-scan answers remain
     expect(mcq.filter(q => q.session === 3).every(q => q.source_status === 'verified_against_lab_material')).toBe(true)
     expect(mcq.some(q => q.source_status === 'answer_guide_reference_scan_not_fully_verified')).toBe(false)
@@ -63,19 +69,19 @@ describe('question banks', () => {
       written.filter(q => q.category === category).length)).toEqual([25, 25, 12])
   })
 
-  it('lets lab-flagged questions into mock exams (on by default in the setup screen)', () => {
-    const flagged = new Set(bank.mcq.questions.filter(q => q.source_status === 'needs_lab_confirmation').map(q => q.id))
+  it('mock exams can draw from the whole bank, including the formerly lab-flagged questions', () => {
+    const former = new Set(['S01-Q11', 'S06-Q18', 'S06-Q24', 'S06-Q32', 'S06-Q40', 'S06-Q48', 'S09-Q47'])
     const seen = new Set<string>()
-    for (let i = 0; i < 300; i++) createExam(bank.mcq, bank.written, { includeLabFlags: true }).mcq
-      .forEach((q: { id: string }) => { if (flagged.has(q.id)) seen.add(q.id) })
-    expect(seen.size).toBe(flagged.size)
+    for (let i = 0; i < 300; i++) createExam(bank.mcq, bank.written).mcq
+      .forEach((q: { id: string }) => { if (former.has(q.id)) seen.add(q.id) })
+    expect(seen.size).toBe(former.size)
   })
 
-  it('setup screen includes the lab-flagged questions by default', async () => {
+  it('setup screen hides the lab toggle when no question is unconfirmed', async () => {
     setEnglish()
     open('/exam')
-    const box = await screen.findByLabelText<HTMLInputElement>('Include the 6 questions not yet checked against a lab')
-    expect(box.checked).toBe(true)
+    await screen.findByRole('button', { name: 'Start exam' })
+    expect(screen.queryByLabelText('Include questions not yet checked against a lab')).toBeNull()
   })
 
   it('creates a 40+2+1 exam without duplicates (helper excludes lab questions when asked)', () => {

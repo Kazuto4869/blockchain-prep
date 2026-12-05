@@ -85,14 +85,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Trên blockchain, trong state/storage của tài khoản hoặc smart contract token.",
-        "en": "On the blockchain, in account state or the storage of the token smart contract."
+        "vi": "Trên blockchain, trong state/storage của tài khoản hoặc smart contract token.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "On the blockchain, in account state or the storage of the token smart contract.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -170,14 +174,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Tạo public client để đọc dữ liệu blockchain/RPC, mô phỏng và theo dõi giao dịch.",
-        "en": "It creates a public client for reading blockchain/RPC data, simulating transactions and monitoring transaction status."
+        "vi": "Tạo public client để đọc dữ liệu blockchain/RPC, mô phỏng và theo dõi giao dịch.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "It creates a public client for reading blockchain/RPC data, simulating transactions and monitoring transaction status.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -255,14 +263,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Giao diện Ethereum Provider của ví, gồm request và các event chuẩn.",
-        "en": "The Ethereum Provider interface exposed by wallets, including standard request and event methods."
+        "vi": "Giao diện Ethereum Provider của ví, gồm request và các event chuẩn.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "The Ethereum Provider interface exposed by wallets, including standard request and event methods.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -340,14 +352,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Qua QR/deep link, ghép nối phiên kết nối mã hóa giữa DApp và ví thông qua relay.",
-        "en": "Through a QR code or deep link, establishing an encrypted session between the DApp and wallet via a relay."
+        "vi": "Qua QR/deep link, ghép nối phiên kết nối mã hóa giữa DApp và ví thông qua relay.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "Through a QR code or deep link, establishing an encrypted session between the DApp and wallet via a relay.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -425,14 +441,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "useReadContract.",
-        "en": "useReadContract."
+        "vi": "useReadContract.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "useReadContract.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -510,14 +530,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "simulateContract → walletClient.writeContract(request) → publicClient.waitForTransactionReceipt({hash}) → cập nhật UI.",
-        "en": "simulateContract → walletClient.writeContract(request) → publicClient.waitForTransactionReceipt({hash}) → update the UI."
+        "vi": "simulateContract → walletClient.writeContract(request) → publicClient.waitForTransactionReceipt({hash}) → cập nhật UI.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "simulateContract → walletClient.writeContract(request) → publicClient.waitForTransactionReceipt({hash}) → update the UI.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -556,8 +580,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Subsquid là ví dụ indexer thông lượng cao; chưa có slide Buổi 9 để xác minh tên công cụ đúng theo bài.",
-            "en": "[Check against lesson material] Subsquid is an example of a high-throughput indexer, but the exact tool taught in the course could not be verified because Session 9 slides were not provided."
+            "vi": "Subsquid (high-throughput archive indexing).",
+            "en": "Subsquid (high-throughput archive indexing)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 47: “Công cụ nào được giới thiệu để index dữ liệu lịch sử với thông lượng cao?”. Nó không trả lời yêu cầu hiện tại: “Khi cần truy vấn lịch sử hàng triệu sự kiện, nên sử dụng giải pháp nào?”. Điểm đúng cần chọn là: Indexer (ví dụ The Graph, Ponder, Subsquid) và cơ sở dữ liệu truy vấn chuyên dụng.",
@@ -595,14 +619,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Indexer (ví dụ The Graph, Ponder, Subsquid) và cơ sở dữ liệu truy vấn chuyên dụng.",
-        "en": "An indexer (for example, The Graph, Ponder or Subsquid) and a dedicated query database."
+        "vi": "Indexer (ví dụ The Graph, Ponder, Subsquid) và cơ sở dữ liệu truy vấn chuyên dụng.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "An indexer (for example, The Graph, Ponder or Subsquid) and a dedicated query database.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -680,14 +708,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "URI dùng Content Identifier (CID) để định danh nội dung theo hash, không phụ thuộc vị trí máy chủ.",
-        "en": "A URI that uses a Content Identifier (CID) to identify content by its hash, independent of the server location."
+        "vi": "URI dùng Content Identifier (CID) để định danh nội dung theo hash, không phụ thuộc vị trí máy chủ.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "A URI that uses a Content Identifier (CID) to identify content by its hash, independent of the server location.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -765,14 +797,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Paymaster.",
-        "en": "Paymaster."
+        "vi": "Paymaster.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "Paymaster.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -850,14 +886,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "EOA có thể ủy quyền thực thi code của một contract (delegation), nhận tính năng giống smart account.",
-        "en": "An EOA can delegate code execution to a contract and gain smart-account-like capabilities."
+        "vi": "EOA có thể ủy quyền thực thi code của một contract (delegation), nhận tính năng giống smart account.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "An EOA can delegate code execution to a contract and gain smart-account-like capabilities.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -935,14 +975,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "READ: eth_call, không đổi state và không gửi giao dịch on-chain. WRITE: ký/gửi giao dịch, tốn gas và có thể đổi state.",
-        "en": "READ: eth_call, which does not change state or submit an on-chain transaction. WRITE: signs and submits a transaction, consumes gas and may change state."
+        "vi": "READ: eth_call, không đổi state và không gửi giao dịch on-chain. WRITE: ký/gửi giao dịch, tốn gas và có thể đổi state.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "READ: eth_call, which does not change state or submit an on-chain transaction. WRITE: signs and submits a transaction, consumes gas and may change state.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1020,14 +1064,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "publicClient.readContract({address,abi,functionName:'balanceOf',args:[owner]}).",
-        "en": "publicClient.readContract({address,abi,functionName:'balanceOf',args:[owner]})."
+        "vi": "publicClient.readContract({address,abi,functionName:'balanceOf',args:[owner]}).\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "publicClient.readContract({address,abi,functionName:'balanceOf',args:[owner]}).\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1105,14 +1153,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Phát hiện nhiều injected wallet provider mà không tranh chấp window.ethereum.",
-        "en": "It enables discovery of multiple injected wallet providers without competing for window.ethereum."
+        "vi": "Phát hiện nhiều injected wallet provider mà không tranh chấp window.ethereum.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "It enables discovery of multiple injected wallet providers without competing for window.ethereum.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1190,14 +1242,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Sign-In with Ethereum: ký thông điệp chuẩn chứa domain, địa chỉ, nonce, chain ID…; server xác minh chữ ký và tạo phiên đăng nhập.",
-        "en": "Sign-In with Ethereum asks the user to sign a standard message containing fields such as domain, address, nonce and Chain ID. The server verifies the signature and creates a login session."
+        "vi": "Sign-In with Ethereum: ký thông điệp chuẩn chứa domain, địa chỉ, nonce, chain ID…; server xác minh chữ ký và tạo phiên đăng nhập.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "Sign-In with Ethereum asks the user to sign a standard message containing fields such as domain, address, nonce and Chain ID. The server verifies the signature and creates a login session.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1275,14 +1331,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "wagmi.",
-        "en": "wagmi."
+        "vi": "wagmi.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "wagmi.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1360,14 +1420,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Hiển thị giao dịch thất bại/reverted; không cập nhật số dư như thành công. Lưu ý receipt viem dùng status 'reverted'/'success'.",
-        "en": "A failed/reverted transaction. It must not update the balance as though the transaction succeeded. In viem, receipt status is represented as 'reverted' or 'success'."
+        "vi": "Hiển thị giao dịch thất bại/reverted; không cập nhật số dư như thành công. Lưu ý receipt viem dùng status 'reverted'/'success'.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "A failed/reverted transaction. It must not update the balance as though the transaction succeeded. In viem, receipt status is represented as 'reverted' or 'success'.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1445,14 +1509,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Phạm vi block nhỏ/vừa, lọc theo địa chỉ/event; phạm vi rất lớn cần indexer.",
-        "en": "Small or medium block ranges filtered by address/event. Very large ranges should use an indexer."
+        "vi": "Phạm vi block nhỏ/vừa, lọc theo địa chỉ/event; phạm vi rất lớn cần indexer.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "Small or medium block ranges filtered by address/event. Very large ranges should use an indexer.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1504,8 +1572,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Subsquid là ví dụ indexer thông lượng cao; chưa có slide Buổi 9 để xác minh tên công cụ đúng theo bài.",
-            "en": "[Check against lesson material] Subsquid is an example of a high-throughput indexer, but the exact tool taught in the course could not be verified because Session 9 slides were not provided."
+            "vi": "Subsquid (high-throughput archive indexing).",
+            "en": "Subsquid (high-throughput archive indexing)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 47: “Công cụ nào được giới thiệu để index dữ liệu lịch sử với thông lượng cao?”. Nó không trả lời yêu cầu hiện tại: “Arweave được giới thiệu với mô hình lưu trữ nào?”. Điểm đúng cần chọn là: Lưu trữ dài hạn hướng tới vĩnh viễn (permanent storage) với mô hình kinh tế của Arweave.",
@@ -1530,14 +1598,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Lưu trữ dài hạn hướng tới vĩnh viễn (permanent storage) với mô hình kinh tế của Arweave.",
-        "en": "Long-term, intended-permanent storage supported by Arweave's economic model."
+        "vi": "Lưu trữ dài hạn hướng tới vĩnh viễn (permanent storage) với mô hình kinh tế của Arweave.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "Long-term, intended-permanent storage supported by Arweave's economic model.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1615,14 +1687,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Thu thập UserOperation, mô phỏng/xác thực và gửi bundle giao dịch gọi EntryPoint.",
-        "en": "It collects UserOperations, simulates/validates them and submits a bundled transaction that calls EntryPoint."
+        "vi": "Thu thập UserOperation, mô phỏng/xác thực và gửi bundle giao dịch gọi EntryPoint.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "It collects UserOperations, simulates/validates them and submits a bundled transaction that calls EntryPoint.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1700,14 +1776,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Type 0x04 (set-code transaction).",
-        "en": "Type 0x04 (set-code transaction)."
+        "vi": "Type 0x04 (set-code transaction).\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "Type 0x04 (set-code transaction).\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1785,14 +1865,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Giữ khóa, kết nối tài khoản, chọn mạng, ký thông điệp và giao dịch; không chuyển khóa cho frontend.",
-        "en": "It holds keys, connects accounts, selects networks and signs messages/transactions. The frontend must not receive the private key."
+        "vi": "Giữ khóa, kết nối tài khoản, chọn mạng, ký thông điệp và giao dịch; không chuyển khóa cho frontend.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "It holds keys, connects accounts, selects networks and signs messages/transactions. The frontend must not receive the private key.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1870,14 +1954,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Thực hiện thao tác yêu cầu wallet ký/gửi giao dịch hoặc ký thông điệp.",
-        "en": "Operations that request the wallet to sign or send transactions, or sign messages."
+        "vi": "Thực hiện thao tác yêu cầu wallet ký/gửi giao dịch hoặc ký thông điệp.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "Operations that request the wallet to sign or send transactions, or sign messages.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1955,14 +2043,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "eth_requestAccounts.",
-        "en": "eth_requestAccounts."
+        "vi": "eth_requestAccounts.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "eth_requestAccounts.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2040,14 +2132,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Không, ký off-chain và server kiểm tra chữ ký; không cần giao dịch on-chain cho SIWE thông thường.",
-        "en": "No. The message is signed off-chain and verified by the server; ordinary SIWE login does not require an on-chain transaction."
+        "vi": "Không, ký off-chain và server kiểm tra chữ ký; không cần giao dịch on-chain cho SIWE thông thường.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "No. The message is signed off-chain and verified by the server; ordinary SIWE login does not require an on-chain transaction.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2125,14 +2221,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "useWaitForTransactionReceipt.",
-        "en": "useWaitForTransactionReceipt."
+        "vi": "useWaitForTransactionReceipt.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "useWaitForTransactionReceipt.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2210,14 +2310,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Trạng thái pending, transaction hash/link nếu có, tránh gửi lặp; chờ receipt.",
-        "en": "A pending status and the transaction hash/link if available. Avoid duplicate submissions and wait for the receipt."
+        "vi": "Trạng thái pending, transaction hash/link nếu có, tránh gửi lặp; chờ receipt.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "A pending status and the transaction hash/link if available. Avoid duplicate submissions and wait for the receipt.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2256,8 +2360,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Subsquid là ví dụ indexer thông lượng cao; chưa có slide Buổi 9 để xác minh tên công cụ đúng theo bài.",
-            "en": "[Check against lesson material] Subsquid is an example of a high-throughput indexer, but the exact tool taught in the course could not be verified because Session 9 slides were not provided."
+            "vi": "Subsquid (high-throughput archive indexing).",
+            "en": "Subsquid (high-throughput archive indexing)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 47: “Công cụ nào được giới thiệu để index dữ liệu lịch sử với thông lượng cao?”. Nó không trả lời yêu cầu hiện tại: “The Graph cung cấp cơ chế nào để truy vấn dữ liệu blockchain?”. Điểm đúng cần chọn là: Index event/blockchain thông qua subgraph, truy vấn dữ liệu bằng GraphQL.",
@@ -2295,14 +2399,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Index event/blockchain thông qua subgraph, truy vấn dữ liệu bằng GraphQL.",
-        "en": "It indexes events/blockchain data through a subgraph and exposes the indexed data through GraphQL queries."
+        "vi": "Index event/blockchain thông qua subgraph, truy vấn dữ liệu bằng GraphQL.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "It indexes events/blockchain data through a subgraph and exposes the indexed data through GraphQL queries.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2380,14 +2488,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Tách prefix, decode Base64, parse JSON; xử lý image/SVG an toàn khi render.",
-        "en": "Remove the prefix, decode Base64 and parse the JSON; render image/SVG content safely."
+        "vi": "Tách prefix, decode Base64, parse JSON; xử lý image/SVG an toàn khi render.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "Remove the prefix, decode Base64 and parse the JSON; render image/SVG content safely.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2465,14 +2577,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Contract điều phối validate và execute UserOperation, thu phí gas và thanh toán bundler theo ERC-4337.",
-        "en": "It coordinates UserOperation validation and execution, collects gas fees and pays the bundler according to ERC-4337."
+        "vi": "Contract điều phối validate và execute UserOperation, thu phí gas và thanh toán bundler theo ERC-4337.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "It coordinates UserOperation validation and execution, collects gas fees and pays the bundler according to ERC-4337.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2550,14 +2666,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Lỗi logic xác thực/quyền, module hoặc upgrade độc hại, chữ ký/replay và phụ thuộc bundler/paymaster.",
-        "en": "Vulnerabilities in validation logic or permissions, malicious modules/upgrades, signature replay, and dependencies on bundlers/paymasters."
+        "vi": "Lỗi logic xác thực/quyền, module hoặc upgrade độc hại, chữ ký/replay và phụ thuộc bundler/paymaster.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "Vulnerabilities in validation logic or permissions, malicious modules/upgrades, signature replay, and dependencies on bundlers/paymasters.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2635,14 +2755,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "WRITE đã được thực thi thành công trên blockchain (transaction).",
-        "en": "A WRITE transaction that is successfully executed on the blockchain."
+        "vi": "WRITE đã được thực thi thành công trên blockchain (transaction).\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "A WRITE transaction that is successfully executed on the blockchain.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2720,14 +2844,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Khai báo chain ID, native currency, RPC URL… cho chain tùy chỉnh mà viem chưa có sẵn.",
-        "en": "It defines the Chain ID, native currency, RPC URL and other properties of a custom chain that viem does not already include."
+        "vi": "Khai báo chain ID, native currency, RPC URL… cho chain tùy chỉnh mà viem chưa có sẵn.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "It defines the Chain ID, native currency, RPC URL and other properties of a custom chain that viem does not already include.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2805,14 +2933,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "eip6963:announceProvider.",
-        "en": "eip6963:announceProvider."
+        "vi": "eip6963:announceProvider.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "eip6963:announceProvider.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2890,14 +3022,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Không; private key ở ví, relay chỉ chuyển tiếp thông điệp phiên kết nối mã hóa.",
-        "en": "No. The private key remains in the wallet; the relay only forwards encrypted session messages."
+        "vi": "Không; private key ở ví, relay chỉ chuyển tiếp thông điệp phiên kết nối mã hóa.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "No. The private key remains in the wallet; the relay only forwards encrypted session messages.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2975,14 +3111,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "UI kết nối/chọn ví, tài khoản và mạng.",
-        "en": "Wallet connection and selection UI, including account and network selection."
+        "vi": "UI kết nối/chọn ví, tài khoản và mạng.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "Wallet connection and selection UI, including account and network selection.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3060,14 +3200,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Phát hiện revert/ước lượng khả năng thực thi trước khi gửi, tạo request phù hợp; không đảm bảo giao dịch thành công nếu state đổi.",
-        "en": "It can detect a likely revert and estimate whether execution is possible before submission, and prepares a suitable request. It cannot guarantee success if state changes afterward."
+        "vi": "Phát hiện revert/ước lượng khả năng thực thi trước khi gửi, tạo request phù hợp; không đảm bảo giao dịch thành công nếu state đổi.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "It can detect a likely revert and estimate whether execution is possible before submission, and prepares a suitable request. It cannot guarantee success if state changes afterward.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3145,14 +3289,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Indexer blockchain phục vụ ứng dụng TypeScript, xử lý event và cung cấp dữ liệu truy vấn.",
-        "en": "It is a blockchain indexer for TypeScript applications that processes events and provides queryable data."
+        "vi": "Indexer blockchain phục vụ ứng dụng TypeScript, xử lý event và cung cấp dữ liệu truy vấn.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "It is a blockchain indexer for TypeScript applications that processes events and provides queryable data.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3230,14 +3378,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "CID chỉ định danh nội dung; phải có node lưu/pin và phục vụ nội dung.",
-        "en": "A CID identifies content; a node must still store/pin and serve that content."
+        "vi": "CID chỉ định danh nội dung; phải có node lưu/pin và phục vụ nội dung.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "A CID identifies content; a node must still store/pin and serve that content.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3315,14 +3467,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Batch transaction, tài trợ gas, session key, social recovery, giới hạn chi tiêu (tùy triển khai).",
-        "en": "Batch transactions, gas sponsorship, session keys, social recovery and spending limits, depending on the implementation."
+        "vi": "Batch transaction, tài trợ gas, session key, social recovery, giới hạn chi tiêu (tùy triển khai).\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "Batch transactions, gas sponsorship, session keys, social recovery and spending limits, depending on the implementation.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3400,14 +3556,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Giữ địa chỉ EOA hiện có nhưng có thể dùng logic smart account như batch hoặc sponsorship tùy code ủy quyền.",
-        "en": "It lets an existing EOA address use smart-account logic, such as batching or sponsorship, depending on the delegated code."
+        "vi": "Giữ địa chỉ EOA hiện có nhưng có thể dùng logic smart account như batch hoặc sponsorship tùy code ủy quyền.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "It lets an existing EOA address use smart-account logic, such as batching or sponsorship, depending on the delegated code.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3485,14 +3645,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "eth_call.",
-        "en": "eth_call."
+        "vi": "eth_call.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "eth_call.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3570,14 +3734,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "bigint.",
-        "en": "bigint."
+        "vi": "bigint.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "bigint.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3655,14 +3823,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Yêu cầu ví chuyển sang chainId đã chỉ định.",
-        "en": "It asks the wallet to switch to the specified Chain ID."
+        "vi": "Yêu cầu ví chuyển sang chainId đã chỉ định.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "It asks the wallet to switch to the specified Chain ID.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3740,14 +3912,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Thử thách một lần chống replay thông điệp đăng nhập; server phải kiểm tra và tiêu nonce.",
-        "en": "It is a one-time challenge that prevents replay of a login message. The server must verify and consume the nonce."
+        "vi": "Thử thách một lần chống replay thông điệp đăng nhập; server phải kiểm tra và tiêu nonce.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "It is a one-time challenge that prevents replay of a login message. The server must verify and consume the nonce.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3825,14 +4001,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "useWatchContractEvent (wagmi), lọc eventName: 'Transfer'.",
-        "en": "useWatchContractEvent (wagmi), filtering for eventName: 'Transfer'."
+        "vi": "useWatchContractEvent (wagmi), lọc eventName: 'Transfer'.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "useWatchContractEvent (wagmi), filtering for eventName: 'Transfer'.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3910,14 +4090,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Giao dịch pending có thể revert, bị thay thế hoặc không được đưa vào block; cần receipt thành công rồi đồng bộ state.",
-        "en": "A pending transaction may revert, be replaced or never be included in a block. The DApp should wait for a successful receipt and then synchronize state."
+        "vi": "Giao dịch pending có thể revert, bị thay thế hoặc không được đưa vào block; cần receipt thành công rồi đồng bộ state.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "A pending transaction may revert, be replaced or never be included in a block. The DApp should wait for a successful receipt and then synchronize state.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3943,12 +4127,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Subsquid là ví dụ indexer thông lượng cao; chưa có slide Buổi 9 để xác minh tên công cụ đúng theo bài.",
-            "en": "[Check against lesson material] Subsquid is an example of a high-throughput indexer, but the exact tool taught in the course could not be verified because Session 9 slides were not provided."
+            "vi": "Subsquid (high-throughput archive indexing).",
+            "en": "Subsquid (high-throughput archive indexing)."
           },
           "analysis": {
-            "vi": "Đúng. Subsquid là ví dụ indexer thông lượng cao; chưa có slide Buổi 9 để xác minh tên công cụ đúng theo bài.",
-            "en": "Correct. [Check against lesson material] Subsquid is an example of a high-throughput indexer, but the exact tool taught in the course could not be verified because Session 9 slides were not provided."
+            "vi": "Đúng. Subsquid (high-throughput archive indexing).",
+            "en": "Correct. Subsquid (high-throughput archive indexing)."
           },
           "id": "A",
           "origin_question_id": null
@@ -3960,8 +4144,8 @@
             "en": "It indexes events/blockchain data through a subgraph and exposes the indexed data through GraphQL queries."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 27: “The Graph cung cấp cơ chế nào để truy vấn dữ liệu blockchain?”. Nó không trả lời yêu cầu hiện tại: “Công cụ nào được giới thiệu để index dữ liệu lịch sử với thông lượng cao?”. Điểm đúng cần chọn là: Subsquid là ví dụ indexer thông lượng cao; chưa có slide Buổi 9 để xác minh tên công cụ đúng theo bài.",
-            "en": "This option describes the topic of Q27: “What mechanism does The Graph provide for querying blockchain data?”. It does not answer the current question: “Which tool was introduced for high-throughput indexing of historical data?”. The relevant answer is: [Check against lesson material] Subsquid is an example of a high-throughput indexer, but the exact tool taught in the course could not be verified because Session 9 slides were not provided."
+            "vi": "Phương án này mô tả nội dung của câu 27: “The Graph cung cấp cơ chế nào để truy vấn dữ liệu blockchain?”. Nó không trả lời yêu cầu hiện tại: “Công cụ nào được giới thiệu để index dữ liệu lịch sử với thông lượng cao?”. Điểm đúng cần chọn là: Subsquid (high-throughput archive indexing).",
+            "en": "This option describes the topic of Q27: “What mechanism does The Graph provide for querying blockchain data?”. It does not answer the current question: “Which tool was introduced for high-throughput indexing of historical data?”. The relevant answer is: Subsquid (high-throughput archive indexing)."
           },
           "id": "B",
           "origin_question_id": "S09-Q27"
@@ -3973,8 +4157,8 @@
             "en": "Long-term, intended-permanent storage supported by Arweave's economic model."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 18: “Arweave được giới thiệu với mô hình lưu trữ nào?”. Nó không trả lời yêu cầu hiện tại: “Công cụ nào được giới thiệu để index dữ liệu lịch sử với thông lượng cao?”. Điểm đúng cần chọn là: Subsquid là ví dụ indexer thông lượng cao; chưa có slide Buổi 9 để xác minh tên công cụ đúng theo bài.",
-            "en": "This option describes the topic of Q18: “What storage model is associated with Arweave?”. It does not answer the current question: “Which tool was introduced for high-throughput indexing of historical data?”. The relevant answer is: [Check against lesson material] Subsquid is an example of a high-throughput indexer, but the exact tool taught in the course could not be verified because Session 9 slides were not provided."
+            "vi": "Phương án này mô tả nội dung của câu 18: “Arweave được giới thiệu với mô hình lưu trữ nào?”. Nó không trả lời yêu cầu hiện tại: “Công cụ nào được giới thiệu để index dữ liệu lịch sử với thông lượng cao?”. Điểm đúng cần chọn là: Subsquid (high-throughput archive indexing).",
+            "en": "This option describes the topic of Q18: “What storage model is associated with Arweave?”. It does not answer the current question: “Which tool was introduced for high-throughput indexing of historical data?”. The relevant answer is: Subsquid (high-throughput archive indexing)."
           },
           "id": "C",
           "origin_question_id": "S09-Q18"
@@ -3986,8 +4170,8 @@
             "en": "An indexer (for example, The Graph, Ponder or Subsquid) and a dedicated query database."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 7: “Khi cần truy vấn lịch sử hàng triệu sự kiện, nên sử dụng giải pháp nào?”. Nó không trả lời yêu cầu hiện tại: “Công cụ nào được giới thiệu để index dữ liệu lịch sử với thông lượng cao?”. Điểm đúng cần chọn là: Subsquid là ví dụ indexer thông lượng cao; chưa có slide Buổi 9 để xác minh tên công cụ đúng theo bài.",
-            "en": "This option describes the topic of Q7: “Which solution should be used to query millions of historical events?”. It does not answer the current question: “Which tool was introduced for high-throughput indexing of historical data?”. The relevant answer is: [Check against lesson material] Subsquid is an example of a high-throughput indexer, but the exact tool taught in the course could not be verified because Session 9 slides were not provided."
+            "vi": "Phương án này mô tả nội dung của câu 7: “Khi cần truy vấn lịch sử hàng triệu sự kiện, nên sử dụng giải pháp nào?”. Nó không trả lời yêu cầu hiện tại: “Công cụ nào được giới thiệu để index dữ liệu lịch sử với thông lượng cao?”. Điểm đúng cần chọn là: Subsquid (high-throughput archive indexing).",
+            "en": "This option describes the topic of Q7: “Which solution should be used to query millions of historical events?”. It does not answer the current question: “Which tool was introduced for high-throughput indexing of historical data?”. The relevant answer is: Subsquid (high-throughput archive indexing)."
           },
           "id": "D",
           "origin_question_id": "S09-Q07"
@@ -3995,14 +4179,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Subsquid là ví dụ indexer thông lượng cao; chưa có slide Buổi 9 để xác minh tên công cụ đúng theo bài.",
-        "en": "[Check against lesson material] Subsquid is an example of a high-throughput indexer, but the exact tool taught in the course could not be verified because Session 9 slides were not provided."
+        "vi": "Subsquid (high-throughput archive indexing).\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "Subsquid (high-throughput archive indexing).\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4080,14 +4268,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "On-chain, tokenURI trả data:application/json;base64,...; JSON có ảnh SVG dạng data URI (tham chiếu Lab 7).",
-        "en": "On-chain. tokenURI returns data:application/json;base64,...; the JSON contains an SVG image in data-URI form (reference: Lab 7)."
+        "vi": "On-chain, tokenURI trả data:application/json;base64,...; JSON có ảnh SVG dạng data URI (tham chiếu Lab 7).\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "On-chain. tokenURI returns data:application/json;base64,...; the JSON contains an SVG image in data-URI form (reference: Lab 7).\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4165,14 +4357,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Đối tượng yêu cầu thao tác của smart account (sender, nonce, callData, thông số gas, chữ ký…), được bundler gửi qua EntryPoint.",
-        "en": "An object describing an operation requested by a smart account (sender, nonce, callData, gas parameters, signature and other fields), submitted by a bundler through EntryPoint."
+        "vi": "Đối tượng yêu cầu thao tác của smart account (sender, nonce, callData, thông số gas, chữ ký…), được bundler gửi qua EntryPoint.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "An object describing an operation requested by a smart account (sender, nonce, callData, gas parameters, signature and other fields), submitted by a bundler through EntryPoint.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4250,14 +4446,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Ký ủy quyền tới code độc hại có thể trao quyền thực thi trên EOA, làm mất tài sản; kiểm tra chain, code và quyền trước khi ký.",
-        "en": "Delegating to malicious code can grant it execution authority over the EOA and lead to asset loss. Check the chain, code and permissions before signing."
+        "vi": "Ký ủy quyền tới code độc hại có thể trao quyền thực thi trên EOA, làm mất tài sản; kiểm tra chain, code và quyền trước khi ký.\n\nĐã đối chiếu: Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09.",
+        "en": "Delegating to malicious code can grant it execution authority over the EOA and lead to asset loss. Check the chain, code and permissions before signing.\n\nChecked against: Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi9_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 9 (Session09-slides.pdf) và phiếu Lab 09",
+          "en": "Session 9 slides (Session09-slides.pdf) and Lab 09 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",

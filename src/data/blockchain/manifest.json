@@ -16,10 +16,16 @@
       "11": 60,
       "12": 51
     },
-    "lab_confirmation_count": 6,
+    "lab_confirmation_count": 0,
     "unreviewed_generated_distractors_count": 516,
-    "lab_verified_count": 61,
-    "scan_unverified_count": 0
+    "lab_verified_count": 552,
+    "scan_unverified_count": 0,
+    "reference_only_ids": [
+      "S01-Q37",
+      "S04-Q46",
+      "S10-Q18",
+      "S11-Q04"
+    ]
   },
   "written": {
     "path": "written/questions.json",
@@ -40,6 +46,7 @@
     "MCQ structural checks do not prove all distractors are wrong.",
     "One English answer parsing boundary was repaired (S12-Q52).",
     "Lab review 2026-12-05: 11 of 17 lab-flagged MCQs confirmed against lab worksheets/slides (status verified_against_lab_material); 6 remain unconfirmed because the Lab 06 worksheet and Session 9 slides were not available: S06-Q18, S06-Q24, S06-Q32, S06-Q40, S06-Q48, S09-Q47.",
-    "Session 3 review 2026-12-05: all 50 answers checked against the Session 3 slides (Session03.pdf, read page by page); status verified_against_lab_material. S03-Q32 reworded to the slide's \"< target\"."
+    "Session 3 review 2026-12-05: all 50 answers checked against the Session 3 slides (Session03.pdf, read page by page); status verified_against_lab_material. S03-Q32 reworded to the slide's \"< target\".",
+    "Full review 2026-12-05 against \"Blockchain Technology - Slides And Labs\" (+ slide w5/w6 scans): 552/556 answers checked against slides/lab worksheets; 4 not stated in the materials stay reference answers (S01-Q37, S04-Q46, S10-Q18, S11-Q04). Text fixes: S01-Q12, S01-Q14, S04-Q15, S05-Q01, S05-Q09, S05-Q22, S06-Q13, S06-Q18, S06-Q24, S06-Q30, S06-Q32, S06-Q38, S06-Q40, S06-Q48, S09-Q47."
   ]
 }

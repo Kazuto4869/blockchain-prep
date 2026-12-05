@@ -85,14 +85,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Decentralized Finance: dịch vụ tài chính thông qua blockchain và smart contract, giảm phụ thuộc trung gian.",
-        "en": "Decentralized Finance: financial services delivered through blockchain and smart contracts, reducing dependence on intermediaries."
+        "vi": "Decentralized Finance: dịch vụ tài chính thông qua blockchain và smart contract, giảm phụ thuộc trung gian.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Decentralized Finance: financial services delivered through blockchain and smart contracts, reducing dependence on intermediaries.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -170,14 +174,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Bất kỳ ai đáp ứng điều kiện của giao thức đều có thể sử dụng, không cần tổ chức trung gian cấp phép.",
-        "en": "Anyone who meets a protocol's conditions can use it without permission from a centralized institution."
+        "vi": "Bất kỳ ai đáp ứng điều kiện của giao thức đều có thể sử dụng, không cần tổ chức trung gian cấp phép.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Anyone who meets a protocol's conditions can use it without permission from a centralized institution.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -255,14 +263,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Khả năng kết hợp nhiều giao thức DeFi trong cùng ứng dụng/chiến lược.",
-        "en": "The ability to combine multiple DeFi protocols within one application or strategy."
+        "vi": "Khả năng kết hợp nhiều giao thức DeFi trong cùng ứng dụng/chiến lược.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "The ability to combine multiple DeFi protocols within one application or strategy.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -340,14 +352,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Total Value Locked: tổng giá trị tài sản được khóa/gửi trong giao thức; không phải thước đo an toàn tuyệt đối.",
-        "en": "Total Value Locked: the total value of assets deposited or locked in a protocol. It is not an absolute measure of safety."
+        "vi": "Total Value Locked: tổng giá trị tài sản được khóa/gửi trong giao thức; không phải thước đo an toàn tuyệt đối.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Total Value Locked: the total value of assets deposited or locked in a protocol. It is not an absolute measure of safety.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -425,14 +441,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Tạo sản phẩm mới từ các giao thức có sẵn, nhưng lỗi ở một giao thức có thể lan sang các giao thức phụ thuộc.",
-        "en": "It enables new products to be built from existing protocols, but a vulnerability in one protocol can spread to dependent protocols."
+        "vi": "Tạo sản phẩm mới từ các giao thức có sẵn, nhưng lỗi ở một giao thức có thể lan sang các giao thức phụ thuộc.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "It enables new products to be built from existing protocols, but a vulnerability in one protocol can spread to dependent protocols.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -510,14 +530,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Smart contract, thiết kế kinh tế, oracle, quản trị và pháp lý.",
-        "en": "Smart-contract risk, economic-design risk, oracle risk, governance risk and legal risk."
+        "vi": "Smart contract, thiết kế kinh tế, oracle, quản trị và pháp lý.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Smart-contract risk, economic-design risk, oracle risk, governance risk and legal risk.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -595,14 +619,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Decentralized Exchange: sàn đổi token thông qua blockchain và smart contract.",
-        "en": "A Decentralized Exchange: an exchange that swaps tokens through blockchain and smart contracts."
+        "vi": "Decentralized Exchange: sàn đổi token thông qua blockchain và smart contract.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "A Decentralized Exchange: an exchange that swaps tokens through blockchain and smart contracts.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -680,14 +708,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Order book khớp lệnh mua/bán; AMM tính giá dựa trên dự trữ trong liquidity pool.",
-        "en": "An order book matches buy and sell orders; an AMM calculates prices from the reserves in a liquidity pool."
+        "vi": "Order book khớp lệnh mua/bán; AMM tính giá dựa trên dự trữ trong liquidity pool.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "An order book matches buy and sell orders; an AMM calculates prices from the reserves in a liquidity pool.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -765,14 +797,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "x × y = k (không tính phí).",
-        "en": "x × y = k (excluding fees)."
+        "vi": "x × y = k (không tính phí).\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "x × y = k (excluding fees).\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -850,14 +886,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "P = y/x (đơn vị Y/X).",
-        "en": "P = y/x (units of Y per X)."
+        "vi": "P = y/x (đơn vị Y/X).\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "P = y/x (units of Y per X).\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -935,14 +975,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Dự trữ X tăng, Y giảm, giá spot X tính theo Y giảm.",
-        "en": "The X reserve increases, the Y reserve decreases, and the spot price of X in terms of Y decreases."
+        "vi": "Dự trữ X tăng, Y giảm, giá spot X tính theo Y giảm.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "The X reserve increases, the Y reserve decreases, and the spot price of X in terms of Y decreases.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1020,14 +1064,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "amountOut = (0,997 × amountIn × reserveOut)/(reserveIn + 0,997 × amountIn) (phí 0,3%).",
-        "en": "amountOut = (0.997 × amountIn × reserveOut)/(reserveIn + 0.997 × amountIn) (0.3% fee)."
+        "vi": "amountOut = (0,997 × amountIn × reserveOut)/(reserveIn + 0,997 × amountIn) (phí 0,3%).\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "amountOut = (0.997 × amountIn × reserveOut)/(reserveIn + 0.997 × amountIn) (0.3% fee).\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1105,14 +1153,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Chênh lệch giữa giá/kết quả dự kiến và giá/kết quả thực thi.",
-        "en": "The difference between the expected price/result and the actual execution price/result."
+        "vi": "Chênh lệch giữa giá/kết quả dự kiến và giá/kết quả thực thi.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "The difference between the expected price/result and the actual execution price/result.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1190,14 +1242,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Mức độ chính lệnh giao dịch làm thay đổi giá trong pool.",
-        "en": "The extent to which the trade itself changes the price in the pool."
+        "vi": "Mức độ chính lệnh giao dịch làm thay đổi giá trong pool.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "The extent to which the trade itself changes the price in the pool.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1275,14 +1331,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Khi lượng giao dịch lớn so với thanh khoản pool.",
-        "en": "When the trade size is large relative to the pool's liquidity."
+        "vi": "Khi lượng giao dịch lớn so với thanh khoản pool.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "When the trade size is large relative to the pool's liquidity.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1360,14 +1420,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "200.000/100.000 = 2 Y/X.",
-        "en": "200,000/100,000 = 2 Y/X."
+        "vi": "200.000/100.000 = 2 Y/X.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "200,000/100,000 = 2 Y/X.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1445,14 +1509,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "10.000 × 0,997 = 9.970 X; phí = 30 X.",
-        "en": "10,000 × 0.997 = 9,970 X; the fee is 30 X."
+        "vi": "10.000 × 0,997 = 9.970 X; phí = 30 X.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "10,000 × 0.997 = 9,970 X; the fee is 30 X.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1615,14 +1683,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Chênh lệch tương đối giữa giá trị cung cấp thanh khoản (LP) và giá trị chỉ giữ token (HODL) khi tỷ lệ giá thay đổi, chưa tính phí.",
-        "en": "The relative difference between the value of a liquidity-provider (LP) position and the value of simply holding the tokens (HODL) when the price ratio changes, excluding fees."
+        "vi": "Chênh lệch tương đối giữa giá trị cung cấp thanh khoản (LP) và giá trị chỉ giữ token (HODL) khi tỷ lệ giá thay đổi, chưa tính phí.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "The relative difference between the value of a liquidity-provider (LP) position and the value of simply holding the tokens (HODL) when the price ratio changes, excluding fees.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1700,14 +1772,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "IL = 2√r/(1+r) − 1, với r = giá mới/giá cũ.",
-        "en": "IL = 2√r/(1+r) − 1, where r = new price/old price."
+        "vi": "IL = 2√r/(1+r) − 1, với r = giá mới/giá cũ.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "IL = 2√r/(1+r) − 1, where r = new price/old price.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1785,14 +1861,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "2√2/3 − 1 ≈ −5,72%.",
-        "en": "2√2/3 − 1 ≈ −5.72%."
+        "vi": "2√2/3 − 1 ≈ −5,72%.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "2√2/3 − 1 ≈ −5.72%.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1870,14 +1950,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "2√4/5 − 1 = −20%.",
-        "en": "2√4/5 − 1 = −20%."
+        "vi": "2√4/5 − 1 = −20%.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "2√4/5 − 1 = −20%.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1955,14 +2039,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Có: IL(r) = IL(1/r); tăng gấp đôi hay giảm một nửa đều cho IL ≈ −5,72%.",
-        "en": "Yes. IL(r) = IL(1/r); a doubling or a halving produces approximately −5.72% IL."
+        "vi": "Có: IL(r) = IL(1/r); tăng gấp đôi hay giảm một nửa đều cho IL ≈ −5,72%.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Yes. IL(r) = IL(1/r); a doubling or a halving produces approximately −5.72% IL.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2040,14 +2128,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Phần sở hữu của LP trong pool, dùng để nhận lại tài sản/phí tương ứng theo cơ chế pool.",
-        "en": "An LP's share of a pool, used to claim the corresponding assets/fees under the pool's rules."
+        "vi": "Phần sở hữu của LP trong pool, dùng để nhận lại tài sản/phí tương ứng theo cơ chế pool.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "An LP's share of a pool, used to claim the corresponding assets/fees under the pool's rules.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2125,14 +2217,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Trên toàn bộ đường cong giá, từ gần 0 đến vô hạn.",
-        "en": "Across the entire price curve, from close to zero to infinity."
+        "vi": "Trên toàn bộ đường cong giá, từ gần 0 đến vô hạn.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Across the entire price curve, from close to zero to infinity.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2210,14 +2306,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "LP tự chọn khoảng giá để tập trung thanh khoản; chỉ hoạt động/kiếm phí swap trong khoảng đó.",
-        "en": "LPs choose a price range in which to concentrate their liquidity; it is active and earns swap fees only within that range."
+        "vi": "LP tự chọn khoảng giá để tập trung thanh khoản; chỉ hoạt động/kiếm phí swap trong khoảng đó.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "LPs choose a price range in which to concentrate their liquidity; it is active and earns swap fees only within that range.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2295,14 +2395,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Tăng hiệu quả sử dụng vốn và thanh khoản quanh vùng giá được chọn.",
-        "en": "It increases capital efficiency and liquidity around the selected price range."
+        "vi": "Tăng hiệu quả sử dụng vốn và thanh khoản quanh vùng giá được chọn.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "It increases capital efficiency and liquidity around the selected price range.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2380,14 +2484,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Phải quản lý khoảng giá, theo dõi/rebalance vị thế; ra ngoài khoảng không kiếm thêm phí swap; có rủi ro IL.",
-        "en": "LPs must manage and rebalance their price ranges. They earn no additional swap fees when the price moves outside the range, and they remain exposed to IL."
+        "vi": "Phải quản lý khoảng giá, theo dõi/rebalance vị thế; ra ngoài khoảng không kiếm thêm phí swap; có rủi ro IL.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "LPs must manage and rebalance their price ranges. They earn no additional swap fees when the price moves outside the range, and they remain exposed to IL.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2465,14 +2573,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Hooks (tùy chỉnh hành vi pool) và Singleton (nhiều pool dùng chung kiến trúc hợp đồng).",
-        "en": "Hooks (customizable pool behavior) and Singleton (multiple pools use a shared contract architecture)."
+        "vi": "Hooks (tùy chỉnh hành vi pool) và Singleton (nhiều pool dùng chung kiến trúc hợp đồng).\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Hooks (customizable pool behavior) and Singleton (multiple pools use a shared contract architecture).\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2550,14 +2662,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Tài sản có giá tương quan gần nhau, ví dụ USDC/USDT, ETH/stETH.",
-        "en": "Assets whose prices are highly correlated, such as USDC/USDT or ETH/stETH."
+        "vi": "Tài sản có giá tương quan gần nhau, ví dụ USDC/USDT, ETH/stETH.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Assets whose prices are highly correlated, such as USDC/USDT or ETH/stETH.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2635,14 +2751,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Không dựa vào tín dụng/thu hồi nợ truyền thống; thế chấp vượt mức tạo đệm bảo đảm khi giá giảm.",
-        "en": "It does not rely on traditional credit checks or debt collection. Overcollateralization provides a buffer when collateral prices fall."
+        "vi": "Không dựa vào tín dụng/thu hồi nợ truyền thống; thế chấp vượt mức tạo đệm bảo đảm khi giá giảm.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "It does not rely on traditional credit checks or debt collection. Overcollateralization provides a buffer when collateral prices fall.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2720,14 +2840,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Loan-to-Value = giá trị nợ/giá trị tài sản thế chấp × 100%.",
-        "en": "Loan-to-Value = debt value / collateral value × 100%."
+        "vi": "Loan-to-Value = giá trị nợ/giá trị tài sản thế chấp × 100%.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Loan-to-Value = debt value / collateral value × 100%.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2805,14 +2929,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "HF = (giá trị thế chấp × liquidation threshold)/giá trị nợ (mô hình một loại tài sản).",
-        "en": "HF = (collateral value × liquidation threshold)/debt value (single-collateral model)."
+        "vi": "HF = (giá trị thế chấp × liquidation threshold)/giá trị nợ (mô hình một loại tài sản).\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "HF = (collateral value × liquidation threshold)/debt value (single-collateral model).\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2890,14 +3018,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "HF < 1: có thể bị thanh lý; HF = 1: chạm ngưỡng; HF > 1: chưa chạm ngưỡng.",
-        "en": "HF < 1: the position may be liquidated; HF = 1: it has reached the threshold; HF > 1: it has not reached the threshold."
+        "vi": "HF < 1: có thể bị thanh lý; HF = 1: chạm ngưỡng; HF > 1: chưa chạm ngưỡng.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "HF < 1: the position may be liquidated; HF = 1: it has reached the threshold; HF > 1: it has not reached the threshold.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2975,14 +3107,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "HF = 1.600 × 0,75/1.000 = 1,2, chưa chạm ngưỡng thanh lý.",
-        "en": "HF = 1,600 × 0.75/1,000 = 1.2; it has not reached the liquidation threshold."
+        "vi": "HF = 1.600 × 0,75/1.000 = 1,2, chưa chạm ngưỡng thanh lý.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "HF = 1,600 × 0.75/1,000 = 1.2; it has not reached the liquidation threshold.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3060,14 +3196,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "U = đã vay/tổng tài sản có thể cho vay. U tăng thì lãi vay thường tăng, đặc biệt khi vượt kink.",
-        "en": "U = amount borrowed/total available lending assets. As utilization rises, borrowing rates generally rise, especially above the kink."
+        "vi": "U = đã vay/tổng tài sản có thể cho vay. U tăng thì lãi vay thường tăng, đặc biệt khi vượt kink.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "U = amount borrowed/total available lending assets. As utilization rises, borrowing rates generally rise, especially above the kink.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3145,14 +3285,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Vay không cần thế chấp nhưng phải hoàn trả gốc và phí trong cùng một transaction.",
-        "en": "An uncollateralized loan that must be repaid, including the fee, within the same transaction."
+        "vi": "Vay không cần thế chấp nhưng phải hoàn trả gốc và phí trong cùng một transaction.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "An uncollateralized loan that must be repaid, including the fee, within the same transaction.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3230,14 +3374,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Toàn bộ thay đổi state trong giao dịch bị revert; gas đã dùng vẫn có thể mất.",
-        "en": "All state changes in the transaction are reverted; the gas already used may still be lost."
+        "vi": "Toàn bộ thay đổi state trong giao dịch bị revert; gas đã dùng vẫn có thể mất.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "All state changes in the transaction are reverted; the gas already used may still be lost.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3315,14 +3463,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Các bước trong giao dịch cùng thành công hoặc cùng bị hủy.",
-        "en": "All steps in a transaction either succeed together or are reverted together."
+        "vi": "Các bước trong giao dịch cùng thành công hoặc cùng bị hủy.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "All steps in a transaction either succeed together or are reverted together.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3400,14 +3552,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Arbitrage, đổi tài sản thế chấp, tái cấu trúc khoản vay, tự thanh lý.",
-        "en": "Arbitrage, collateral swaps, loan restructuring and self-liquidation."
+        "vi": "Arbitrage, đổi tài sản thế chấp, tái cấu trúc khoản vay, tự thanh lý.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Arbitrage, collateral swaps, loan restructuring and self-liquidation.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3485,14 +3641,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Không; là công cụ tài chính hợp lệ, nhưng có thể bị lợi dụng để khai thác lỗ hổng.",
-        "en": "No. It is a legitimate financial tool, although it can be used to exploit vulnerabilities."
+        "vi": "Không; là công cụ tài chính hợp lệ, nhưng có thể bị lợi dụng để khai thác lỗ hổng.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "No. It is a legitimate financial tool, although it can be used to exploit vulnerabilities.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3570,14 +3730,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Các bot cạnh tranh thứ tự giao dịch để thanh lý trước và nhận thưởng; cơ hội MEV.",
-        "en": "Bots compete over transaction ordering to liquidate positions first and receive the liquidation reward, creating MEV opportunities."
+        "vi": "Các bot cạnh tranh thứ tự giao dịch để thanh lý trước và nhận thưởng; cơ hội MEV.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Bots compete over transaction ordering to liquidate positions first and receive the liquidation reward, creating MEV opportunities.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3655,14 +3819,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Token được thiết kế giữ giá tương đối ổn định theo peg, thường 1 USD.",
-        "en": "A token designed to maintain a relatively stable value against a peg, commonly USD 1."
+        "vi": "Token được thiết kế giữ giá tương đối ổn định theo peg, thường 1 USD.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "A token designed to maintain a relatively stable value against a peg, commonly USD 1.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3740,14 +3908,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Fiat-backed (USDC/USDT), crypto over-collateralized (DAI), algorithmic (UST lịch sử).",
-        "en": "Fiat-backed (USDC/USDT), crypto-overcollateralized (DAI) and algorithmic (historical UST)."
+        "vi": "Fiat-backed (USDC/USDT), crypto over-collateralized (DAI), algorithmic (UST lịch sử).\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Fiat-backed (USDC/USDT), crypto-overcollateralized (DAI) and algorithmic (historical UST).\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3825,14 +3997,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Rủi ro tổ chức phát hành, dự trữ, ngân hàng lưu ký và khả năng đóng băng ví.",
-        "en": "Issuer risk, reserve risk, bank-custody risk and the possibility of wallet freezing."
+        "vi": "Rủi ro tổ chức phát hành, dự trữ, ngân hàng lưu ký và khả năng đóng băng ví.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Issuer risk, reserve risk, bank-custody risk and the possibility of wallet freezing.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3910,14 +4086,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Khóa tài sản crypto trong CDP/Vault với giá trị thế chấp vượt mức để tạo DAI.",
-        "en": "Crypto assets are locked in a CDP/Vault with overcollateralization to mint DAI."
+        "vi": "Khóa tài sản crypto trong CDP/Vault với giá trị thế chấp vượt mức để tạo DAI.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Crypto assets are locked in a CDP/Vault with overcollateralization to mint DAI.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3995,14 +4175,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "UST mất peg → mint thêm LUNA qua cơ chế arbitrage → giá LUNA giảm → mất niềm tin, UST mất peg sâu hơn (death spiral).",
-        "en": "UST lost its peg → more LUNA was minted through the arbitrage mechanism → LUNA's price fell → confidence collapsed and UST lost its peg further (a death spiral)."
+        "vi": "UST mất peg → mint thêm LUNA qua cơ chế arbitrage → giá LUNA giảm → mất niềm tin, UST mất peg sâu hơn (death spiral).\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "UST lost its peg → more LUNA was minted through the arbitrage mechanism → LUNA's price fell → confidence collapsed and UST lost its peg further (a death spiral).\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4080,14 +4264,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Stablecoin/thuật toán giữ peg có thể thất bại; APY cao không bảo đảm an toàn; phải kiểm tra cơ chế bảo chứng.",
-        "en": "Stablecoins, including algorithmic designs, can fail to maintain their peg. A high APY does not guarantee safety; the backing mechanism must be examined."
+        "vi": "Stablecoin/thuật toán giữ peg có thể thất bại; APY cao không bảo đảm an toàn; phải kiểm tra cơ chế bảo chứng.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Stablecoins, including algorithmic designs, can fail to maintain their peg. A high APY does not guarantee safety; the backing mechanism must be examined.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4165,14 +4353,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Smart contract không tự truy cập dữ liệu ngoài chuỗi; phải dựa vào nguồn dữ liệu được cung cấp và tin cậy.",
-        "en": "Smart contracts cannot access off-chain data directly; they must rely on an external data source and the trust assumptions around it."
+        "vi": "Smart contract không tự truy cập dữ liệu ngoài chuỗi; phải dựa vào nguồn dữ liệu được cung cấp và tin cậy.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Smart contracts cannot access off-chain data directly; they must rely on an external data source and the trust assumptions around it.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4250,14 +4442,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Cung cấp dữ liệu ngoài blockchain cho smart contract, ví dụ giá ETH/USD.",
-        "en": "It provides off-chain data to a smart contract, such as the ETH/USD price."
+        "vi": "Cung cấp dữ liệu ngoài blockchain cho smart contract, ví dụ giá ETH/USD.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "It provides off-chain data to a smart contract, such as the ETH/USD price.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4335,14 +4531,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Mạng oracle gồm nhiều node và nguồn dữ liệu để tổng hợp thông tin, giảm phụ thuộc nguồn duy nhất.",
-        "en": "A network of multiple oracle nodes and data sources aggregates information, reducing dependence on a single source."
+        "vi": "Mạng oracle gồm nhiều node và nguồn dữ liệu để tổng hợp thông tin, giảm phụ thuộc nguồn duy nhất.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "A network of multiple oracle nodes and data sources aggregates information, reducing dependence on a single source.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4420,14 +4620,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Time-Weighted Average Price: giá trung bình có trọng số theo thời gian.",
-        "en": "Time-Weighted Average Price."
+        "vi": "Time-Weighted Average Price: giá trung bình có trọng số theo thời gian.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Time-Weighted Average Price.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4505,14 +4709,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Một biến động giá ngắn chỉ ảnh hưởng một phần nhỏ của cửa sổ tính trung bình; không loại bỏ thao túng dài hạn.",
-        "en": "A short-lived price movement affects only a small portion of the averaging window. TWAP does not eliminate long-term manipulation."
+        "vi": "Một biến động giá ngắn chỉ ảnh hưởng một phần nhỏ của cửa sổ tính trung bình; không loại bỏ thao túng dài hạn.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "A short-lived price movement affects only a small portion of the averaging window. TWAP does not eliminate long-term manipulation.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4590,14 +4798,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Nhiều nguồn, TWAP, kiểm tra dữ liệu cũ, giới hạn giá bất thường, circuit breaker.",
-        "en": "Multiple sources, TWAP, stale-data checks, abnormal-price limits and circuit breakers."
+        "vi": "Nhiều nguồn, TWAP, kiểm tra dữ liệu cũ, giới hạn giá bất thường, circuit breaker.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Multiple sources, TWAP, stale-data checks, abnormal-price limits and circuit breakers.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4675,14 +4887,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Khóa/cam kết crypto để hỗ trợ bảo mật PoS và nhận thưởng.",
-        "en": "Locking or committing crypto assets to support PoS security and receive rewards."
+        "vi": "Khóa/cam kết crypto để hỗ trợ bảo mật PoS và nhận thưởng.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Locking or committing crypto assets to support PoS security and receive rewards.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4760,14 +4976,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Stake tài sản và nhận token đại diện có thể sử dụng trong DeFi, ví dụ stETH.",
-        "en": "Staking an asset and receiving a representative token that can be used in DeFi, such as stETH."
+        "vi": "Stake tài sản và nhận token đại diện có thể sử dụng trong DeFi, ví dụ stETH.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Staking an asset and receiving a representative token that can be used in DeFi, such as stETH.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4845,14 +5065,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Tái sử dụng tài sản đã stake để bảo mật thêm dịch vụ, ví dụ EigenLayer.",
-        "en": "Reusing already-staked assets to secure additional services, for example through EigenLayer."
+        "vi": "Tái sử dụng tài sản đã stake để bảo mật thêm dịch vụ, ví dụ EigenLayer.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Reusing already-staked assets to secure additional services, for example through EigenLayer.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4930,14 +5154,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Slashing chồng lớp và rủi ro bổ sung từ nhiều dịch vụ, smart contract.",
-        "en": "Layered slashing risks and additional risks from multiple services and smart contracts."
+        "vi": "Slashing chồng lớp và rủi ro bổ sung từ nhiều dịch vụ, smart contract.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Layered slashing risks and additional risks from multiple services and smart contracts.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -5015,14 +5243,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Kiểm tra nguồn lợi suất: phí swap, lãi vay, staking, doanh thu thực hay token mới phát hành; xem rủi ro và tính bền vững, không chỉ APY.",
-        "en": "Identify whether yield comes from swap fees, lending interest, staking, real revenue or newly issued tokens. Consider risk and sustainability, not APY alone."
+        "vi": "Kiểm tra nguồn lợi suất: phí swap, lãi vay, staking, doanh thu thực hay token mới phát hành; xem rủi ro và tính bền vững, không chỉ APY.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "Identify whether yield comes from swap fees, lending interest, staking, real revenue or newly issued tokens. Consider risk and sustainability, not APY alone.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -5100,14 +5332,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Chuẩn Tokenized Vault, giao diện quản lý asset/share và thao tác deposit/mint/withdraw/redeem; không bảo đảm an toàn/lợi nhuận.",
-        "en": "The Tokenized Vault standard, which defines asset/share interfaces and deposit/mint/withdraw/redeem operations. It does not guarantee safety or profit."
+        "vi": "Chuẩn Tokenized Vault, giao diện quản lý asset/share và thao tác deposit/mint/withdraw/redeem; không bảo đảm an toàn/lợi nhuận.\n\nĐã đối chiếu: Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10.",
+        "en": "The Tokenized Vault standard, which defines asset/share interfaces and deposit/mint/withdraw/redeem operations. It does not guarantee safety or profit.\n\nChecked against: Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_BộCâuHỏiÔnTập_Slide10.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 10 (Session10-slides.pdf) và phiếu Lab 10",
+          "en": "Session 10 slides (Session10-slides.pdf) and Lab 10 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",

@@ -85,14 +85,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Khó tối ưu đồng thời decentralization, security và scalability.",
-        "en": "The difficulty of optimizing decentralization, security and scalability at the same time."
+        "vi": "Khó tối ưu đồng thời decentralization, security và scalability.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "The difficulty of optimizing decentralization, security and scalability at the same time.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -170,14 +174,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Thông lượng cao hơn có thể đòi hỏi node có phần cứng/băng thông mạnh hơn, giảm số người đủ khả năng vận hành node.",
-        "en": "Higher throughput may require more powerful hardware and bandwidth, reducing the number of people able to operate nodes."
+        "vi": "Thông lượng cao hơn có thể đòi hỏi node có phần cứng/băng thông mạnh hơn, giảm số người đủ khả năng vận hành node.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Higher throughput may require more powerful hardware and bandwidth, reducing the number of people able to operate nodes.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -255,14 +263,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Full node phải kiểm tra giao dịch và duy trì trạng thái; giới hạn tài nguyên và blockspace.",
-        "en": "Full nodes must verify transactions and maintain state, subject to hardware resources and block-space limits."
+        "vi": "Full node phải kiểm tra giao dịch và duy trì trạng thái; giới hạn tài nguyên và blockspace.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Full nodes must verify transactions and maintain state, subject to hardware resources and block-space limits.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -425,14 +437,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Tắc nghẽn, cạnh tranh blockspace, phí gas tăng.",
-        "en": "Congestion, increased competition for block space and higher gas fees."
+        "vi": "Tắc nghẽn, cạnh tranh blockspace, phí gas tăng.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Congestion, increased competition for block space and higher gas fees.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -510,14 +526,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Layer 2, đặc biệt Rollup: chuyển xử lý phần lớn giao dịch ra ngoài L1, dùng L1 để xác minh/quyết toán.",
-        "en": "Layer 2, especially Rollups: move most transaction processing off L1 while using L1 for verification and settlement."
+        "vi": "Layer 2, đặc biệt Rollup: chuyển xử lý phần lớn giao dịch ra ngoài L1, dùng L1 để xác minh/quyết toán.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Layer 2, especially Rollups: move most transaction processing off L1 while using L1 for verification and settlement.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -595,14 +615,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Cải tiến L1, sidechain, payment channel và rollup.",
-        "en": "L1 improvements, sidechains, payment channels and rollups."
+        "vi": "Cải tiến L1, sidechain, payment channel và rollup.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "L1 improvements, sidechains, payment channels and rollups.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -680,14 +704,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Blockchain riêng kết nối với L1 qua bridge, có validator và cơ chế bảo mật riêng.",
-        "en": "A separate blockchain connected to L1 through a bridge, with its own validators and security mechanism."
+        "vi": "Blockchain riêng kết nối với L1 qua bridge, có validator và cơ chế bảo mật riêng.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A separate blockchain connected to L1 through a bridge, with its own validators and security mechanism.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -765,14 +793,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Sidechain có bảo mật/validator riêng; Rollup dựa vào L1 để xác minh, quyết toán và bảo mật theo cơ chế proof/DA.",
-        "en": "A sidechain has its own validators/security. A rollup relies on L1 for verification, settlement and security through its proof/data-availability mechanism."
+        "vi": "Sidechain có bảo mật/validator riêng; Rollup dựa vào L1 để xác minh, quyết toán và bảo mật theo cơ chế proof/DA.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A sidechain has its own validators/security. A rollup relies on L1 for verification, settlement and security through its proof/data-availability mechanism.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -850,14 +882,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Khóa tài sản on-chain, trao đổi trạng thái/thanh toán đã ký off-chain nhiều lần, quyết toán cuối hoặc tranh chấp trên chain.",
-        "en": "Assets are locked on-chain; the parties exchange signed off-chain payment states many times; the final state or a dispute is settled on-chain."
+        "vi": "Khóa tài sản on-chain, trao đổi trạng thái/thanh toán đã ký off-chain nhiều lần, quyết toán cuối hoặc tranh chấp trên chain.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Assets are locked on-chain; the parties exchange signed off-chain payment states many times; the final state or a dispute is settled on-chain.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -935,14 +971,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Payment channel.",
-        "en": "Payment channels."
+        "vi": "Payment channel.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Payment channels.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1020,14 +1060,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Xử lý giao dịch ngoài L1, gom batch, đăng dữ liệu/thông tin xác minh để L1 kiểm chứng và quyết toán.",
-        "en": "It processes transactions outside L1, batches them and posts data/verification information so L1 can verify and settle them."
+        "vi": "Xử lý giao dịch ngoài L1, gom batch, đăng dữ liệu/thông tin xác minh để L1 kiểm chứng và quyết toán.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "It processes transactions outside L1, batches them and posts data/verification information so L1 can verify and settle them.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1105,14 +1149,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Nhận, sắp xếp thứ tự và xử lý giao dịch L2.",
-        "en": "It receives, orders and processes L2 transactions."
+        "vi": "Nhận, sắp xếp thứ tự và xử lý giao dịch L2.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "It receives, orders and processes L2 transactions.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1190,14 +1238,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Nhóm giao dịch được gom lại để giảm chi phí đăng lên L1.",
-        "en": "A group of transactions bundled together to reduce the cost of posting them to L1."
+        "vi": "Nhóm giao dịch được gom lại để giảm chi phí đăng lên L1.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A group of transactions bundled together to reduce the cost of posting them to L1.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1275,14 +1327,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Hash 32 byte đại diện/cam kết toàn bộ trạng thái L2 tại thời điểm nhất định.",
-        "en": "A 32-byte hash that represents/commits to the entire L2 state at a particular time."
+        "vi": "Hash 32 byte đại diện/cam kết toàn bộ trạng thái L2 tại thời điểm nhất định.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A 32-byte hash that represents/commits to the entire L2 state at a particular time.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1360,14 +1416,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Dữ liệu giao dịch/batch, cam kết state root và thông tin hoặc bằng chứng xác minh (tùy rollup).",
-        "en": "Transaction/batch data, a state-root commitment and verification information or a proof, depending on the rollup."
+        "vi": "Dữ liệu giao dịch/batch, cam kết state root và thông tin hoặc bằng chứng xác minh (tùy rollup).\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Transaction/batch data, a state-root commitment and verification information or a proof, depending on the rollup.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1445,14 +1505,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "L1 kiểm tra state bằng proof/challenge và DA; sequencer có thể trì hoãn/kiểm duyệt nhưng không tự ý tạo state sai hợp lệ nếu cơ chế bảo mật hoạt động.",
-        "en": "L1 checks state through proofs/challenges and data availability. A sequencer may delay or censor transactions, but cannot create an invalid state transition that passes the security mechanism."
+        "vi": "L1 kiểm tra state bằng proof/challenge và DA; sequencer có thể trì hoãn/kiểm duyệt nhưng không tự ý tạo state sai hợp lệ nếu cơ chế bảo mật hoạt động.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "L1 checks state through proofs/challenges and data availability. A sequencer may delay or censor transactions, but cannot create an invalid state transition that passes the security mechanism.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1530,14 +1594,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Dữ liệu khả dụng cho phép bên khác tái dựng/kiểm tra trạng thái và hỗ trợ khôi phục/rút tiền theo thiết kế khi sequencer ngừng hoạt động.",
-        "en": "Available data lets other parties reconstruct and verify the state and supports recovery/withdrawal under the system's design."
+        "vi": "Dữ liệu khả dụng cho phép bên khác tái dựng/kiểm tra trạng thái và hỗ trợ khôi phục/rút tiền theo thiết kế khi sequencer ngừng hoạt động.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Available data lets other parties reconstruct and verify the state and supports recovery/withdrawal under the system's design.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1615,14 +1683,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Tạm coi cập nhật trạng thái hợp lệ, cho phép tranh chấp trong challenge window.",
-        "en": "It provisionally assumes state updates are valid and allows challenges during a challenge window."
+        "vi": "Tạm coi cập nhật trạng thái hợp lệ, cho phép tranh chấp trong challenge window.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "It provisionally assumes state updates are valid and allows challenges during a challenge window.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1700,14 +1772,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Bằng chứng chỉ ra cập nhật trạng thái sai, dùng trong cơ chế giải quyết tranh chấp Optimistic Rollup.",
-        "en": "Evidence that a state update is invalid, used to resolve disputes in an Optimistic Rollup."
+        "vi": "Bằng chứng chỉ ra cập nhật trạng thái sai, dùng trong cơ chế giải quyết tranh chấp Optimistic Rollup.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Evidence that a state update is invalid, used to resolve disputes in an Optimistic Rollup.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1785,14 +1861,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Khoảng thời gian cho phép phản đối trạng thái không hợp lệ.",
-        "en": "The period during which an invalid state update can be challenged."
+        "vi": "Khoảng thời gian cho phép phản đối trạng thái không hợp lệ.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "The period during which an invalid state update can be challenged.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1870,14 +1950,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Rút qua canonical bridge phải chờ hết challenge window, thường khoảng 7 ngày theo slide.",
-        "en": "A withdrawal through the canonical bridge must wait for the challenge window to expire, commonly around seven days in the slides."
+        "vi": "Rút qua canonical bridge phải chờ hết challenge window, thường khoảng 7 ngày theo slide.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A withdrawal through the canonical bridge must wait for the challenge window to expire, commonly around seven days in the slides.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1955,14 +2039,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Validity proof: bằng chứng mật mã chứng minh cập nhật trạng thái hợp lệ, L1 xác minh.",
-        "en": "A validity proof: a cryptographic proof that the state update is valid, which L1 verifies."
+        "vi": "Validity proof: bằng chứng mật mã chứng minh cập nhật trạng thái hợp lệ, L1 xác minh.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A validity proof: a cryptographic proof that the state update is valid, which L1 verifies.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2040,14 +2128,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Optimistic: fraud proof, challenge window, rút thường chậm; ZK: validity proof, tạo proof phức tạp, rút thường nhanh hơn sau xác minh. Cả hai cần DA.",
-        "en": "Optimistic: fraud proofs and a challenge window, so withdrawals are usually slower. ZK: validity proofs, which are complex to generate, but withdrawals are usually faster after verification. Both require data availability."
+        "vi": "Optimistic: fraud proof, challenge window, rút thường chậm; ZK: validity proof, tạo proof phức tạp, rút thường nhanh hơn sau xác minh. Cả hai cần DA.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Optimistic: fraud proofs and a challenge window, so withdrawals are usually slower. ZK: validity proofs, which are complex to generate, but withdrawals are usually faster after verification. Both require data availability.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2125,14 +2217,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Dữ liệu giao dịch phải sẵn có để người khác kiểm tra và tái dựng trạng thái.",
-        "en": "Transaction data must be available so others can verify and reconstruct the state."
+        "vi": "Dữ liệu giao dịch phải sẵn có để người khác kiểm tra và tái dựng trạng thái.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Transaction data must be available so others can verify and reconstruct the state.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2210,14 +2306,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "State root chỉ là cam kết, không đủ tái dựng; cần dữ liệu để kiểm tra, phản đối và phục hồi trạng thái.",
-        "en": "A state root is only a commitment and is insufficient to reconstruct the state. Data is needed for verification, challenges and recovery."
+        "vi": "State root chỉ là cam kết, không đủ tái dựng; cần dữ liệu để kiểm tra, phản đối và phục hồi trạng thái.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A state root is only a commitment and is insufficient to reconstruct the state. Data is needed for verification, challenges and recovery.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2295,14 +2395,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Nâng cấp Ethereum cung cấp blob dữ liệu cho rollup với thị trường phí riêng, giúp giảm chi phí DA.",
-        "en": "An Ethereum upgrade that provides blobs with a separate fee market for rollup data, reducing DA costs."
+        "vi": "Nâng cấp Ethereum cung cấp blob dữ liệu cho rollup với thị trường phí riêng, giúp giảm chi phí DA.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "An Ethereum upgrade that provides blobs with a separate fee market for rollup data, reducing DA costs.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2380,14 +2484,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Blob lưu dữ liệu tạm thời (khoảng 18 ngày theo slide); không phải nơi lưu vĩnh viễn.",
-        "en": "Blobs store data temporarily (approximately 18 days according to the slides); they are not permanent storage."
+        "vi": "Blob lưu dữ liệu tạm thời (khoảng 18 ngày theo slide); không phải nơi lưu vĩnh viễn.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Blobs store data temporarily (approximately 18 days according to the slides); they are not permanent storage.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2465,14 +2573,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Tách bốn chức năng: execution, settlement, consensus và data availability.",
-        "en": "A design that separates four functions: execution, settlement, consensus and data availability."
+        "vi": "Tách bốn chức năng: execution, settlement, consensus và data availability.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A design that separates four functions: execution, settlement, consensus and data availability.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2550,14 +2662,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Các hệ thống chuyên cung cấp DA; có thể giảm chi phí nhưng đưa thêm giả định tin cậy.",
-        "en": "They are specialized DA systems. They may reduce costs but introduce additional trust assumptions."
+        "vi": "Các hệ thống chuyên cung cấp DA; có thể giảm chi phí nhưng đưa thêm giả định tin cậy.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "They are specialized DA systems. They may reduce costs but introduce additional trust assumptions.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2635,14 +2751,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Zero-Knowledge Proof: chứng minh một mệnh đề đúng mà không tiết lộ witness ngoài thông tin cần thiết.",
-        "en": "A proof that a statement is true without revealing the witness beyond the information required by the proof."
+        "vi": "Zero-Knowledge Proof: chứng minh một mệnh đề đúng mà không tiết lộ witness ngoài thông tin cần thiết.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A proof that a statement is true without revealing the witness beyond the information required by the proof.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2720,14 +2840,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Prover tạo proof; verifier kiểm tra; witness là thông tin bí mật làm căn cứ chứng minh.",
-        "en": "The prover creates the proof; the verifier checks it; the witness is the secret information used as the basis for the proof."
+        "vi": "Prover tạo proof; verifier kiểm tra; witness là thông tin bí mật làm căn cứ chứng minh.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "The prover creates the proof; the verifier checks it; the witness is the secret information used as the basis for the proof.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2805,14 +2929,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Completeness, soundness và zero-knowledge.",
-        "en": "Completeness, soundness and zero-knowledge."
+        "vi": "Completeness, soundness và zero-knowledge.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Completeness, soundness and zero-knowledge.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2890,14 +3018,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Commitment → challenge → response.",
-        "en": "Commitment → challenge → response."
+        "vi": "Commitment → challenge → response.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Commitment → challenge → response.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2975,14 +3107,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Để prover gian lận không thể chuẩn bị trước câu trả lời phù hợp với challenge; bảo vệ soundness.",
-        "en": "It prevents a dishonest prover from preparing an answer in advance that works for the challenge, protecting soundness."
+        "vi": "Để prover gian lận không thể chuẩn bị trước câu trả lời phù hợp với challenge; bảo vệ soundness.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "It prevents a dishonest prover from preparing an answer in advance that works for the challenge, protecting soundness.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3060,14 +3196,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Dùng hash dữ liệu công khai và commitment để sinh challenge, chuyển proof tương tác sang không tương tác.",
-        "en": "It uses a hash of public data and the commitment to generate the challenge, converting an interactive proof into a non-interactive one."
+        "vi": "Dùng hash dữ liệu công khai và commitment để sinh challenge, chuyển proof tương tác sang không tương tác.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "It uses a hash of public data and the commitment to generate the challenge, converting an interactive proof into a non-interactive one.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3145,14 +3285,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Succinct Non-interactive Argument of Knowledge: hệ bằng chứng ngắn gọn, không tương tác; một số hệ cần trusted setup.",
-        "en": "A Succinct Non-interactive Argument of Knowledge: a compact, non-interactive proof system. Some systems require a trusted setup."
+        "vi": "Succinct Non-interactive Argument of Knowledge: hệ bằng chứng ngắn gọn, không tương tác; một số hệ cần trusted setup.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A Succinct Non-interactive Argument of Knowledge: a compact, non-interactive proof system. Some systems require a trusted setup.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3230,14 +3374,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Scalable Transparent Argument of Knowledge: hệ bằng chứng có khả năng mở rộng, khởi tạo minh bạch, thường dựa trên hash.",
-        "en": "A Scalable Transparent Argument of Knowledge: a scalable proof system with transparent setup, commonly based on hash functions."
+        "vi": "Scalable Transparent Argument of Knowledge: hệ bằng chứng có khả năng mở rộng, khởi tạo minh bạch, thường dựa trên hash.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A Scalable Transparent Argument of Knowledge: a scalable proof system with transparent setup, commonly based on hash functions.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3315,14 +3463,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "SNARK: proof thường nhỏ, một số cần trusted setup, thường dùng ECC; STARK: proof thường lớn hơn, không cần trusted setup bí mật, chủ yếu dùng hash.",
-        "en": "SNARK: proofs are usually small, some require a trusted setup and commonly use elliptic-curve cryptography. STARK: proofs are usually larger, do not require a secret trusted setup and mainly use hash functions."
+        "vi": "SNARK: proof thường nhỏ, một số cần trusted setup, thường dùng ECC; STARK: proof thường lớn hơn, không cần trusted setup bí mật, chủ yếu dùng hash.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "SNARK: proofs are usually small, some require a trusted setup and commonly use elliptic-curve cryptography. STARK: proofs are usually larger, do not require a secret trusted setup and mainly use hash functions.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3400,14 +3552,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Trusted setup tạo tham số ban đầu; toxic waste là bí mật cần tiêu hủy, vì giữ lại có thể cho phép giả mạo proof ở một số hệ.",
-        "en": "A trusted setup generates initial parameters. Toxic waste is secret information that must be destroyed, because retaining it may allow forged proofs in some systems."
+        "vi": "Trusted setup tạo tham số ban đầu; toxic waste là bí mật cần tiêu hủy, vì giữ lại có thể cho phép giả mạo proof ở một số hệ.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A trusted setup generates initial parameters. Toxic waste is secret information that must be destroyed, because retaining it may allow forged proofs in some systems.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3485,14 +3641,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "EVM tương thích được chứng minh thực thi hợp lệ bằng ZK proof (zkEVM).",
-        "en": "An EVM-compatible execution environment whose execution is proven valid using a ZK proof."
+        "vi": "EVM tương thích được chứng minh thực thi hợp lệ bằng ZK proof (zkEVM).\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "An EVM-compatible execution environment whose execution is proven valid using a ZK proof.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3570,14 +3730,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Chứng minh tuổi, bỏ phiếu riêng tư, khả năng thanh toán, zkTLS/zkEmail.",
-        "en": "Age verification, private voting, proof of solvency, zkTLS and zkEmail."
+        "vi": "Chứng minh tuổi, bỏ phiếu riêng tư, khả năng thanh toán, zkTLS/zkEmail.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Age verification, private voting, proof of solvency, zkTLS and zkEmail.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3655,14 +3819,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Cơ chế chuyển tài sản hoặc thông điệp giữa các blockchain.",
-        "en": "A mechanism for transferring assets or messages between blockchains."
+        "vi": "Cơ chế chuyển tài sản hoặc thông điệp giữa các blockchain.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A mechanism for transferring assets or messages between blockchains.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3740,14 +3908,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Tập trung nhiều tài sản; phụ thuộc smart contract, validator/xác minh thông điệp và tài sản lưu ký.",
-        "en": "They often control large amounts of assets and depend on smart contracts, validators/message verification and custodial assets."
+        "vi": "Tập trung nhiều tài sản; phụ thuộc smart contract, validator/xác minh thông điệp và tài sản lưu ký.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "They often control large amounts of assets and depend on smart contracts, validators/message verification and custodial assets.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3825,14 +3997,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Khóa token gốc ở chain A, mint token đại diện ở B; khi quay lại, burn đại diện và unlock token gốc.",
-        "en": "It locks the native token on chain A and mints a representative token on chain B. When returning, the representative token is burned and the original token is unlocked."
+        "vi": "Khóa token gốc ở chain A, mint token đại diện ở B; khi quay lại, burn đại diện và unlock token gốc.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "It locks the native token on chain A and mints a representative token on chain B. When returning, the representative token is burned and the original token is unlocked.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3910,14 +4086,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Burn token ở A, mint số tương ứng ở B sau xác minh; không giữ token gốc trong kho khóa như lock–mint.",
-        "en": "It burns tokens on chain A and mints the corresponding amount on chain B after verification. Unlike lock–mint, it does not keep the original tokens in a locked reserve."
+        "vi": "Burn token ở A, mint số tương ứng ở B sau xác minh; không giữ token gốc trong kho khóa như lock–mint.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "It burns tokens on chain A and mints the corresponding amount on chain B after verification. Unlike lock–mint, it does not keep the original tokens in a locked reserve.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3995,14 +4175,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Canonical: cầu chính thức dựa vào cơ chế bảo mật hệ thống; third-party: thêm phụ thuộc bên xác nhận/thanh khoản bên thứ ba.",
-        "en": "A canonical bridge is the official bridge and relies on the system's security mechanism. A third-party bridge adds dependencies on external validators/verification or liquidity providers."
+        "vi": "Canonical: cầu chính thức dựa vào cơ chế bảo mật hệ thống; third-party: thêm phụ thuộc bên xác nhận/thanh khoản bên thứ ba.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A canonical bridge is the official bridge and relies on the system's security mechanism. A third-party bridge adds dependencies on external validators/verification or liquidity providers.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4080,14 +4264,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Dịch vụ thanh khoản ứng trước tiền trên L1 để người dùng nhận nhanh, có thể thu phí; giao dịch canonical vẫn phải chờ challenge window.",
-        "en": "A liquidity service advances funds on L1 so the user receives them sooner, possibly for a fee. The canonical withdrawal still has to wait for the challenge window."
+        "vi": "Dịch vụ thanh khoản ứng trước tiền trên L1 để người dùng nhận nhanh, có thể thu phí; giao dịch canonical vẫn phải chờ challenge window.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A liquidity service advances funds on L1 so the user receives them sooner, possibly for a fee. The canonical withdrawal still has to wait for the challenge window.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4165,14 +4353,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Blockchain không dùng EVM làm môi trường thực thi chính.",
-        "en": "A blockchain that does not use the EVM as its primary execution environment."
+        "vi": "Blockchain không dùng EVM làm môi trường thực thi chính.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A blockchain that does not use the EVM as its primary execution environment.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4250,14 +4442,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Sealevel cho phép Solana thực hiện song song các giao dịch không xung đột tài khoản/dữ liệu.",
-        "en": "Sealevel allows Solana to process transactions in parallel when they do not conflict over accounts/data."
+        "vi": "Sealevel cho phép Solana thực hiện song song các giao dịch không xung đột tài khoản/dữ liệu.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Sealevel allows Solana to process transactions in parallel when they do not conflict over accounts/data.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4335,14 +4531,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Move quản lý asset dạng resource, không được tùy tiện sao chép hoặc làm mất tài sản theo quy tắc kiểu.",
-        "en": "Move manages assets as resources that cannot be arbitrarily copied or discarded under its type rules."
+        "vi": "Move quản lý asset dạng resource, không được tùy tiện sao chép hoặc làm mất tài sản theo quy tắc kiểu.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Move manages assets as resources that cannot be arbitrarily copied or discarded under its type rules.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4420,14 +4620,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Aptos thiên về account-centric; Sui thiên về object-centric, thuận lợi xử lý các đối tượng độc lập song song.",
-        "en": "Aptos is more account-centric; Sui is more object-centric, supporting parallel processing of independent objects."
+        "vi": "Aptos thiên về account-centric; Sui thiên về object-centric, thuận lợi xử lý các đối tượng độc lập song song.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Aptos is more account-centric; Sui is more object-centric, supporting parallel processing of independent objects.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4505,14 +4709,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Dynamic sharding (chia nhỏ mạng/trạng thái thành shard để mở rộng).",
-        "en": "Dynamic sharding, which divides the network/state into shards to scale processing."
+        "vi": "Dynamic sharding (chia nhỏ mạng/trạng thái thành shard để mở rộng).\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Dynamic sharding, which divides the network/state into shards to scale processing.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4590,14 +4798,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Cosmos SDK: bộ công cụ xây app-chain; IBC: giao thức giao tiếp/chuyển dữ liệu và giá trị liên chuỗi.",
-        "en": "Cosmos SDK is a toolkit for building app-chains; IBC is a protocol for cross-chain communication and transfer of data/value."
+        "vi": "Cosmos SDK: bộ công cụ xây app-chain; IBC: giao thức giao tiếp/chuyển dữ liệu và giá trị liên chuỗi.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Cosmos SDK is a toolkit for building app-chains; IBC is a protocol for cross-chain communication and transfer of data/value.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4675,14 +4887,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Nền tảng đánh giá L2 về tài sản được bảo vệ, mức độ phi tập trung và rủi ro.",
-        "en": "A platform that evaluates L2 systems in terms of protected assets, decentralization and risk."
+        "vi": "Nền tảng đánh giá L2 về tài sản được bảo vệ, mức độ phi tập trung và rủi ro.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "A platform that evaluates L2 systems in terms of protected assets, decentralization and risk.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4760,14 +4976,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Theo slide: Stage 0 còn phụ thuộc đội quản lý; Stage 1 proof hoạt động, giới hạn quyền can thiệp; Stage 2 chủ yếu dựa vào proof, giảm phụ thuộc quản trị.",
-        "en": "Stage 0 still depends heavily on a management team; at Stage 1, proofs operate and the security council's intervention is limited; at Stage 2, the system relies mainly on proofs and has less dependence on administrators."
+        "vi": "Theo slide: Stage 0 còn phụ thuộc đội quản lý; Stage 1 proof hoạt động, giới hạn quyền can thiệp; Stage 2 chủ yếu dựa vào proof, giảm phụ thuộc quản trị.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Stage 0 still depends heavily on a management team; at Stage 1, proofs operate and the security council's intervention is limited; at Stage 2, the system relies mainly on proofs and has less dependence on administrators.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4845,14 +5065,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Gas fee = gasUsed × gasPrice; gasPrice có thể khác và L2 có thể thêm phí đăng dữ liệu L1.",
-        "en": "Gas fee = gasUsed × gasPrice; gas prices can differ, and an L2 may add a fee for posting data to L1."
+        "vi": "Gas fee = gasUsed × gasPrice; gasPrice có thể khác và L2 có thể thêm phí đăng dữ liệu L1.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Gas fee = gasUsed × gasPrice; gas prices can differ, and an L2 may add a fee for posting data to L1.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4930,14 +5154,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Prover biết bí mật x thỏa y = g^x mod p mà không tiết lộ x.",
-        "en": "The prover knows a secret x satisfying y = g^x mod p without revealing x."
+        "vi": "Prover biết bí mật x thỏa y = g^x mod p mà không tiết lộ x.\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "The prover knows a secret x satisfying y = g^x mod p without revealing x.\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -5015,14 +5243,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Commit t = g^r mod p; challenge c; response s = r + cx (mod q); verify g^s ≡ t × y^c (mod p).",
-        "en": "Commit t = g^r mod p; receive challenge c; respond with s = r + cx (mod q); verify g^s ≡ t × y^c (mod p)."
+        "vi": "Commit t = g^r mod p; challenge c; response s = r + cx (mod q); verify g^s ≡ t × y^c (mod p).\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "Commit t = g^r mod p; receive challenge c; respond with s = r + cx (mod q); verify g^s ≡ t × y^c (mod p).\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -5100,14 +5332,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "REJECT trong thí nghiệm thông thường vì phương trình xác minh không còn đúng (với tham số nhóm hợp lệ).",
-        "en": "The proof is REJECTED in the ordinary test because the verification equation no longer holds (assuming valid group parameters)."
+        "vi": "REJECT trong thí nghiệm thông thường vì phương trình xác minh không còn đúng (với tham số nhóm hợp lệ).\n\nĐã đối chiếu: Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11.",
+        "en": "The proof is REJECTED in the ordinary test because the verification equation no longer holds (assuming valid group parameters).\n\nChecked against: Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TongHopLyThuyet_Slide11_Kem60CauOnTap.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 11 (Session11-slides.pdf) và phiếu Lab 11",
+          "en": "Session 11 slides (Session11-slides.pdf) and Lab 11 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",

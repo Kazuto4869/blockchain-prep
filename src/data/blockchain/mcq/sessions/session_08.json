@@ -85,14 +85,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "External call chuyển ETH xảy ra trước khi cập nhật balances; callback có thể gọi lại withdraw khi số dư cũ còn tồn tại.",
-        "en": "An external call that transfers ETH occurs before the balance is updated. The recipient's callback can call withdraw() again while the old balance is still present."
+        "vi": "External call chuyển ETH xảy ra trước khi cập nhật balances; callback có thể gọi lại withdraw khi số dư cũ còn tồn tại.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "An external call that transfers ETH occurs before the balance is updated. The recipient's callback can call withdraw() again while the old balance is still present.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -170,14 +174,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Checks (kiểm tra) → Effects (cập nhật state) → Interactions (gọi hợp đồng ngoài/chuyển tiền).",
-        "en": "Checks → Effects (update state) → Interactions (call external contracts or transfer funds)."
+        "vi": "Checks (kiểm tra) → Effects (cập nhật state) → Interactions (gọi hợp đồng ngoài/chuyển tiền).\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Checks → Effects (update state) → Interactions (call external contracts or transfer funds).\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -255,14 +263,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Bất kỳ ai cũng có thể đổi owner và chiếm các quyền quản trị liên quan.",
-        "en": "Anyone can change the owner and take over the related administrative permissions."
+        "vi": "Bất kỳ ai cũng có thể đổi owner và chiếm các quyền quản trị liên quan.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Anyone can change the owner and take over the related administrative permissions.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -340,14 +352,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Mặc định kiểm tra và revert nếu overflow/underflow; ngoại lệ trong unchecked.",
-        "en": "It checks for overflow and underflow and reverts by default, except inside unchecked blocks."
+        "vi": "Mặc định kiểm tra và revert nếu overflow/underflow; ngoại lệ trong unchecked.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "It checks for overflow and underflow and reverts by default, except inside unchecked blocks.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -425,14 +441,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Giá spot dễ bị thao túng khi thanh khoản thấp hoặc qua giao dịch lớn; oracle sai kéo theo vay/thanh lý sai.",
-        "en": "A spot price can be manipulated through large trades or low liquidity. An incorrect price can cause incorrect borrowing limits or liquidations."
+        "vi": "Giá spot dễ bị thao túng khi thanh khoản thấp hoặc qua giao dịch lớn; oracle sai kéo theo vay/thanh lý sai.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "A spot price can be manipulated through large trades or low liquidity. An incorrect price can cause incorrect borrowing limits or liquidations.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -510,14 +530,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Nonce, deadline, chainId, verifying contract/domain EIP-712 và ràng buộc nội dung ký.",
-        "en": "Nonce, deadline, chainId, verifying contract/EIP-712 domain and restrictions on the signed message."
+        "vi": "Nonce, deadline, chainId, verifying contract/domain EIP-712 và ràng buộc nội dung ký.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Nonce, deadline, chainId, verifying contract/EIP-712 domain and restrictions on the signed message.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -595,14 +619,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Assets, actors, trust assumptions, invariants (Session 8, slide Threat modeling).",
-        "en": "Assets, actors, trust assumptions and invariants (Session 8, Threat Modeling slide)."
+        "vi": "Assets, actors, trust assumptions, invariants (Session 8, slide Threat modeling).\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Assets, actors, trust assumptions and invariants (Session 8, Threat Modeling slide).\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -680,14 +708,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Công cụ phân tích tĩnh Solidity của Trail of Bits, phát hiện mẫu lỗi không cần thực thi contract.",
-        "en": "A Solidity static-analysis tool from Trail of Bits that detects code patterns and potential vulnerabilities without executing the contract."
+        "vi": "Công cụ phân tích tĩnh Solidity của Trail of Bits, phát hiện mẫu lỗi không cần thực thi contract.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "A Solidity static-analysis tool from Trail of Bits that detects code patterns and potential vulnerabilities without executing the contract.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -765,14 +797,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Audit chỉ bao phủ phạm vi, phiên bản code, thời gian và giả định nhất định; không bảo đảm không còn lỗi.",
-        "en": "An audit covers a defined scope, code version, time and set of assumptions. It does not guarantee that no vulnerabilities remain."
+        "vi": "Audit chỉ bao phủ phạm vi, phiên bản code, thời gian và giả định nhất định; không bảo đảm không còn lỗi.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "An audit covers a defined scope, code version, time and set of assumptions. It does not guarantee that no vulnerabilities remain.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -850,14 +886,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Khoảng 514.000 ETH bị đóng băng do thư viện multisig bị vô hiệu hóa (khác sự cố đánh cắp Parity trước đó).",
-        "en": "Approximately 514,000 ETH became frozen because the multisig library was disabled. This was different from the earlier Parity theft incident."
+        "vi": "Khoảng 514.000 ETH bị đóng băng do thư viện multisig bị vô hiệu hóa (khác sự cố đánh cắp Parity trước đó).\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Approximately 514,000 ETH became frozen because the multisig library was disabled. This was different from the earlier Parity theft incident.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -935,14 +975,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Callback của bên nhận có thể gọi lại withdraw trước khi balances được cập nhật, làm rút nhiều lần trên cùng số dư; phòng bằng CEI/guard.",
-        "en": "The recipient's callback can call withdraw() again before balances is updated, allowing multiple withdrawals against the same old balance. CEI and a reentrancy guard prevent this."
+        "vi": "Callback của bên nhận có thể gọi lại withdraw trước khi balances được cập nhật, làm rút nhiều lần trên cùng số dư; phòng bằng CEI/guard.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "The recipient's callback can call withdraw() again before balances is updated, allowing multiple withdrawals against the same old balance. CEI and a reentrancy guard prevent this.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1020,14 +1064,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Khóa tái nhập để ngăn gọi lồng vào hàm được bảo vệ trong cùng luồng thực thi.",
-        "en": "It blocks reentrant calls into a protected function during the same execution flow."
+        "vi": "Khóa tái nhập để ngăn gọi lồng vào hàm được bảo vệ trong cùng luồng thực thi.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "It blocks reentrant calls into a protected function during the same execution flow.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1105,14 +1153,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "tx.origin luôn là EOA gốc; hợp đồng trung gian có thể gọi thay người dùng, vượt kiểm tra nếu chỉ kiểm tra tx.origin.",
-        "en": "tx.origin remains the original EOA. A malicious intermediary contract can call the target on the user's behalf and bypass a check that relies only on tx.origin."
+        "vi": "tx.origin luôn là EOA gốc; hợp đồng trung gian có thể gọi thay người dùng, vượt kiểm tra nếu chỉ kiểm tra tx.origin.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "tx.origin remains the original EOA. A malicious intermediary contract can call the target on the user's behalf and bypass a check that relies only on tx.origin.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1190,14 +1242,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Tắt kiểm tra overflow/underflow cho phép toán trong khối; số nguyên có thể wrap-around.",
-        "en": "It disables overflow/underflow checks for arithmetic inside the block; integers can wrap around."
+        "vi": "Tắt kiểm tra overflow/underflow cho phép toán trong khối; số nguyên có thể wrap-around.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "It disables overflow/underflow checks for arithmetic inside the block; integers can wrap around.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1275,14 +1331,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Nhiều nguồn giá độc lập, TWAP, kiểm tra độ mới/biên độ, circuit breaker.",
-        "en": "Use multiple independent price sources, TWAP, freshness/deviation checks and circuit breakers."
+        "vi": "Nhiều nguồn giá độc lập, TWAP, kiểm tra độ mới/biên độ, circuit breaker.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Use multiple independent price sources, TWAP, freshness/deviation checks and circuit breakers.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1360,14 +1420,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Mã đích chạy trong storage của hợp đồng gọi và có thể sửa owner/số dư hoặc trạng thái quan trọng.",
-        "en": "The target code executes in the caller's storage context and may modify the caller's owner, balances or other critical state."
+        "vi": "Mã đích chạy trong storage của hợp đồng gọi và có thể sửa owner/số dư hoặc trạng thái quan trọng.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "The target code executes in the caller's storage context and may modify the caller's owner, balances or other critical state.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1445,14 +1509,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Thuộc tính an toàn phải luôn đúng sau mọi trạng thái hợp lệ của hợp đồng.",
-        "en": "A safety property that must remain true in every valid contract state."
+        "vi": "Thuộc tính an toàn phải luôn đúng sau mọi trạng thái hợp lệ của hợp đồng.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "A safety property that must remain true in every valid contract state.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1530,14 +1598,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "slither .",
-        "en": "slither ."
+        "vi": "slither .\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "slither .\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1615,14 +1687,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Scope, commit/phiên bản, thời điểm, phương pháp, giả định và các phần ngoài phạm vi.",
-        "en": "Scope, commit/version, timing, methods, assumptions and excluded components."
+        "vi": "Scope, commit/phiên bản, thời điểm, phương pháp, giả định và các phần ngoài phạm vi.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Scope, commit/version, timing, methods, assumptions and excluded components.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1700,14 +1776,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Khóa validator/đa chữ ký bridge bị chiếm quyền, cho phép phê duyệt rút trái phép.",
-        "en": "Validator/bridge multisignature keys were compromised, allowing unauthorized withdrawals to be approved."
+        "vi": "Khóa validator/đa chữ ký bridge bị chiếm quyền, cho phép phê duyệt rút trái phép.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Validator/bridge multisignature keys were compromised, allowing unauthorized withdrawals to be approved.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1785,14 +1865,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Callback gọi vào hàm khác dùng chung state khi state chưa nhất quán, dù hàm gốc đã được bảo vệ riêng.",
-        "en": "A callback calls a different function that uses shared state while that state is still inconsistent, even if the original function has its own protection."
+        "vi": "Callback gọi vào hàm khác dùng chung state khi state chưa nhất quán, dù hàm gốc đã được bảo vệ riêng.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "A callback calls a different function that uses shared state while that state is still inconsistent, even if the original function has its own protection.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1870,14 +1954,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Ghi quyền nhận tiền rồi để từng người chủ động claim, thay vì lặp gửi cho tất cả.",
-        "en": "Record each user's entitlement and let each user claim the funds themselves, rather than looping through all users and sending funds to them."
+        "vi": "Ghi quyền nhận tiền rồi để từng người chủ động claim, thay vì lặp gửi cho tất cả.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Record each user's entitlement and let each user claim the funds themselves, rather than looping through all users and sending funds to them.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1955,14 +2043,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "msg.sender là caller trực tiếp; tx.origin là EOA bắt đầu giao dịch.",
-        "en": "msg.sender is the immediate caller; tx.origin is the EOA that initiated the transaction."
+        "vi": "msg.sender là caller trực tiếp; tx.origin là EOA bắt đầu giao dịch.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "msg.sender is the immediate caller; tx.origin is the EOA that initiated the transaction.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2040,14 +2132,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "0 (wrap-around modulo 256, nếu không dùng thư viện kiểm tra).",
-        "en": "It could wrap around to 0 (modulo 256), if no checked-arithmetic library was used."
+        "vi": "0 (wrap-around modulo 256, nếu không dùng thư viện kiểm tra).\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "It could wrap around to 0 (modulo 256), if no checked-arithmetic library was used.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2125,14 +2221,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Kẻ tìm MEV đặt giao dịch trước và sau lệnh nạn nhân, làm giá thực hiện bất lợi và hưởng chênh lệch; giảm slippage tolerance và dùng bảo vệ MEV.",
-        "en": "An MEV searcher places a transaction before and another after the victim's swap, making the victim's execution price worse and capturing the difference. Lower slippage tolerance and MEV protection can reduce the risk."
+        "vi": "Kẻ tìm MEV đặt giao dịch trước và sau lệnh nạn nhân, làm giá thực hiện bất lợi và hưởng chênh lệch; giảm slippage tolerance và dùng bảo vệ MEV.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "An MEV searcher places a transaction before and another after the victim's swap, making the victim's execution price worse and capturing the difference. Lower slippage tolerance and MEV protection can reduce the risk.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2210,14 +2310,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Low-level call có thể trả false mà không tự revert; bỏ qua kết quả có thể làm state và thanh toán không nhất quán.",
-        "en": "A low-level call can return false without automatically reverting. Ignoring the result may leave state and payment inconsistent."
+        "vi": "Low-level call có thể trả false mà không tự revert; bỏ qua kết quả có thể làm state và thanh toán không nhất quán.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "A low-level call can return false without automatically reverting. Ignoring the result may leave state and payment inconsistent.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2295,14 +2399,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Trong lab không có ETH gửi cưỡng bức: sum(balances) == address(bank).balance (Session 8, slide Invariant example).",
-        "en": "In the lab model without forced ETH transfers: sum(balances) == address(bank).balance (Session 8, invariant example slide)."
+        "vi": "Trong lab không có ETH gửi cưỡng bức: sum(balances) == address(bank).balance (Session 8, slide Invariant example).\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "In the lab model without forced ETH transfers: sum(balances) == address(bank).balance (Session 8, invariant example slide).\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2380,14 +2488,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Sinh nhiều đầu vào ngẫu nhiên/biên để tìm tình huống làm vi phạm thuộc tính hoặc assertion.",
-        "en": "Generating many random and boundary inputs to find cases that violate a property or assertion."
+        "vi": "Sinh nhiều đầu vào ngẫu nhiên/biên để tìm tình huống làm vi phạm thuộc tính hoặc assertion.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Generating many random and boundary inputs to find cases that violate a property or assertion.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2465,14 +2577,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Khuyến khích báo cáo lỗ hổng có trách nhiệm và trao thưởng theo phạm vi công bố.",
-        "en": "Responsible vulnerability disclosure in exchange for rewards under a published scope and policy."
+        "vi": "Khuyến khích báo cáo lỗ hổng có trách nhiệm và trao thưởng theo phạm vi công bố.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Responsible vulnerability disclosure in exchange for rewards under a published scope and policy.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2550,14 +2666,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Lỗi xác minh thông điệp/chữ ký của guardian khiến tài sản đại diện được mint không có bảo chứng hợp lệ.",
-        "en": "A flaw in guardian-message/signature verification allowed representative assets to be minted without valid backing."
+        "vi": "Lỗi xác minh thông điệp/chữ ký của guardian khiến tài sản đại diện được mint không có bảo chứng hợp lệ.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "A flaw in guardian-message/signature verification allowed representative assets to be minted without valid backing.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2635,14 +2755,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Reentrancy.",
-        "en": "Reentrancy."
+        "vi": "Reentrancy.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Reentrancy.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2720,14 +2844,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Đặt balances[msg.sender] = 0 (hoặc giảm số dư) trước external call.",
-        "en": "Set balances[msg.sender] = 0 (or reduce the balance) before the external call."
+        "vi": "Đặt balances[msg.sender] = 0 (hoặc giảm số dư) trước external call.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Set balances[msg.sender] = 0 (or reduce the balance) before the external call.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2805,14 +2933,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Người ngoài có thể gọi initializer trước và chiếm quyền owner/role, nếu proxy chưa được khởi tạo đúng.",
-        "en": "An external party may call the initializer first and take ownership or roles if the proxy has not been initialized correctly."
+        "vi": "Người ngoài có thể gọi initializer trước và chiếm quyền owner/role, nếu proxy chưa được khởi tạo đúng.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "An external party may call the initializer first and take ownership or roles if the proxy has not been initialized correctly.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2890,14 +3022,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Chia nguyên làm mất phần lẻ (làm tròn về 0), có thể gây sai số hoặc thao túng giá trị nếu thứ tự tính không đúng.",
-        "en": "Integer division discards the fractional part (rounds toward zero), which can cause errors or value manipulation if calculations are ordered incorrectly."
+        "vi": "Chia nguyên làm mất phần lẻ (làm tròn về 0), có thể gây sai số hoặc thao túng giá trị nếu thứ tự tính không đúng.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Integer division discards the fractional part (rounds toward zero), which can cause errors or value manipulation if calculations are ordered incorrectly.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2975,14 +3111,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Giới hạn slippage, deadline, dùng private/protected order flow hoặc cơ chế batch auction phù hợp.",
-        "en": "Set reasonable slippage limits and deadlines, use private/protected order flow, or use suitable batch-auction mechanisms."
+        "vi": "Giới hạn slippage, deadline, dùng private/protected order flow hoặc cơ chế batch auction phù hợp.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Set reasonable slippage limits and deadlines, use private/protected order flow, or use suitable batch-auction mechanisms.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3060,14 +3200,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Chi phí tăng theo số người, có thể vượt block gas limit; một người nhận lỗi cũng có thể làm toàn bộ vòng lặp revert.",
-        "en": "Its cost grows with the number of users and may exceed the block gas limit. A single recipient failure may also revert the entire loop."
+        "vi": "Chi phí tăng theo số người, có thể vượt block gas limit; một người nhận lỗi cũng có thể làm toàn bộ vòng lặp revert.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Its cost grows with the number of users and may exceed the block gas limit. A single recipient failure may also revert the entire loop.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3145,14 +3289,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Để xác định ai/cái gì được tin, các điểm có thể bị kiểm soát và thiết kế quyền, test, invariant đúng.",
-        "en": "This identifies who or what is trusted, which components could be compromised, and how permissions, tests and invariants should be designed."
+        "vi": "Để xác định ai/cái gì được tin, các điểm có thể bị kiểm soát và thiết kế quyền, test, invariant đúng.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "This identifies who or what is trusted, which components could be compromised, and how permissions, tests and invariants should be designed.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3230,14 +3378,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Invariant test kiểm tra thuộc tính sau chuỗi lời gọi ngẫu nhiên và nhiều trạng thái; property test đơn giản thường tập trung vào một thao tác/đầu vào.",
-        "en": "Invariant testing checks properties after sequences of randomized calls across many states. A simple property test often focuses on one operation or input at a time."
+        "vi": "Invariant test kiểm tra thuộc tính sau chuỗi lời gọi ngẫu nhiên và nhiều trạng thái; property test đơn giản thường tập trung vào một thao tác/đầu vào.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Invariant testing checks properties after sequences of randomized calls across many states. A simple property test often focuses on one operation or input at a time.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3315,14 +3467,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Theo dõi event và giao dịch, cảnh báo invariant bị vi phạm, thay đổi quyền, giá bất thường; có quy trình phản ứng sự cố.",
-        "en": "Monitoring events and transactions, alerts for violated invariants, permission changes and abnormal prices, plus an incident-response procedure."
+        "vi": "Theo dõi event và giao dịch, cảnh báo invariant bị vi phạm, thay đổi quyền, giá bất thường; có quy trình phản ứng sự cố.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Monitoring events and transactions, alerts for violated invariants, permission changes and abnormal prices, plus an incident-response procedure.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3400,14 +3556,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Cùng bài tấn công phải revert, không thể rút cạn quỹ (Session 8, Lab 8).",
-        "en": "The same attack should revert and must not drain the funds (Session 8, Lab 8)."
+        "vi": "Cùng bài tấn công phải revert, không thể rút cạn quỹ (Session 8, Lab 8).\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "The same attack should revert and must not drain the funds (Session 8, Lab 8).\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3485,14 +3645,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Một view có thể đọc state tạm thời không nhất quán trong callback; giao thức khác dùng dữ liệu đó để ra quyết định sai.",
-        "en": "A view function may read temporarily inconsistent state during a callback. Another protocol may use that data and make an incorrect decision."
+        "vi": "Một view có thể đọc state tạm thời không nhất quán trong callback; giao thức khác dùng dữ liệu đó để ra quyết định sai.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "A view function may read temporarily inconsistent state during a callback. Another protocol may use that data and make an incorrect decision.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3570,14 +3734,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "CEI giảm cửa sổ state không nhất quán; guard bổ sung lớp phòng thủ khi có callback và luồng phức tạp.",
-        "en": "CEI reduces the window of inconsistent state; the guard adds another layer of protection for callbacks and complex execution flows."
+        "vi": "CEI giảm cửa sổ state không nhất quán; guard bổ sung lớp phòng thủ khi có callback và luồng phức tạp.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "CEI reduces the window of inconsistent state; the guard adds another layer of protection for callbacks and complex execution flows.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3655,14 +3823,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Least privilege, kiểm tra msg.sender/role, bảo vệ initializer và quyền admin; multisig/timelock cho quyền nhạy cảm.",
-        "en": "Apply least privilege, check msg.sender/roles, protect initializers and admin permissions, and use multisig/timelock for sensitive powers."
+        "vi": "Least privilege, kiểm tra msg.sender/role, bảo vệ initializer và quyền admin; multisig/timelock cho quyền nhạy cảm.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Apply least privilege, check msg.sender/roles, protect initializers and admin permissions, and use multisig/timelock for sensitive powers.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3740,14 +3912,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Kiểm tra overflow/underflow, làm tròn, scale/decimals, chia cho 0 và thứ tự nhân chia; chỉ dùng unchecked khi có chứng minh giới hạn.",
-        "en": "Overflow/underflow, rounding, scale/decimals, division by zero and the order of multiplication/division. Use unchecked only when bounds are proven."
+        "vi": "Kiểm tra overflow/underflow, làm tròn, scale/decimals, chia cho 0 và thứ tự nhân chia; chỉ dùng unchecked khi có chứng minh giới hạn.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Overflow/underflow, rounding, scale/decimals, division by zero and the order of multiplication/division. Use unchecked only when bounds are proven.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3825,14 +4001,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Flash loan cung cấp vốn lớn tạm thời, có thể làm giá spot biến động trong một giao dịch; phòng bằng oracle độc lập/TWAP.",
-        "en": "A flash loan provides large temporary capital that can move a spot price within one transaction. Independent oracles and TWAP can reduce this risk."
+        "vi": "Flash loan cung cấp vốn lớn tạm thời, có thể làm giá spot biến động trong một giao dịch; phòng bằng oracle độc lập/TWAP.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "A flash loan provides large temporary capital that can move a spot price within one transaction. Independent oracles and TWAP can reduce this risk.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3910,14 +4090,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Validator có khả năng ảnh hưởng timestamp, lựa chọn/thao túng một phần kết quả; dữ liệu cũng có thể dự đoán được, không đủ cho ngẫu nhiên bảo mật.",
-        "en": "Validators can influence timestamps and parts of block selection; the values may also be predictable. They are not sufficiently secure sources of randomness."
+        "vi": "Validator có khả năng ảnh hưởng timestamp, lựa chọn/thao túng một phần kết quả; dữ liệu cũng có thể dự đoán được, không đủ cho ngẫu nhiên bảo mật.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Validators can influence timestamps and parts of block selection; the values may also be predictable. They are not sufficiently secure sources of randomness.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3995,14 +4179,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Thiết kế/threat modeling, property/invariant tests, formal verification và monitoring.",
-        "en": "Design and threat modeling, property/invariant testing, formal verification and monitoring."
+        "vi": "Thiết kế/threat modeling, property/invariant tests, formal verification và monitoring.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Design and threat modeling, property/invariant testing, formal verification and monitoring.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4080,14 +4268,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Chứng minh code thỏa đặc tả toán học đã viết, trong mô hình/giả định được xác định.",
-        "en": "That code satisfies a written mathematical specification within a defined model and set of assumptions."
+        "vi": "Chứng minh code thỏa đặc tả toán học đã viết, trong mô hình/giả định được xác định.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "That code satisfies a written mathematical specification within a defined model and set of assumptions.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4165,14 +4357,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Threat model → static analysis (Slither) → fuzz/invariant → audit → bug bounty → monitor (Session 8, mục tiêu học tập).",
-        "en": "Threat model → static analysis (Slither) → fuzz/invariant testing → audit → bug bounty → monitoring (Session 8 learning objectives)."
+        "vi": "Threat model → static analysis (Slither) → fuzz/invariant → audit → bug bounty → monitor (Session 8, mục tiêu học tập).\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Threat model → static analysis (Slither) → fuzz/invariant testing → audit → bug bounty → monitoring (Session 8 learning objectives).\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4250,14 +4446,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Chỉ kiểm thử trên môi trường sở hữu/được ủy quyền; tuân thủ phạm vi, báo cáo có trách nhiệm, không khai thác tài sản thật.",
-        "en": "Test only in environments you own or are authorized to test; respect the scope, disclose responsibly and do not exploit real assets."
+        "vi": "Chỉ kiểm thử trên môi trường sở hữu/được ủy quyền; tuân thủ phạm vi, báo cáo có trách nhiệm, không khai thác tài sản thật.\n\nĐã đối chiếu: Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08.",
+        "en": "Test only in environments you own or are authorized to test; respect the scope, disclose responsibly and do not exploit real assets.\n\nChecked against: Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi8_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 8 (Session08-slides.pdf) và phiếu Lab 08",
+          "en": "Session 8 slides (Session08-slides.pdf) and Lab 08 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",

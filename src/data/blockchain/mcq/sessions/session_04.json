@@ -85,14 +85,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Trạng thái là tập các đầu ra giao dịch chưa được chi tiêu (UTXO), mỗi UTXO có giá trị và điều kiện khóa.",
-        "en": "As a set of unspent transaction outputs (UTXOs), each with a value and locking condition."
+        "vi": "Trạng thái là tập các đầu ra giao dịch chưa được chi tiêu (UTXO), mỗi UTXO có giá trị và điều kiện khóa.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "As a set of unspent transaction outputs (UTXOs), each with a value and locking condition.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -170,14 +174,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Để việc thực thi có giới hạn, dễ dự đoán, giảm nguy cơ vòng lặp vô hạn và DoS.",
-        "en": "To keep execution bounded and predictable, reduce the risk of infinite loops and limit denial-of-service attacks."
+        "vi": "Để việc thực thi có giới hạn, dễ dự đoán, giảm nguy cơ vòng lặp vô hạn và DoS.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "To keep execution bounded and predictable, reduce the risk of infinite loops and limit denial-of-service attacks.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -255,14 +263,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Tách witness (chữ ký/dữ liệu mở khóa) khỏi phần tính txid, hạn chế thay đổi txid do sửa witness.",
-        "en": "It separates witness data (signatures/unlocking data) from the portion used to calculate the txid, limiting txid changes caused by witness modifications."
+        "vi": "Tách witness (chữ ký/dữ liệu mở khóa) khỏi phần tính txid, hạn chế thay đổi txid do sửa witness.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "It separates witness data (signatures/unlocking data) from the portion used to calculate the txid, limiting txid changes caused by witness modifications.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -340,14 +352,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "141 × 10 = 1.410 satoshi (0,00001410 BTC).",
-        "en": "141 × 10 = 1,410 satoshis (0.00001410 BTC)."
+        "vi": "141 × 10 = 1.410 satoshi (0,00001410 BTC).\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "141 × 10 = 1,410 satoshis (0.00001410 BTC).\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -425,14 +441,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "80 byte: version (4), previous block hash (32), Merkle root (32), timestamp (4), nBits (4), nonce (4).",
-        "en": "80 bytes: version (4), previous block hash (32), Merkle root (32), timestamp (4), nBits (4) and nonce (4)."
+        "vi": "80 byte: version (4), previous block hash (32), Merkle root (32), timestamp (4), nBits (4), nonce (4).\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "80 bytes: version (4), previous block hash (32), Merkle root (32), timestamp (4), nBits (4) and nonce (4).\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -510,14 +530,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "3,125 BTC/block, chưa tính phí giao dịch.",
-        "en": "3.125 BTC per block, excluding transaction fees."
+        "vi": "3,125 BTC/block, chưa tính phí giao dịch.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "3.125 BTC per block, excluding transaction fees.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -595,14 +619,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Chuỗi hợp lệ có tổng Proof of Work tích lũy lớn nhất (chainwork), không chỉ nhiều block nhất.",
-        "en": "The valid chain with the greatest accumulated Proof of Work (chainwork), not simply the chain with the most blocks."
+        "vi": "Chuỗi hợp lệ có tổng Proof of Work tích lũy lớn nhất (chainwork), không chỉ nhiều block nhất.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "The valid chain with the greatest accumulated Proof of Work (chainwork), not simply the chain with the most blocks.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -680,14 +708,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Kẻ tấn công có thể tạo nhánh thay thế chứa giao dịch xung đột do chính mình ký; khi nhánh có chainwork lớn hơn, giao dịch trước có thể bị đảo ngược.",
-        "en": "The attacker could create an alternative branch containing a conflicting transaction signed by the attacker. If that branch accumulates more chainwork, the earlier transaction may be reversed."
+        "vi": "Kẻ tấn công có thể tạo nhánh thay thế chứa giao dịch xung đột do chính mình ký; khi nhánh có chainwork lớn hơn, giao dịch trước có thể bị đảo ngược.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "The attacker could create an alternative branch containing a conflicting transaction signed by the attacker. If that branch accumulates more chainwork, the earlier transaction may be reversed.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -765,14 +797,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "N ≥ 3f + 1.",
-        "en": "N ≥ 3f + 1."
+        "vi": "N ≥ 3f + 1.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "N ≥ 3f + 1.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -850,14 +886,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Payment channel: các bên trao đổi commitment transaction đã ký ngoài chuỗi, chỉ mở/đóng hoặc xử lý tranh chấp trên chuỗi.",
-        "en": "Payment channels: the parties exchange signed commitment transactions off-chain; only opening, closing or dispute resolution needs on-chain transactions."
+        "vi": "Payment channel: các bên trao đổi commitment transaction đã ký ngoài chuỗi, chỉ mở/đóng hoặc xử lý tranh chấp trên chuỗi.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Payment channels: the parties exchange signed commitment transactions off-chain; only opening, closing or dispute resolution needs on-chain transactions.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -935,14 +975,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "0,8 − 0,5 − 0,0001 = 0,2999 BTC tiền thối.",
-        "en": "0.8 − 0.5 − 0.0001 = 0.2999 BTC as change."
+        "vi": "0,8 − 0,5 − 0,0001 = 0,2999 BTC tiền thối.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "0.8 − 0.5 − 0.0001 = 0.2999 BTC as change.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1020,14 +1064,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Chữ ký hợp lệ và public key khớp public-key hash trong locking script.",
-        "en": "A valid signature and a public key matching the public-key hash in the locking script."
+        "vi": "Chữ ký hợp lệ và public key khớp public-key hash trong locking script.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "A valid signature and a public key matching the public-key hash in the locking script.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1105,14 +1153,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Weight = 4 × stripped size + witness size = 3 × stripped size + total size; vsize = ceil(weight/4).",
-        "en": "Weight = 4 × stripped size + witness size = 3 × stripped size + total size; vsize = ceil(weight/4)."
+        "vi": "Weight = 4 × stripped size + witness size = 3 × stripped size + total size; vsize = ceil(weight/4).\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Weight = 4 × stripped size + witness size = 3 × stripped size + total size; vsize = ceil(weight/4).\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1190,14 +1242,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Mức cạnh tranh blockspace/mempool và mức ưu tiên xác nhận; tổng phí = feerate × vsize.",
-        "en": "Competition for block space in the mempool and the desired confirmation priority. Total fee = feerate × vsize."
+        "vi": "Mức cạnh tranh blockspace/mempool và mức ưu tiên xác nhận; tổng phí = feerate × vsize.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Competition for block space in the mempool and the desired confirmation priority. Total fee = feerate × vsize.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1227,8 +1283,8 @@
             "en": "The target increases (hashes become easier to find) and difficulty decreases."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 35: “Nếu 2.016 block được đào chậm hơn dự kiến, target và độ khó thay đổi thế nào?”. Nó không trả lời yêu cầu hiện tại: “Nêu điều kiện PoW đối với double-SHA256 của block header.”. Điểm đúng cần chọn là: SHA256(SHA256(header)) được diễn giải thành số nguyên ≤ target.",
-            "en": "This option describes the topic of Q35: “If 2,016 blocks are mined more slowly than expected, how do the target and difficulty change?”. It does not answer the current question: “State the PoW condition for the double-SHA256 hash of a block header.”. The relevant answer is: SHA256(SHA256(header)), interpreted as an integer, must be less than or equal to the target."
+            "vi": "Phương án này mô tả nội dung của câu 35: “Nếu 2.016 block được đào chậm hơn dự kiến, target và độ khó thay đổi thế nào?”. Nó không trả lời yêu cầu hiện tại: “Nêu điều kiện PoW đối với double-SHA256 của block header.”. Điểm đúng cần chọn là: SHA256(SHA256(header)) được diễn giải thành số nguyên < target.",
+            "en": "This option describes the topic of Q35: “If 2,016 blocks are mined more slowly than expected, how do the target and difficulty change?”. It does not answer the current question: “State the PoW condition for the double-SHA256 hash of a block header.”. The relevant answer is: SHA256(SHA256(header)), interpreted as an integer, must be below the target."
           },
           "id": "A",
           "origin_question_id": "S04-Q35"
@@ -1236,12 +1292,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "SHA256(SHA256(header)) được diễn giải thành số nguyên ≤ target.",
-            "en": "SHA256(SHA256(header)), interpreted as an integer, must be less than or equal to the target."
+            "vi": "SHA256(SHA256(header)) được diễn giải thành số nguyên < target.",
+            "en": "SHA256(SHA256(header)), interpreted as an integer, must be below the target."
           },
           "analysis": {
-            "vi": "Đúng. SHA256(SHA256(header)) được diễn giải thành số nguyên ≤ target.",
-            "en": "Correct. SHA256(SHA256(header)), interpreted as an integer, must be less than or equal to the target."
+            "vi": "Đúng. SHA256(SHA256(header)) được diễn giải thành số nguyên < target.",
+            "en": "Correct. SHA256(SHA256(header)), interpreted as an integer, must be below the target."
           },
           "id": "B",
           "origin_question_id": null
@@ -1253,8 +1309,8 @@
             "en": "Reverse displayed txid byte order to internal order if required; concatenate hashes in transaction order; double-SHA256 each pair; duplicate the final node if the number is odd;"
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 50: “Trong Lab 4.3, cần lưu ý gì khi dựng Merkle root từ txid Bitcoin?”. Nó không trả lời yêu cầu hiện tại: “Nêu điều kiện PoW đối với double-SHA256 của block header.”. Điểm đúng cần chọn là: SHA256(SHA256(header)) được diễn giải thành số nguyên ≤ target.",
-            "en": "This option describes the topic of Q50: “What should be considered when constructing a Merkle root from Bitcoin txids in Lab 4.3?”. It does not answer the current question: “State the PoW condition for the double-SHA256 hash of a block header.”. The relevant answer is: SHA256(SHA256(header)), interpreted as an integer, must be less than or equal to the target."
+            "vi": "Phương án này mô tả nội dung của câu 50: “Trong Lab 4.3, cần lưu ý gì khi dựng Merkle root từ txid Bitcoin?”. Nó không trả lời yêu cầu hiện tại: “Nêu điều kiện PoW đối với double-SHA256 của block header.”. Điểm đúng cần chọn là: SHA256(SHA256(header)) được diễn giải thành số nguyên < target.",
+            "en": "This option describes the topic of Q50: “What should be considered when constructing a Merkle root from Bitcoin txids in Lab 4.3?”. It does not answer the current question: “State the PoW condition for the double-SHA256 hash of a block header.”. The relevant answer is: SHA256(SHA256(header)), interpreted as an integer, must be below the target."
           },
           "id": "C",
           "origin_question_id": "S04-Q50"
@@ -1266,8 +1322,8 @@
             "en": "Execution must finish without error, the final stack must contain a true value, and the applicable script/consensus conditions must be satisfied."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 42: “Điều kiện kết thúc hợp lệ của Bitcoin Script là gì?”. Nó không trả lời yêu cầu hiện tại: “Nêu điều kiện PoW đối với double-SHA256 của block header.”. Điểm đúng cần chọn là: SHA256(SHA256(header)) được diễn giải thành số nguyên ≤ target.",
-            "en": "This option describes the topic of Q42: “What is the valid termination condition for Bitcoin Script?”. It does not answer the current question: “State the PoW condition for the double-SHA256 hash of a block header.”. The relevant answer is: SHA256(SHA256(header)), interpreted as an integer, must be less than or equal to the target."
+            "vi": "Phương án này mô tả nội dung của câu 42: “Điều kiện kết thúc hợp lệ của Bitcoin Script là gì?”. Nó không trả lời yêu cầu hiện tại: “Nêu điều kiện PoW đối với double-SHA256 của block header.”. Điểm đúng cần chọn là: SHA256(SHA256(header)) được diễn giải thành số nguyên < target.",
+            "en": "This option describes the topic of Q42: “What is the valid termination condition for Bitcoin Script?”. It does not answer the current question: “State the PoW condition for the double-SHA256 hash of a block header.”. The relevant answer is: SHA256(SHA256(header)), interpreted as an integer, must be below the target."
           },
           "id": "D",
           "origin_question_id": "S04-Q42"
@@ -1275,14 +1331,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "SHA256(SHA256(header)) được diễn giải thành số nguyên ≤ target.",
-        "en": "SHA256(SHA256(header)), interpreted as an integer, must be less than or equal to the target."
+        "vi": "SHA256(SHA256(header)) được diễn giải thành số nguyên < target.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "SHA256(SHA256(header)), interpreted as an integer, must be below the target.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1360,14 +1420,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "210.000 block (khoảng 4 năm).",
-        "en": "210,000 blocks (approximately four years)."
+        "vi": "210.000 block (khoảng 4 năm).\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "210,000 blocks (approximately four years).\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1445,14 +1509,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Hai miner có thể đào được block hợp lệ gần đồng thời, node nhận theo thứ tự khác nhau; chuỗi phân nhánh tạm thời.",
-        "en": "Two miners may find valid blocks at nearly the same time, and nodes may receive them in different orders, creating a temporary branch."
+        "vi": "Hai miner có thể đào được block hợp lệ gần đồng thời, node nhận theo thứ tự khác nhau; chuỗi phân nhánh tạm thời.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Two miners may find valid blocks at nearly the same time, and nodes may receive them in different orders, creating a temporary branch.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1530,14 +1598,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Vẫn cần chữ ký hợp lệ thỏa điều kiện khóa UTXO; hashrate không cấp private key của người khác.",
-        "en": "Spending still requires a valid signature satisfying the UTXO's locking condition. Hashrate does not provide another person's private key."
+        "vi": "Vẫn cần chữ ký hợp lệ thỏa điều kiện khóa UTXO; hashrate không cấp private key của người khác.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Spending still requires a valid signature satisfying the UTXO's locking condition. Hashrate does not provide another person's private key.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1615,14 +1687,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "BFT: finality xác định khi đủ quorum và điều kiện an toàn. Nakamoto: finality xác suất, tăng theo số xác nhận.",
-        "en": "BFT provides deterministic finality once a quorum and safety conditions are met. Nakamoto consensus provides probabilistic finality that increases with the number of confirmations."
+        "vi": "BFT: finality xác định khi đủ quorum và điều kiện an toàn. Nakamoto: finality xác suất, tăng theo số xác nhận.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "BFT provides deterministic finality once a quorum and safety conditions are met. Nakamoto consensus provides probabilistic finality that increases with the number of confirmations.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1700,14 +1776,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Hashlock và timelock liên kết thanh toán nhiều chặng: cùng bí mật để hoàn tất, timeout cho phép hoàn tiền nếu không thành công.",
-        "en": "Hashlocks and timelocks link multiple payment hops: the same secret completes the payment, while a timeout allows refunds if it fails."
+        "vi": "Hashlock và timelock liên kết thanh toán nhiều chặng: cùng bí mật để hoàn tất, timeout cho phép hoàn tiền nếu không thành công.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Hashlocks and timelocks link multiple payment hops: the same secret completes the payment, while a timeout allows refunds if it fails.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1785,14 +1865,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Txid của giao dịch trước và chỉ số output (vout).",
-        "en": "The txid of the previous transaction and the output index (vout)."
+        "vi": "Txid của giao dịch trước và chỉ số output (vout).\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "The txid of the previous transaction and the output index (vout).\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1870,14 +1954,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Hash của redeem script (HASH160).",
-        "en": "The hash of the redeem script (HASH160)."
+        "vi": "Hash của redeem script (HASH160).\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "The hash of the redeem script (HASH160).\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1955,14 +2043,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "bc1p (mainnet).",
-        "en": "bc1p on mainnet."
+        "vi": "bc1p (mainnet).\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "bc1p on mainnet.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2040,14 +2132,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Tập giao dịch hợp lệ chưa xác nhận mà một node đang lưu; mempool có thể khác nhau giữa node.",
-        "en": "A set of valid but unconfirmed transactions stored by a node. Mempools may differ between nodes."
+        "vi": "Tập giao dịch hợp lệ chưa xác nhận mà một node đang lưu; mempool có thể khác nhau giữa node.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "A set of valid but unconfirmed transactions stored by a node. Mempools may differ between nodes.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2125,14 +2221,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "2.016 block (mục tiêu khoảng 2 tuần).",
-        "en": "2,016 blocks (targeting approximately two weeks)."
+        "vi": "2.016 block (mục tiêu khoảng 2 tuần).\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "2,016 blocks (targeting approximately two weeks).\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2210,14 +2310,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Không làm tăng tốc phát hành dài hạn theo tỷ lệ hashrate: difficulty điều chỉnh để duy trì trung bình 10 phút/block; trợ cấp theo chiều cao block.",
-        "en": "No. Difficulty adjusts to maintain an average of about 10 minutes per block, while the subsidy is determined by block height."
+        "vi": "Không làm tăng tốc phát hành dài hạn theo tỷ lệ hashrate: difficulty điều chỉnh để duy trì trung bình 10 phút/block; trợ cấp theo chiều cao block.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "No. Difficulty adjusts to maintain an average of about 10 minutes per block, while the subsidy is determined by block height.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2295,14 +2399,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Giao dịch càng có nhiều block nối sau thì xác suất bị đảo ngược càng thấp, không có mốc tuyệt đối bất biến.",
-        "en": "The more blocks built on top of a transaction, the lower the probability that it will be reversed; there is no absolute, immediate finality point."
+        "vi": "Giao dịch càng có nhiều block nối sau thì xác suất bị đảo ngược càng thấp, không có mốc tuyệt đối bất biến.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "The more blocks built on top of a transaction, the lower the probability that it will be reversed; there is no absolute, immediate finality point.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2380,14 +2488,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Miner giữ kín block đã đào và công bố có chiến lược để giành lợi thế doanh thu, thay vì công bố ngay.",
-        "en": "A strategy in which a miner withholds mined blocks and publishes them strategically to gain a revenue advantage instead of publishing them immediately."
+        "vi": "Miner giữ kín block đã đào và công bố có chiến lược để giành lợi thế doanh thu, thay vì công bố ngay.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "A strategy in which a miner withholds mined blocks and publishes them strategically to gain a revenue advantage instead of publishing them immediately.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2465,14 +2577,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Propose → Prevote → Precommit → Commit khi đủ >2/3 voting power (nếu không đủ, chuyển round).",
-        "en": "Propose → Prevote → Precommit → Commit when more than two-thirds of voting power is reached. Otherwise, the protocol moves to another round."
+        "vi": "Propose → Prevote → Precommit → Commit khi đủ >2/3 voting power (nếu không đủ, chuyển round).\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Propose → Prevote → Precommit → Commit when more than two-thirds of voting power is reached. Otherwise, the protocol moves to another round.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2639,14 +2755,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Giao dịch đầu tiên trong block, input đặc biệt không tiêu UTXO trước; tạo output trả trợ cấp block và tổng phí cho miner.",
-        "en": "It is the first transaction in a block and has a special input that does not spend a previous UTXO. It creates outputs paying the miner the block subsidy and total transaction fees."
+        "vi": "Giao dịch đầu tiên trong block, input đặc biệt không tiêu UTXO trước; tạo output trả trợ cấp block và tổng phí cho miner.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "It is the first transaction in a block and has a special input that does not spend a previous UTXO. It creates outputs paying the miner the block subsidy and total transaction fees.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2724,14 +2844,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Locking script chứa hash redeem script; khi chi tiêu cung cấp redeem script 2-of-3 và 2 chữ ký hợp lệ.",
-        "en": "The locking script contains the hash of the redeem script. To spend it, the user provides the 2-of-3 redeem script and two valid signatures."
+        "vi": "Locking script chứa hash redeem script; khi chi tiêu cung cấp redeem script 2-of-3 và 2 chữ ký hợp lệ.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "The locking script contains the hash of the redeem script. To spend it, the user provides the 2-of-3 redeem script and two valid signatures.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2809,14 +2933,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Script được chọn, witness đáp ứng script, control block chứa internal key và Merkle path cần thiết để xác minh cam kết.",
-        "en": "The selected script, the witness satisfying that script, and a control block containing the internal key and the required Merkle path."
+        "vi": "Script được chọn, witness đáp ứng script, control block chứa internal key và Merkle path cần thiết để xác minh cam kết.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "The selected script, the witness satisfying that script, and a control block containing the internal key and the required Merkle path.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2894,14 +3022,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Replace-by-Fee: thay giao dịch chưa xác nhận bằng giao dịch xung đột có phí cao hơn theo chính sách node/mempool.",
-        "en": "Replace-by-Fee replaces an unconfirmed transaction with a conflicting transaction paying a higher fee, subject to node/mempool policy."
+        "vi": "Replace-by-Fee: thay giao dịch chưa xác nhận bằng giao dịch xung đột có phí cao hơn theo chính sách node/mempool.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Replace-by-Fee replaces an unconfirmed transaction with a conflicting transaction paying a higher fee, subject to node/mempool policy.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2979,14 +3111,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Target tăng (hash dễ đạt hơn); difficulty giảm.",
-        "en": "The target increases (hashes become easier to find) and difficulty decreases."
+        "vi": "Target tăng (hash dễ đạt hơn); difficulty giảm.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "The target increases (hashes become easier to find) and difficulty decreases.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3064,14 +3200,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Hash đạt target dễ hơn target mạng; pool dùng share để đo đóng góp và phân phối thưởng.",
-        "en": "A hash meeting an easier target than the network target. The pool uses shares to measure miners' contributions and distribute rewards."
+        "vi": "Hash đạt target dễ hơn target mạng; pool dùng share để đo đóng góp và phân phối thưởng.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "A hash meeting an easier target than the network target. The pool uses shares to measure miners' contributions and distribute rewards.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3149,14 +3289,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "6 xác nhận (khoảng 1 giờ), theo slide Buổi 4, số 28.",
-        "en": "6 confirmations (approximately one hour), according to Session 4, slide 28."
+        "vi": "6 xác nhận (khoảng 1 giờ), theo slide Buổi 4, số 28.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "6 confirmations (approximately one hour), according to Session 4, slide 28.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3234,14 +3378,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Phải làm lại PoW từ block bị thay đổi và đuổi/vượt chainwork của chuỗi trung thực đang tiếp tục tăng.",
-        "en": "The attacker must redo PoW from the modified block and catch up with or exceed the honest chain's continuously growing accumulated work."
+        "vi": "Phải làm lại PoW từ block bị thay đổi và đuổi/vượt chainwork của chuỗi trung thực đang tiếp tục tăng.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "The attacker must redo PoW from the modified block and catch up with or exceed the honest chain's continuously growing accumulated work.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3319,14 +3467,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "65/100 online, không đạt >2/3 voting power nếu trọng số bằng nhau; thiếu quorum nên dừng finality.",
-        "en": "Only 65 of 100 validators remain online. With equal voting weights, this is below the required threshold of more than two-thirds, so quorum is not reached."
+        "vi": "65/100 online, không đạt >2/3 voting power nếu trọng số bằng nhau; thiếu quorum nên dừng finality.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Only 65 of 100 validators remain online. With equal voting weights, this is below the required threshold of more than two-thirds, so quorum is not reached.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3404,14 +3556,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Fee = tổng giá trị input − tổng giá trị output.",
-        "en": "Fee = total input value − total output value."
+        "vi": "Fee = tổng giá trị input − tổng giá trị output.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Fee = total input value − total output value.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3489,14 +3645,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Coinbase maturity 100 block giúp hạn chế chi tiêu phần thưởng có thể biến mất khi block bị reorg.",
-        "en": "The 100-block coinbase maturity rule reduces the risk of spending rewards that may disappear if the block is reorganized."
+        "vi": "Coinbase maturity 100 block giúp hạn chế chi tiêu phần thưởng có thể biến mất khi block bị reorg.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "The 100-block coinbase maturity rule reduces the risk of spending rewards that may disappear if the block is reorganized.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3574,14 +3734,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Thực thi không lỗi, stack cuối có giá trị true (và các điều kiện script/consensus tương ứng được thỏa).",
-        "en": "Execution must finish without error, the final stack must contain a true value, and the applicable script/consensus conditions must be satisfied."
+        "vi": "Thực thi không lỗi, stack cuối có giá trị true (và các điều kiện script/consensus tương ứng được thỏa).\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Execution must finish without error, the final stack must contain a true value, and the applicable script/consensus conditions must be satisfied.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3659,14 +3823,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Schnorr signatures trên secp256k1.",
-        "en": "Schnorr signatures on secp256k1."
+        "vi": "Schnorr signatures trên secp256k1.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Schnorr signatures on secp256k1.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3744,14 +3912,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Child Pays For Parent: tạo giao dịch con phí cao chi tiêu output của giao dịch cha; miner xét tổng feerate của package.",
-        "en": "Child Pays For Parent: create a high-fee child transaction spending an output of the parent. Miners consider the package's combined feerate."
+        "vi": "Child Pays For Parent: tạo giao dịch con phí cao chi tiêu output của giao dịch cha; miner xét tổng feerate của package.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Child Pays For Parent: create a high-fee child transaction spending an output of the parent. Miners consider the package's combined feerate.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3829,14 +4001,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Thay đổi extraNonce trong coinbase làm Merkle root đổi; có thể điều chỉnh timestamp hoặc version bits theo quy tắc.",
-        "en": "Change the coinbase extraNonce, which changes the Merkle root; the miner may also adjust the timestamp or version bits as permitted."
+        "vi": "Thay đổi extraNonce trong coinbase làm Merkle root đổi; có thể điều chỉnh timestamp hoặc version bits theo quy tắc.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Change the coinbase extraNonce, which changes the Merkle root; the miner may also adjust the timestamp or version bits as permitted.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3999,14 +4175,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "PoW gắn quyền ảnh hưởng với công việc tính toán/chi phí tài nguyên, không phải số lượng danh tính node.",
-        "en": "PoW ties influence to computational work and resource cost, rather than to the number of node identities."
+        "vi": "PoW gắn quyền ảnh hưởng với công việc tính toán/chi phí tài nguyên, không phải số lượng danh tính node.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "PoW ties influence to computational work and resource cost, rather than to the number of node identities.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4084,14 +4264,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Tấn công đòi chi phí máy móc, điện, cơ hội mất phần thưởng; bảo mật dựa vào chi phí tấn công so với lợi ích.",
-        "en": "An attack requires hardware, electricity and the opportunity cost of forfeited rewards. Security depends on the cost of attack relative to the potential benefit."
+        "vi": "Tấn công đòi chi phí máy móc, điện, cơ hội mất phần thưởng; bảo mật dựa vào chi phí tấn công so với lợi ích.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "An attack requires hardware, electricity and the opportunity cost of forfeited rewards. Security depends on the cost of attack relative to the potential benefit.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4169,14 +4353,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "PBFT dùng tập validator được nhận diện, quorum, truyền thông thường O(n²); PoW mở cho miner, cạnh tranh bằng hash và truyền block, không cần biểu quyết toàn bộ validator.",
-        "en": "PBFT uses a recognized validator set, quorum and typically O(n²) communication. PoW is open to miners competing through hashing and block propagation, without requiring a vote from every validator."
+        "vi": "PBFT dùng tập validator được nhận diện, quorum, truyền thông thường O(n²); PoW mở cho miner, cạnh tranh bằng hash và truyền block, không cần biểu quyết toàn bộ validator.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "PBFT uses a recognized validator set, quorum and typically O(n²) communication. PoW is open to miners competing through hashing and block propagation, without requiring a vote from every validator.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -4241,8 +4429,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "SHA256(SHA256(header)) được diễn giải thành số nguyên ≤ target.",
-            "en": "SHA256(SHA256(header)), interpreted as an integer, must be less than or equal to the target."
+            "vi": "SHA256(SHA256(header)) được diễn giải thành số nguyên < target.",
+            "en": "SHA256(SHA256(header)), interpreted as an integer, must be below the target."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 15: “Nêu điều kiện PoW đối với double-SHA256 của block header.”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.3, cần lưu ý gì khi dựng Merkle root từ txid Bitcoin?”. Điểm đúng cần chọn là: Đảo byte txid hiển thị sang dạng nội bộ nếu cần, nối theo thứ tự giao dịch, double-SHA256 từng cặp; nhân đôi nút lẻ, đảo byte root khi so với hex hiển thị.",
@@ -4254,14 +4442,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Đảo byte txid hiển thị sang dạng nội bộ nếu cần, nối theo thứ tự giao dịch, double-SHA256 từng cặp; nhân đôi nút lẻ, đảo byte root khi so với hex hiển thị.",
-        "en": "Reverse displayed txid byte order to internal order if required; concatenate hashes in transaction order; double-SHA256 each pair; duplicate the final node if the number is odd; and reverse the root bytes when comparing with displayed hexadecimal form."
+        "vi": "Đảo byte txid hiển thị sang dạng nội bộ nếu cần, nối theo thứ tự giao dịch, double-SHA256 từng cặp; nhân đôi nút lẻ, đảo byte root khi so với hex hiển thị.\n\nĐã đối chiếu: Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04.",
+        "en": "Reverse displayed txid byte order to internal order if required; concatenate hashes in transaction order; double-SHA256 each pair; duplicate the final node if the number is odd; and reverse the root bytes when comparing with displayed hexadecimal form.\n\nChecked against: Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 4 (Session04-slides.pdf) và phiếu Lab 04",
+          "en": "Session 4 slides (Session04-slides.pdf) and Lab 04 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",

@@ -153,7 +153,7 @@ function Workspace({ bank }: { bank: Banks }) {
         <Route path="/exam/results" element={<Results {...props} />} />
         <Route path="/about" element={<section className="narrow">
           <h1>{t('about')}</h1>
-          <ul className="limits">{(['coverage', 'labLimit', 'scanLimit', 'distractors', 'keys', 'rubricLimit', 'client', 'codeLimit'] as const)
+          <ul className="limits">{(['coverage', 'labLimit', 'unverifiedLimit', 'scanLimit', 'distractors', 'keys', 'rubricLimit', 'client', 'codeLimit'] as const)
             .map(key => <li key={key}>{t(key)}</li>)}</ul>
           <button onClick={reset}>{t('reset')}</button>
         </section>} />

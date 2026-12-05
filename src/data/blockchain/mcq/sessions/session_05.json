@@ -37,8 +37,8 @@
             "en": "The testnet has low demand, and gas usage is often below the target, causing the base fee to decrease."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 14: “Vì sao base fee quan sát trên TrustKeys rất thấp?”. Nó không trả lời yêu cầu hiện tại: “Chain ID của TrustKeys L1 TestNet là bao nhiêu?”. Điểm đúng cần chọn là: 11968 (Session 7, phần tài liệu tham khảo).",
-            "en": "This option describes the topic of Q14: “Why is the observed base fee on TrustKeys very low?”. It does not answer the current question: “What is the Chain ID of the TrustKeys L1 TestNet?”. The relevant answer is: 11968 (Session 7, reference section)."
+            "vi": "Phương án này mô tả nội dung của câu 14: “Vì sao base fee quan sát trên TrustKeys rất thấp?”. Nó không trả lời yêu cầu hiện tại: “Chain ID của TrustKeys L1 TestNet là bao nhiêu?”. Điểm đúng cần chọn là: 11968 (hex 0x2ec0).",
+            "en": "This option describes the topic of Q14: “Why is the observed base fee on TrustKeys very low?”. It does not answer the current question: “What is the Chain ID of the TrustKeys L1 TestNet?”. The relevant answer is: 11968 (hex 0x2ec0)."
           },
           "id": "A",
           "origin_question_id": "S05-Q14"
@@ -50,8 +50,8 @@
             "en": "It includes the Chain ID in the signed data to prevent replay across chains with different IDs."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 3: “Chain ID trong EIP-155 giúp bảo vệ giao dịch có chữ ký như thế nào?”. Nó không trả lời yêu cầu hiện tại: “Chain ID của TrustKeys L1 TestNet là bao nhiêu?”. Điểm đúng cần chọn là: 11968 (Session 7, phần tài liệu tham khảo).",
-            "en": "This option describes the topic of Q3: “How does the Chain ID in EIP-155 protect signed transactions?”. It does not answer the current question: “What is the Chain ID of the TrustKeys L1 TestNet?”. The relevant answer is: 11968 (Session 7, reference section)."
+            "vi": "Phương án này mô tả nội dung của câu 3: “Chain ID trong EIP-155 giúp bảo vệ giao dịch có chữ ký như thế nào?”. Nó không trả lời yêu cầu hiện tại: “Chain ID của TrustKeys L1 TestNet là bao nhiêu?”. Điểm đúng cần chọn là: 11968 (hex 0x2ec0).",
+            "en": "This option describes the topic of Q3: “How does the Chain ID in EIP-155 protect signed transactions?”. It does not answer the current question: “What is the Chain ID of the TrustKeys L1 TestNet?”. The relevant answer is: 11968 (hex 0x2ec0)."
           },
           "id": "B",
           "origin_question_id": "S05-Q03"
@@ -59,12 +59,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "11968 (Session 7, phần tài liệu tham khảo).",
-            "en": "11968 (Session 7, reference section)."
+            "vi": "11968 (hex 0x2ec0).",
+            "en": "11968 (hex 0x2ec0)."
           },
           "analysis": {
-            "vi": "Đúng. 11968 (Session 7, phần tài liệu tham khảo).",
-            "en": "Correct. 11968 (Session 7, reference section)."
+            "vi": "Đúng. 11968 (hex 0x2ec0).",
+            "en": "Correct. 11968 (hex 0x2ec0)."
           },
           "id": "C",
           "origin_question_id": null
@@ -76,8 +76,8 @@
             "en": "https://l1testnet.trustkeys.network (Session 6, slide 35)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 4: “RPC URL của TrustKeys L1 TestNet trong lab là gì?”. Nó không trả lời yêu cầu hiện tại: “Chain ID của TrustKeys L1 TestNet là bao nhiêu?”. Điểm đúng cần chọn là: 11968 (Session 7, phần tài liệu tham khảo).",
-            "en": "This option describes the topic of Q4: “What is the RPC URL of the TrustKeys L1 TestNet used in the lab?”. It does not answer the current question: “What is the Chain ID of the TrustKeys L1 TestNet?”. The relevant answer is: 11968 (Session 7, reference section)."
+            "vi": "Phương án này mô tả nội dung của câu 4: “RPC URL của TrustKeys L1 TestNet trong lab là gì?”. Nó không trả lời yêu cầu hiện tại: “Chain ID của TrustKeys L1 TestNet là bao nhiêu?”. Điểm đúng cần chọn là: 11968 (hex 0x2ec0).",
+            "en": "This option describes the topic of Q4: “What is the RPC URL of the TrustKeys L1 TestNet used in the lab?”. It does not answer the current question: “What is the Chain ID of the TrustKeys L1 TestNet?”. The relevant answer is: 11968 (hex 0x2ec0)."
           },
           "id": "D",
           "origin_question_id": "S05-Q04"
@@ -85,14 +85,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "11968 (Session 7, phần tài liệu tham khảo).",
-        "en": "11968 (Session 7, reference section)."
+        "vi": "11968 (hex 0x2ec0).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "11968 (hex 0x2ec0).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -170,14 +174,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Private key/public key và địa chỉ EOA không đổi khi chuyển mạng EVM; balance, nonce và state phụ thuộc mạng.",
-        "en": "The private key, public key and EOA address remain unchanged when switching between EVM networks. The balance, nonce and state depend on the selected network."
+        "vi": "Private key/public key và địa chỉ EOA không đổi khi chuyển mạng EVM; balance, nonce và state phụ thuộc mạng.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "The private key, public key and EOA address remain unchanged when switching between EVM networks. The balance, nonce and state depend on the selected network.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -216,8 +224,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "11968 (Session 7, phần tài liệu tham khảo).",
-            "en": "11968 (Session 7, reference section)."
+            "vi": "11968 (hex 0x2ec0).",
+            "en": "11968 (hex 0x2ec0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 1: “Chain ID của TrustKeys L1 TestNet là bao nhiêu?”. Nó không trả lời yêu cầu hiện tại: “Chain ID trong EIP-155 giúp bảo vệ giao dịch có chữ ký như thế nào?”. Điểm đúng cần chọn là: Đưa chain ID vào dữ liệu ký để chống replay giữa các chain có ID khác nhau.",
@@ -255,14 +263,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Đưa chain ID vào dữ liệu ký để chống replay giữa các chain có ID khác nhau.",
-        "en": "It includes the Chain ID in the signed data to prevent replay across chains with different IDs."
+        "vi": "Đưa chain ID vào dữ liệu ký để chống replay giữa các chain có ID khác nhau.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "It includes the Chain ID in the signed data to prevent replay across chains with different IDs.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -301,8 +313,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "11968 (Session 7, phần tài liệu tham khảo).",
-            "en": "11968 (Session 7, reference section)."
+            "vi": "11968 (hex 0x2ec0).",
+            "en": "11968 (hex 0x2ec0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 1: “Chain ID của TrustKeys L1 TestNet là bao nhiêu?”. Nó không trả lời yêu cầu hiện tại: “RPC URL của TrustKeys L1 TestNet trong lab là gì?”. Điểm đúng cần chọn là: https://l1testnet.trustkeys.network (slide Buổi 6, số 35).",
@@ -340,14 +352,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "https://l1testnet.trustkeys.network (slide Buổi 6, số 35).",
-        "en": "https://l1testnet.trustkeys.network (Session 6, slide 35)."
+        "vi": "https://l1testnet.trustkeys.network (slide Buổi 6, số 35).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "https://l1testnet.trustkeys.network (Session 6, slide 35).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -425,14 +441,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "m/44'/60'/0'/0/0 (đường dẫn Ethereum phổ biến; xem BIP44 ở Buổi 3).",
-        "en": "m/44'/60'/0'/0/0 (the common Ethereum derivation path; see BIP44 in Session 3)."
+        "vi": "m/44'/60'/0'/0/0 (đường dẫn Ethereum phổ biến; xem BIP44 ở Buổi 3).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "m/44'/60'/0'/0/0 (the common Ethereum derivation path; see BIP44 in Session 3).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -458,8 +478,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
-            "en": "ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
+            "vi": "ExtraDataToPOAMiddleware (web3.py v7; bản v6 là geth_poa_middleware), inject ở layer=0.",
+            "en": "ExtraDataToPOAMiddleware (web3.py v7; v6 calls it geth_poa_middleware), injected at layer 0."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Điểm đúng cần chọn là: pip install web3 (web3.py phiên bản 6 hoặc 7).",
@@ -599,14 +619,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "w3.eth.get_block('latest').",
-        "en": "w3.eth.get_block('latest')."
+        "vi": "w3.eth.get_block('latest').\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "w3.eth.get_block('latest').\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -684,14 +708,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "eth_getBalance (web3.py: w3.eth.get_balance(address)).",
-        "en": "eth_getBalance (web3.py: w3.eth.get_balance(address))."
+        "vi": "eth_getBalance (web3.py: w3.eth.get_balance(address)).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "eth_getBalance (web3.py: w3.eth.get_balance(address)).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -721,8 +749,8 @@
             "en": "pip install web3 (web3.py version 6 or 7)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 6: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Nó không trả lời yêu cầu hiện tại: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Điểm đúng cần chọn là: ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
-            "en": "This option describes the topic of Q6: “What is the Python library installation command used in Lab 5.2?”. It does not answer the current question: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. The relevant answer is: ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
+            "vi": "Phương án này mô tả nội dung của câu 6: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Nó không trả lời yêu cầu hiện tại: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Điểm đúng cần chọn là: ExtraDataToPOAMiddleware (web3.py v7; bản v6 là geth_poa_middleware), inject ở layer=0.",
+            "en": "This option describes the topic of Q6: “What is the Python library installation command used in Lab 5.2?”. It does not answer the current question: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. The relevant answer is: ExtraDataToPOAMiddleware (web3.py v7; v6 calls it geth_poa_middleware), injected at layer 0."
           },
           "id": "A",
           "origin_question_id": "S05-Q06"
@@ -734,8 +762,8 @@
             "en": "(a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 44: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Nó không trả lời yêu cầu hiện tại: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Điểm đúng cần chọn là: ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
-            "en": "This option describes the topic of Q44: “Which two screenshots does Lab 5.4 require?”. It does not answer the current question: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. The relevant answer is: ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
+            "vi": "Phương án này mô tả nội dung của câu 44: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Nó không trả lời yêu cầu hiện tại: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Điểm đúng cần chọn là: ExtraDataToPOAMiddleware (web3.py v7; bản v6 là geth_poa_middleware), inject ở layer=0.",
+            "en": "This option describes the topic of Q44: “Which two screenshots does Lab 5.4 require?”. It does not answer the current question: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. The relevant answer is: ExtraDataToPOAMiddleware (web3.py v7; v6 calls it geth_poa_middleware), injected at layer 0."
           },
           "id": "B",
           "origin_question_id": "S05-Q44"
@@ -743,12 +771,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
-            "en": "ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
+            "vi": "ExtraDataToPOAMiddleware (web3.py v7; bản v6 là geth_poa_middleware), inject ở layer=0.",
+            "en": "ExtraDataToPOAMiddleware (web3.py v7; v6 calls it geth_poa_middleware), injected at layer 0."
           },
           "analysis": {
-            "vi": "Đúng. ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
-            "en": "Correct. ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
+            "vi": "Đúng. ExtraDataToPOAMiddleware (web3.py v7; bản v6 là geth_poa_middleware), inject ở layer=0.",
+            "en": "Correct. ExtraDataToPOAMiddleware (web3.py v7; v6 calls it geth_poa_middleware), injected at layer 0."
           },
           "id": "C",
           "origin_question_id": null
@@ -760,8 +788,8 @@
             "en": "97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 10: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Nó không trả lời yêu cầu hiện tại: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Điểm đúng cần chọn là: ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
-            "en": "This option describes the topic of Q10: “According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?”. It does not answer the current question: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. The relevant answer is: ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
+            "vi": "Phương án này mô tả nội dung của câu 10: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Nó không trả lời yêu cầu hiện tại: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Điểm đúng cần chọn là: ExtraDataToPOAMiddleware (web3.py v7; bản v6 là geth_poa_middleware), inject ở layer=0.",
+            "en": "This option describes the topic of Q10: “According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?”. It does not answer the current question: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. The relevant answer is: ExtraDataToPOAMiddleware (web3.py v7; v6 calls it geth_poa_middleware), injected at layer 0."
           },
           "id": "D",
           "origin_question_id": "S05-Q10"
@@ -769,14 +797,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
-        "en": "ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
+        "vi": "ExtraDataToPOAMiddleware (web3.py v7; bản v6 là geth_poa_middleware), inject ở layer=0.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "ExtraDataToPOAMiddleware (web3.py v7; v6 calls it geth_poa_middleware), injected at layer 0.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -828,8 +860,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
-            "en": "ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
+            "vi": "ExtraDataToPOAMiddleware (web3.py v7; bản v6 là geth_poa_middleware), inject ở layer=0.",
+            "en": "ExtraDataToPOAMiddleware (web3.py v7; v6 calls it geth_poa_middleware), injected at layer 0."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Điểm đúng cần chọn là: 97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
@@ -943,14 +975,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Tỷ lệ gas đã dùng của block trước so với gas target; trên target tăng, dưới target giảm.",
-        "en": "The ratio of gas used in the previous block to the gas target. The base fee increases when usage is above target and decreases when usage is below target."
+        "vi": "Tỷ lệ gas đã dùng của block trước so với gas target; trên target tăng, dưới target giảm.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "The ratio of gas used in the previous block to the gas target. The base fee increases when usage is above target and decreases when usage is below target.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1028,14 +1064,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Gas target 15 triệu gas/block; gas cap 30 triệu gas/block (slide Buổi 5, số 15).",
-        "en": "Gas target: 15 million gas per block; gas cap: 30 million gas per block (Session 5, slide 15)."
+        "vi": "Gas target 15 triệu gas/block; gas cap 30 triệu gas/block (slide Buổi 5, số 15).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "Gas target: 15 million gas per block; gas cap: 30 million gas per block (Session 5, slide 15).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1113,14 +1153,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Tối đa khoảng ±12,5% mỗi block trong cơ chế EIP-1559 chuẩn (có sai khác làm tròn).",
-        "en": "Approximately ±12.5% per block under standard EIP-1559, subject to rounding."
+        "vi": "Tối đa khoảng ±12,5% mỗi block trong cơ chế EIP-1559 chuẩn (có sai khác làm tròn).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "Approximately ±12.5% per block under standard EIP-1559, subject to rounding.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1146,8 +1190,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "11968 (Session 7, phần tài liệu tham khảo).",
-            "en": "11968 (Session 7, reference section)."
+            "vi": "11968 (hex 0x2ec0).",
+            "en": "11968 (hex 0x2ec0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 1: “Chain ID của TrustKeys L1 TestNet là bao nhiêu?”. Nó không trả lời yêu cầu hiện tại: “Vì sao base fee quan sát trên TrustKeys rất thấp?”. Điểm đúng cần chọn là: Testnet ít nhu cầu, gasUsed thường dưới target nên base fee giảm.",
@@ -1198,14 +1242,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Testnet ít nhu cầu, gasUsed thường dưới target nên base fee giảm.",
-        "en": "The testnet has low demand, and gas usage is often below the target, causing the base fee to decrease."
+        "vi": "Testnet ít nhu cầu, gasUsed thường dưới target nên base fee giảm.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "The testnet has low demand, and gas usage is often below the target, causing the base fee to decrease.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1283,14 +1331,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Bị đốt (burn) theo EIP-1559.",
-        "en": "It is burned under EIP-1559."
+        "vi": "Bị đốt (burn) theo EIP-1559.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "It is burned under EIP-1559.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1329,8 +1381,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas).",
-            "en": "effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas)."
+            "vi": "effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee).",
+            "en": "effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 22: “Công thức effectiveGasPrice theo lab là gì?”. Nó không trả lời yêu cầu hiện tại: “Nếu eth_feeHistory truy vấn N block, baseFeePerGas có bao nhiêu phần tử?”. Điểm đúng cần chọn là: N+1.",
@@ -1368,14 +1420,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "N+1.",
-        "en": "N + 1."
+        "vi": "N+1.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "N + 1.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1401,8 +1457,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "11968 (Session 7, phần tài liệu tham khảo).",
-            "en": "11968 (Session 7, reference section)."
+            "vi": "11968 (hex 0x2ec0).",
+            "en": "11968 (hex 0x2ec0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 1: “Chain ID của TrustKeys L1 TestNet là bao nhiêu?”. Nó không trả lời yêu cầu hiện tại: “Với N block, gasUsedRatio có bao nhiêu phần tử?”. Điểm đúng cần chọn là: N.",
@@ -1453,14 +1509,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "N.",
-        "en": "N."
+        "vi": "N.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "N.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1486,8 +1546,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas).",
-            "en": "effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas)."
+            "vi": "effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee).",
+            "en": "effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 22: “Công thức effectiveGasPrice theo lab là gì?”. Nó không trả lời yêu cầu hiện tại: “Phần tử bổ sung cuối baseFeePerGas trong eth_feeHistory là gì?”. Điểm đúng cần chọn là: Base fee dự kiến của block kế tiếp.",
@@ -1538,14 +1598,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Base fee dự kiến của block kế tiếp.",
-        "en": "The predicted base fee of the next block."
+        "vi": "Base fee dự kiến của block kế tiếp.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "The predicted base fee of the next block.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1623,14 +1687,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Lịch sử 20 block đến latest, gồm base fee, gasUsedRatio và reward ở các percentile 10, 50, 90.",
-        "en": "Fee history for the 20 blocks ending at latest, including base fees, gas-used ratios and reward values at the 10th, 50th and 90th percentiles."
+        "vi": "Lịch sử 20 block đến latest, gồm base fee, gasUsedRatio và reward ở các percentile 10, 50, 90.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "Fee history for the 20 blocks ending at latest, including base fees, gas-used ratios and reward values at the 10th, 50th and 90th percentiles.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1708,14 +1776,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Gas used / gas limit của block.",
-        "en": "Gas used / block gas limit."
+        "vi": "Gas used / gas limit của block.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "Gas used / block gas limit.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1793,14 +1865,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "EIP-1559 (maxFeePerGas và maxPriorityFeePerGas).",
-        "en": "EIP-1559 (maxFeePerGas and maxPriorityFeePerGas)."
+        "vi": "EIP-1559 (maxFeePerGas và maxPriorityFeePerGas).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "EIP-1559 (maxFeePerGas and maxPriorityFeePerGas).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1830,8 +1906,8 @@
             "en": "The maximum total fee per unit of gas that the sender is willing to pay."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 25: “maxFeePerGas trong type-2 có nghĩa là gì?”. Nó không trả lời yêu cầu hiện tại: “Công thức effectiveGasPrice theo lab là gì?”. Điểm đúng cần chọn là: effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas).",
-            "en": "This option describes the topic of Q25: “What does `maxFeePerGas` mean in a type-2 transaction?”. It does not answer the current question: “What is the `effectiveGasPrice` formula used in the lab?”. The relevant answer is: effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas)."
+            "vi": "Phương án này mô tả nội dung của câu 25: “maxFeePerGas trong type-2 có nghĩa là gì?”. Nó không trả lời yêu cầu hiện tại: “Công thức effectiveGasPrice theo lab là gì?”. Điểm đúng cần chọn là: effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee).",
+            "en": "This option describes the topic of Q25: “What does `maxFeePerGas` mean in a type-2 transaction?”. It does not answer the current question: “What is the `effectiveGasPrice` formula used in the lab?”. The relevant answer is: effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee)."
           },
           "id": "A",
           "origin_question_id": "S05-Q25"
@@ -1839,12 +1915,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas).",
-            "en": "effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas)."
+            "vi": "effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee).",
+            "en": "effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee)."
           },
           "analysis": {
-            "vi": "Đúng. effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas).",
-            "en": "Correct. effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas)."
+            "vi": "Đúng. effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee).",
+            "en": "Correct. effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee)."
           },
           "id": "B",
           "origin_question_id": null
@@ -1856,8 +1932,8 @@
             "en": "The predicted base fee of the next block."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 18: “Phần tử bổ sung cuối baseFeePerGas trong eth_feeHistory là gì?”. Nó không trả lời yêu cầu hiện tại: “Công thức effectiveGasPrice theo lab là gì?”. Điểm đúng cần chọn là: effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas).",
-            "en": "This option describes the topic of Q18: “What does the additional final element of `baseFeePerGas` in `eth_feeHistory` represent?”. It does not answer the current question: “What is the `effectiveGasPrice` formula used in the lab?”. The relevant answer is: effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas)."
+            "vi": "Phương án này mô tả nội dung của câu 18: “Phần tử bổ sung cuối baseFeePerGas trong eth_feeHistory là gì?”. Nó không trả lời yêu cầu hiện tại: “Công thức effectiveGasPrice theo lab là gì?”. Điểm đúng cần chọn là: effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee).",
+            "en": "This option describes the topic of Q18: “What does the additional final element of `baseFeePerGas` in `eth_feeHistory` represent?”. It does not answer the current question: “What is the `effectiveGasPrice` formula used in the lab?”. The relevant answer is: effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee)."
           },
           "id": "C",
           "origin_question_id": "S05-Q18"
@@ -1869,8 +1945,8 @@
             "en": "It does not change, provided the fee cap is still non-binding."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 23: “Nếu tăng maxFee nhưng priority fee giữ nguyên và trần phí đã đủ cao, effectiveGasPrice thay đổi thế nào?”. Nó không trả lời yêu cầu hiện tại: “Công thức effectiveGasPrice theo lab là gì?”. Điểm đúng cần chọn là: effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas).",
-            "en": "This option describes the topic of Q23: “If `maxFee` increases while the priority fee remains unchanged and the fee cap is already high enough, how does `effectiveGasPrice` change?”. It does not answer the current question: “What is the `effectiveGasPrice` formula used in the lab?”. The relevant answer is: effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas)."
+            "vi": "Phương án này mô tả nội dung của câu 23: “Nếu tăng maxFee nhưng priority fee giữ nguyên và trần phí đã đủ cao, effectiveGasPrice thay đổi thế nào?”. Nó không trả lời yêu cầu hiện tại: “Công thức effectiveGasPrice theo lab là gì?”. Điểm đúng cần chọn là: effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee).",
+            "en": "This option describes the topic of Q23: “If `maxFee` increases while the priority fee remains unchanged and the fee cap is already high enough, how does `effectiveGasPrice` change?”. It does not answer the current question: “What is the `effectiveGasPrice` formula used in the lab?”. The relevant answer is: effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee)."
           },
           "id": "D",
           "origin_question_id": "S05-Q23"
@@ -1878,14 +1954,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas).",
-        "en": "effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas)."
+        "vi": "effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1950,8 +2030,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas).",
-            "en": "effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas)."
+            "vi": "effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee).",
+            "en": "effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 22: “Công thức effectiveGasPrice theo lab là gì?”. Nó không trả lời yêu cầu hiện tại: “Nếu tăng maxFee nhưng priority fee giữ nguyên và trần phí đã đủ cao, effectiveGasPrice thay đổi thế nào?”. Điểm đúng cần chọn là: Không đổi nếu trần phí vẫn không ràng buộc.",
@@ -1963,14 +2043,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Không đổi nếu trần phí vẫn không ràng buộc.",
-        "en": "It does not change, provided the fee cap is still non-binding."
+        "vi": "Không đổi nếu trần phí vẫn không ràng buộc.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "It does not change, provided the fee cap is still non-binding.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2048,14 +2132,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "effectiveGasPrice.",
-        "en": "effectiveGasPrice."
+        "vi": "effectiveGasPrice.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "effectiveGasPrice.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2120,8 +2208,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas).",
-            "en": "effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas)."
+            "vi": "effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee).",
+            "en": "effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 22: “Công thức effectiveGasPrice theo lab là gì?”. Nó không trả lời yêu cầu hiện tại: “maxFeePerGas trong type-2 có nghĩa là gì?”. Điểm đúng cần chọn là: Trần tổng phí tối đa trên mỗi đơn vị gas mà người gửi chấp nhận.",
@@ -2133,14 +2221,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Trần tổng phí tối đa trên mỗi đơn vị gas mà người gửi chấp nhận.",
-        "en": "The maximum total fee per unit of gas that the sender is willing to pay."
+        "vi": "Trần tổng phí tối đa trên mỗi đơn vị gas mà người gửi chấp nhận.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "The maximum total fee per unit of gas that the sender is willing to pay.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2218,14 +2310,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Total fee = gasUsed × effectiveGasPrice.",
-        "en": "Total fee = gasUsed × effectiveGasPrice."
+        "vi": "Total fee = gasUsed × effectiveGasPrice.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "Total fee = gasUsed × effectiveGasPrice.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2303,14 +2399,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Burned = gasUsed × baseFeePerGas.",
-        "en": "Burned = gasUsed × baseFeePerGas."
+        "vi": "Burned = gasUsed × baseFeePerGas.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "Burned = gasUsed × baseFeePerGas.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2388,14 +2488,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Tip = gasUsed × (effectiveGasPrice − baseFeePerGas).",
-        "en": "Tip = gasUsed × (effectiveGasPrice − baseFeePerGas)."
+        "vi": "Tip = gasUsed × (effectiveGasPrice − baseFeePerGas).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "Tip = gasUsed × (effectiveGasPrice − baseFeePerGas).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2460,8 +2564,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas).",
-            "en": "effectiveGasPrice = min(maxFeePerGas, baseFeePerGas + maxPriorityFeePerGas)."
+            "vi": "effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee).",
+            "en": "effectiveGasPrice = baseFee + min(maxPriorityFeePerGas, maxFeePerGas − baseFee)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 22: “Công thức effectiveGasPrice theo lab là gì?”. Nó không trả lời yêu cầu hiện tại: “Đẳng thức kiểm tra phân rã phí trong Lab 5.3 là gì?”. Điểm đúng cần chọn là: Total fee = burned + tip.",
@@ -2473,14 +2577,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Total fee = burned + tip.",
-        "en": "Total fee = burned + tip."
+        "vi": "Total fee = burned + tip.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "Total fee = burned + tip.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2558,14 +2666,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "21.000 × 8 = 168.000 wei.",
-        "en": "21,000 × 8 = 168,000 wei."
+        "vi": "21.000 × 8 = 168.000 wei.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "21,000 × 8 = 168,000 wei.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2643,14 +2755,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "21.000 gas (chuyển native coin đơn giản đến EOA, không data).",
-        "en": "21,000 gas (a simple native-coin transfer to an EOA with no data)."
+        "vi": "21.000 gas (chuyển native coin đơn giản đến EOA, không data).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "21,000 gas (a simple native-coin transfer to an EOA with no data).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2728,14 +2844,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Node vẫn tiêu tốn tài nguyên thực thi cho đến lúc lỗi; state bị revert nhưng gas đã dùng vẫn bị tính.",
-        "en": "The node has already spent computational resources executing it. State changes are reverted, but the gas used is still charged."
+        "vi": "Node vẫn tiêu tốn tài nguyên thực thi cho đến lúc lỗi; state bị revert nhưng gas đã dùng vẫn bị tính.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "The node has already spent computational resources executing it. State changes are reverted, but the gas used is still charged.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2813,14 +2933,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "w3.eth.get_transaction_receipt(tx_hash).",
-        "en": "w3.eth.get_transaction_receipt(tx_hash)."
+        "vi": "w3.eth.get_transaction_receipt(tx_hash).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "w3.eth.get_transaction_receipt(tx_hash).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2898,14 +3022,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "gasUsed.",
-        "en": "gasUsed."
+        "vi": "gasUsed.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "gasUsed.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2983,14 +3111,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "blockNumber (hoặc blockHash để định danh block).",
-        "en": "blockNumber (or blockHash to identify the block)."
+        "vi": "blockNumber (hoặc blockHash để định danh block).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "blockNumber (or blockHash to identify the block).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3068,14 +3200,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "4 byte (8 chữ số hex).",
-        "en": "4 bytes (8 hexadecimal digits)."
+        "vi": "4 byte (8 chữ số hex).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "4 bytes (8 hexadecimal digits).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3153,14 +3289,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "0xa9059cbb.",
-        "en": "0xa9059cbb."
+        "vi": "0xa9059cbb.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "0xa9059cbb.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3238,14 +3378,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "4 byte đầu của Keccak-256 trên chữ ký hàm dạng canonical, ví dụ transfer(address,uint256).",
-        "en": "It is the first 4 bytes of Keccak-256 applied to the canonical function signature, for example transfer(address,uint256)."
+        "vi": "4 byte đầu của Keccak-256 trên chữ ký hàm dạng canonical, ví dụ transfer(address,uint256).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "It is the first 4 bytes of Keccak-256 applied to the canonical function signature, for example transfer(address,uint256).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3323,14 +3467,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Đọc selector trong calldata để điều hướng tới mã của hàm tương ứng.",
-        "en": "It reads the selector from calldata and routes execution to the corresponding function code."
+        "vi": "Đọc selector trong calldata để điều hướng tới mã của hàm tương ứng.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "It reads the selector from calldata and routes execution to the corresponding function code.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3408,14 +3556,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "ABI cho biết tên hàm, kiểu và bố cục tham số, giúp decode calldata đúng cách.",
-        "en": "The ABI specifies function names, parameter types and layout, allowing calldata to be decoded correctly."
+        "vi": "ABI cho biết tên hàm, kiểu và bố cục tham số, giúp decode calldata đúng cách.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "The ABI specifies function names, parameter types and layout, allowing calldata to be decoded correctly.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3493,14 +3645,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "TrustKeys không có public explorer theo ngữ cảnh bài học, Sepolia Etherscan hỗ trợ kiểm tra input và log.",
-        "en": "In the lesson context, TrustKeys has no public explorer, while Sepolia Etherscan can be used to inspect input data and logs."
+        "vi": "TrustKeys không có public explorer theo ngữ cảnh bài học, Sepolia Etherscan hỗ trợ kiểm tra input và log.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "In the lesson context, TrustKeys has no public explorer, while Sepolia Etherscan can be used to inspect input data and logs.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3578,14 +3734,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Logs (event logs).",
-        "en": "Logs (event logs)."
+        "vi": "Logs (event logs).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "Logs (event logs).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3663,14 +3823,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Transfer(address,address,uint256).",
-        "en": "Transfer(address,address,uint256)."
+        "vi": "Transfer(address,address,uint256).\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "Transfer(address,address,uint256).\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3696,8 +3860,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
-            "en": "ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
+            "vi": "ExtraDataToPOAMiddleware (web3.py v7; bản v6 là geth_poa_middleware), inject ở layer=0.",
+            "en": "ExtraDataToPOAMiddleware (web3.py v7; v6 calls it geth_poa_middleware), injected at layer 0."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Điểm đúng cần chọn là: (a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
@@ -3837,14 +4001,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Mở transaction → Input Data → Decode Input Data (khi ABI khả dụng), xem selector và các đối số.",
-        "en": "Open the transaction → Input Data → Decode Input Data (when an ABI is available), then inspect the selector and arguments."
+        "vi": "Mở transaction → Input Data → Decode Input Data (khi ABI khả dụng), xem selector và các đối số.\n\nĐã đối chiếu: Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05.",
+        "en": "Open the transaction → Input Data → Decode Input Data (when an ABI is available), then inspect the selector and arguments.\n\nChecked against: Session 5 slides (slide w5.pdf) and Lab 05 worksheet."
       },
-      "source_status": "reference_answer_not_official",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 5 (slide w5.pdf) và phiếu Lab 05",
+          "en": "Session 5 slides (slide w5.pdf) and Lab 05 worksheet"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
