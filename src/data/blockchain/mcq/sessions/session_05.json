@@ -462,8 +462,8 @@
             "en": "ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Điểm đúng cần chọn là: Lệnh thường dùng: pip install web3 (chưa xác minh phiên bản/gói bổ sung của phiếu Lab 5.2).",
-            "en": "This option describes the topic of Q9: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. It does not answer the current question: “What is the Python library installation command used in Lab 5.2?”. The relevant answer is: The commonly used command is pip install web3. The exact version and any additional packages required by Lab 5.2 were not verified."
+            "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Điểm đúng cần chọn là: pip install web3 (web3.py phiên bản 6 hoặc 7).",
+            "en": "This option describes the topic of Q9: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. It does not answer the current question: “What is the Python library installation command used in Lab 5.2?”. The relevant answer is: pip install web3 (web3.py version 6 or 7)."
           },
           "id": "A",
           "origin_question_id": "S05-Q09"
@@ -471,12 +471,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Lệnh thường dùng: pip install web3 (chưa xác minh phiên bản/gói bổ sung của phiếu Lab 5.2).",
-            "en": "The commonly used command is pip install web3. The exact version and any additional packages required by Lab 5.2 were not verified."
+            "vi": "pip install web3 (web3.py phiên bản 6 hoặc 7).",
+            "en": "pip install web3 (web3.py version 6 or 7)."
           },
           "analysis": {
-            "vi": "Đúng. Lệnh thường dùng: pip install web3 (chưa xác minh phiên bản/gói bổ sung của phiếu Lab 5.2).",
-            "en": "Correct. The commonly used command is pip install web3. The exact version and any additional packages required by Lab 5.2 were not verified."
+            "vi": "Đúng. pip install web3 (web3.py phiên bản 6 hoặc 7).",
+            "en": "Correct. pip install web3 (web3.py version 6 or 7)."
           },
           "id": "B",
           "origin_question_id": null
@@ -488,8 +488,8 @@
             "en": "Total fee = burned + tip."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 29: “Đẳng thức kiểm tra phân rã phí trong Lab 5.3 là gì?”. Nó không trả lời yêu cầu hiện tại: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Điểm đúng cần chọn là: Lệnh thường dùng: pip install web3 (chưa xác minh phiên bản/gói bổ sung của phiếu Lab 5.2).",
-            "en": "This option describes the topic of Q29: “What equation checks the fee breakdown in Lab 5.3?”. It does not answer the current question: “What is the Python library installation command used in Lab 5.2?”. The relevant answer is: The commonly used command is pip install web3. The exact version and any additional packages required by Lab 5.2 were not verified."
+            "vi": "Phương án này mô tả nội dung của câu 29: “Đẳng thức kiểm tra phân rã phí trong Lab 5.3 là gì?”. Nó không trả lời yêu cầu hiện tại: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Điểm đúng cần chọn là: pip install web3 (web3.py phiên bản 6 hoặc 7).",
+            "en": "This option describes the topic of Q29: “What equation checks the fee breakdown in Lab 5.3?”. It does not answer the current question: “What is the Python library installation command used in Lab 5.2?”. The relevant answer is: pip install web3 (web3.py version 6 or 7)."
           },
           "id": "C",
           "origin_question_id": "S05-Q29"
@@ -501,8 +501,8 @@
             "en": "The predicted base fee of the next block."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 18: “Phần tử bổ sung cuối baseFeePerGas trong eth_feeHistory là gì?”. Nó không trả lời yêu cầu hiện tại: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Điểm đúng cần chọn là: Lệnh thường dùng: pip install web3 (chưa xác minh phiên bản/gói bổ sung của phiếu Lab 5.2).",
-            "en": "This option describes the topic of Q18: “What does the additional final element of `baseFeePerGas` in `eth_feeHistory` represent?”. It does not answer the current question: “What is the Python library installation command used in Lab 5.2?”. The relevant answer is: The commonly used command is pip install web3. The exact version and any additional packages required by Lab 5.2 were not verified."
+            "vi": "Phương án này mô tả nội dung của câu 18: “Phần tử bổ sung cuối baseFeePerGas trong eth_feeHistory là gì?”. Nó không trả lời yêu cầu hiện tại: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Điểm đúng cần chọn là: pip install web3 (web3.py phiên bản 6 hoặc 7).",
+            "en": "This option describes the topic of Q18: “What does the additional final element of `baseFeePerGas` in `eth_feeHistory` represent?”. It does not answer the current question: “What is the Python library installation command used in Lab 5.2?”. The relevant answer is: pip install web3 (web3.py version 6 or 7)."
           },
           "id": "D",
           "origin_question_id": "S05-Q18"
@@ -510,14 +510,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Lệnh thường dùng: pip install web3 (chưa xác minh phiên bản/gói bổ sung của phiếu Lab 5.2).",
-        "en": "The commonly used command is pip install web3. The exact version and any additional packages required by Lab 5.2 were not verified."
+        "vi": "pip install web3 (web3.py phiên bản 6 hoặc 7).\n\nĐã đối chiếu: Phiếu Lab 05, phần Setup.",
+        "en": "pip install web3 (web3.py version 6 or 7).\n\nChecked against: Lab 05 worksheet, Setup section."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Phiếu Lab 05, phần Setup",
+          "en": "Lab 05 worksheet, Setup section"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -713,8 +717,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lệnh thường dùng: pip install web3 (chưa xác minh phiên bản/gói bổ sung của phiếu Lab 5.2).",
-            "en": "The commonly used command is pip install web3. The exact version and any additional packages required by Lab 5.2 were not verified."
+            "vi": "pip install web3 (web3.py phiên bản 6 hoặc 7).",
+            "en": "pip install web3 (web3.py version 6 or 7)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 6: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Nó không trả lời yêu cầu hiện tại: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Điểm đúng cần chọn là: ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
@@ -726,8 +730,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-            "en": "They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+            "vi": "(a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
+            "en": "(a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 44: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Nó không trả lời yêu cầu hiện tại: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Điểm đúng cần chọn là: ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
@@ -752,8 +756,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 10: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Nó không trả lời yêu cầu hiện tại: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Điểm đúng cần chọn là: ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
@@ -802,8 +806,8 @@
             "en": "4 bytes (8 hexadecimal digits)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 36: “Function selector của hàm Solidity thường dài bao nhiêu?”. Nó không trả lời yêu cầu hiện tại: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Điểm đúng cần chọn là: 97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "This option describes the topic of Q36: “How long is a Solidity function selector?”. It does not answer the current question: “According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?”. The relevant answer is: 97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 36: “Function selector của hàm Solidity thường dài bao nhiêu?”. Nó không trả lời yêu cầu hiện tại: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Điểm đúng cần chọn là: 97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "This option describes the topic of Q36: “How long is a Solidity function selector?”. It does not answer the current question: “According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?”. The relevant answer is: 97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "id": "A",
           "origin_question_id": "S05-Q36"
@@ -811,12 +815,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "analysis": {
-            "vi": "Đúng. 97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "Correct. 97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "Đúng. 97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "Correct. 97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "id": "B",
           "origin_question_id": null
@@ -828,8 +832,8 @@
             "en": "ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Điểm đúng cần chọn là: 97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "This option describes the topic of Q9: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. It does not answer the current question: “According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?”. The relevant answer is: 97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Điểm đúng cần chọn là: 97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "This option describes the topic of Q9: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. It does not answer the current question: “According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?”. The relevant answer is: 97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "id": "C",
           "origin_question_id": "S05-Q09"
@@ -841,8 +845,8 @@
             "en": "The testnet has low demand, and gas usage is often below the target, causing the base fee to decrease."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 14: “Vì sao base fee quan sát trên TrustKeys rất thấp?”. Nó không trả lời yêu cầu hiện tại: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Điểm đúng cần chọn là: 97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "This option describes the topic of Q14: “Why is the observed base fee on TrustKeys very low?”. It does not answer the current question: “According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?”. The relevant answer is: 97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 14: “Vì sao base fee quan sát trên TrustKeys rất thấp?”. Nó không trả lời yêu cầu hiện tại: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Điểm đúng cần chọn là: 97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "This option describes the topic of Q14: “Why is the observed base fee on TrustKeys very low?”. It does not answer the current question: “According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?”. The relevant answer is: 97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "id": "D",
           "origin_question_id": "S05-Q14"
@@ -850,14 +854,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-        "en": "97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+        "vi": "97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.\n\nĐã đối chiếu: Phiếu Lab 05, Lab 5.2 – mục Gotcha.",
+        "en": "97 bytes (32-byte vanity + 65-byte seal), not 32.\n\nChecked against: Lab 05 worksheet, Lab 5.2 – Gotcha note."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Phiếu Lab 05, Lab 5.2 – mục Gotcha",
+          "en": "Lab 05 worksheet, Lab 5.2 – Gotcha note"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1164,8 +1172,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 10: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Nó không trả lời yêu cầu hiện tại: “Vì sao base fee quan sát trên TrustKeys rất thấp?”. Điểm đúng cần chọn là: Testnet ít nhu cầu, gasUsed thường dưới target nên base fee giảm.",
@@ -3008,8 +3016,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 10: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Nó không trả lời yêu cầu hiện tại: “Function selector của hàm Solidity thường dài bao nhiêu?”. Điểm đúng cần chọn là: 4 byte (8 chữ số hex).",
@@ -3692,8 +3700,8 @@
             "en": "ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Điểm đúng cần chọn là: Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-            "en": "This option describes the topic of Q9: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. It does not answer the current question: “Which two screenshots does Lab 5.4 require?”. The relevant answer is: They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Điểm đúng cần chọn là: (a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
+            "en": "This option describes the topic of Q9: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. It does not answer the current question: “Which two screenshots does Lab 5.4 require?”. The relevant answer is: (a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "id": "A",
           "origin_question_id": "S05-Q09"
@@ -3705,8 +3713,8 @@
             "en": "The ABI specifies function names, parameter types and layout, allowing calldata to be decoded correctly."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 40: “Vì sao Etherscan cần ABI để giải mã tham số input?”. Nó không trả lời yêu cầu hiện tại: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Điểm đúng cần chọn là: Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-            "en": "This option describes the topic of Q40: “Why does Etherscan need an ABI to decode input parameters?”. It does not answer the current question: “Which two screenshots does Lab 5.4 require?”. The relevant answer is: They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 40: “Vì sao Etherscan cần ABI để giải mã tham số input?”. Nó không trả lời yêu cầu hiện tại: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Điểm đúng cần chọn là: (a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
+            "en": "This option describes the topic of Q40: “Why does Etherscan need an ABI to decode input parameters?”. It does not answer the current question: “Which two screenshots does Lab 5.4 require?”. The relevant answer is: (a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "id": "B",
           "origin_question_id": "S05-Q40"
@@ -3718,8 +3726,8 @@
             "en": "Open the transaction → Input Data → Decode Input Data (when an ABI is available), then inspect the selector and arguments."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 45: “Để phân tích selector và tham số trên Etherscan, dùng thao tác nào?”. Nó không trả lời yêu cầu hiện tại: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Điểm đúng cần chọn là: Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-            "en": "This option describes the topic of Q45: “Which action should be used to analyze a selector and parameters on Etherscan?”. It does not answer the current question: “Which two screenshots does Lab 5.4 require?”. The relevant answer is: They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 45: “Để phân tích selector và tham số trên Etherscan, dùng thao tác nào?”. Nó không trả lời yêu cầu hiện tại: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Điểm đúng cần chọn là: (a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
+            "en": "This option describes the topic of Q45: “Which action should be used to analyze a selector and parameters on Etherscan?”. It does not answer the current question: “Which two screenshots does Lab 5.4 require?”. The relevant answer is: (a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "id": "C",
           "origin_question_id": "S05-Q45"
@@ -3727,12 +3735,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-            "en": "They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+            "vi": "(a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
+            "en": "(a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "analysis": {
-            "vi": "Đúng. Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-            "en": "Correct. They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+            "vi": "Đúng. (a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
+            "en": "Correct. (a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "id": "D",
           "origin_question_id": null
@@ -3740,14 +3748,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-        "en": "They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+        "vi": "(a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.\n\nĐã đối chiếu: Phiếu Lab 05, Lab 5.4 – Deliverable.",
+        "en": "(a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event.\n\nChecked against: Lab 05 worksheet, Lab 5.4 – Deliverable."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Phiếu Lab 05, Lab 5.4 – Deliverable",
+          "en": "Lab 05 worksheet, Lab 5.4 – Deliverable"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -3786,8 +3798,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-            "en": "They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+            "vi": "(a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
+            "en": "(a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 44: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Nó không trả lời yêu cầu hiện tại: “Để phân tích selector và tham số trên Etherscan, dùng thao tác nào?”. Điểm đúng cần chọn là: Mở transaction → Input Data → Decode Input Data (khi ABI khả dụng), xem selector và các đối số.",

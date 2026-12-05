@@ -47,6 +47,7 @@ export function McqOptions({ q, order, selected, choose, reveal = false, lang, t
 export function QuestionFlags({ q, t }: { q: Mcq; t: T }) {
   return <div className="badges">
     {q.source_status === 'needs_lab_confirmation' && <span className="badge warning">{t('flagged')}</span>}
+    {q.source_status === 'verified_against_lab_material' && <span className="badge verified">✓ {t('labVerified')}</span>}
     {[q.source_status, q.editorial_status].includes('answer_guide_reference_scan_not_fully_verified') &&
       <span className="badge">{t('referenceFlag')}</span>}
   </div>

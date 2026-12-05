@@ -9,7 +9,7 @@ S01-Q07,1,7,D,reference_answer_not_official,manual_draft
 S01-Q08,1,8,C,reference_answer_not_official,manual_draft
 S01-Q09,1,9,A,reference_answer_not_official,manual_draft
 S01-Q10,1,10,B,reference_answer_not_official,manual_draft
-S01-Q11,1,11,C,needs_lab_confirmation,manual_draft
+S01-Q11,1,11,C,verified_against_lab_material,manual_draft
 S01-Q12,1,12,D,reference_answer_not_official,manual_draft
 S01-Q13,1,13,A,reference_answer_not_official,manual_draft
 S01-Q14,1,14,B,reference_answer_not_official,manual_draft
@@ -22,9 +22,9 @@ S01-Q20,1,20,D,reference_answer_not_official,manual_draft
 S01-Q21,1,21,A,reference_answer_not_official,manual_draft
 S01-Q22,1,22,D,reference_answer_not_official,manual_draft
 S01-Q23,1,23,C,reference_answer_not_official,manual_draft
-S01-Q24,1,24,B,needs_lab_confirmation,manual_draft
+S01-Q24,1,24,B,verified_against_lab_material,manual_draft
 S01-Q25,1,25,C,reference_answer_not_official,manual_draft
-S01-Q26,1,26,A,needs_lab_confirmation,manual_draft
+S01-Q26,1,26,A,verified_against_lab_material,manual_draft
 S01-Q27,1,27,B,reference_answer_not_official,manual_draft
 S01-Q28,1,28,D,reference_answer_not_official,manual_draft
 S01-Q29,1,29,C,reference_answer_not_official,manual_draft
@@ -118,7 +118,7 @@ S04-Q26,4,26,C,reference_answer_not_official,generated_distractors_unreviewed
 S04-Q27,4,27,B,reference_answer_not_official,generated_distractors_unreviewed
 S04-Q28,4,28,A,reference_answer_not_official,generated_distractors_unreviewed
 S04-Q29,4,29,D,reference_answer_not_official,generated_distractors_unreviewed
-S04-Q30,4,30,C,needs_lab_confirmation,generated_distractors_unreviewed
+S04-Q30,4,30,C,verified_against_lab_material,generated_distractors_unreviewed
 S04-Q31,4,31,B,reference_answer_not_official,generated_distractors_unreviewed
 S04-Q32,4,32,A,reference_answer_not_official,generated_distractors_unreviewed
 S04-Q33,4,33,D,reference_answer_not_official,generated_distractors_unreviewed
@@ -144,11 +144,11 @@ S05-Q02,5,2,B,reference_answer_not_official,generated_distractors_unreviewed
 S05-Q03,5,3,A,reference_answer_not_official,generated_distractors_unreviewed
 S05-Q04,5,4,D,reference_answer_not_official,generated_distractors_unreviewed
 S05-Q05,5,5,C,reference_answer_not_official,generated_distractors_unreviewed
-S05-Q06,5,6,B,needs_lab_confirmation,generated_distractors_unreviewed
+S05-Q06,5,6,B,verified_against_lab_material,generated_distractors_unreviewed
 S05-Q07,5,7,A,reference_answer_not_official,generated_distractors_unreviewed
 S05-Q08,5,8,D,reference_answer_not_official,generated_distractors_unreviewed
 S05-Q09,5,9,C,reference_answer_not_official,generated_distractors_unreviewed
-S05-Q10,5,10,B,needs_lab_confirmation,generated_distractors_unreviewed
+S05-Q10,5,10,B,verified_against_lab_material,generated_distractors_unreviewed
 S05-Q11,5,11,A,reference_answer_not_official,generated_distractors_unreviewed
 S05-Q12,5,12,D,reference_answer_not_official,generated_distractors_unreviewed
 S05-Q13,5,13,C,reference_answer_not_official,generated_distractors_unreviewed
@@ -182,7 +182,7 @@ S05-Q40,5,40,D,reference_answer_not_official,generated_distractors_unreviewed
 S05-Q41,5,41,C,reference_answer_not_official,generated_distractors_unreviewed
 S05-Q42,5,42,B,reference_answer_not_official,generated_distractors_unreviewed
 S05-Q43,5,43,A,reference_answer_not_official,generated_distractors_unreviewed
-S05-Q44,5,44,D,needs_lab_confirmation,generated_distractors_unreviewed
+S05-Q44,5,44,D,verified_against_lab_material,generated_distractors_unreviewed
 S05-Q45,5,45,C,reference_answer_not_official,generated_distractors_unreviewed
 S06-Q01,6,1,B,reference_answer_not_official,generated_distractors_unreviewed
 S06-Q02,6,2,A,reference_answer_not_official,generated_distractors_unreviewed
@@ -197,7 +197,7 @@ S06-Q10,6,10,A,reference_answer_not_official,generated_distractors_unreviewed
 S06-Q11,6,11,D,reference_answer_not_official,generated_distractors_unreviewed
 S06-Q12,6,12,C,reference_answer_not_official,generated_distractors_unreviewed
 S06-Q13,6,13,B,reference_answer_not_official,generated_distractors_unreviewed
-S06-Q14,6,14,A,needs_lab_confirmation,generated_distractors_unreviewed
+S06-Q14,6,14,A,verified_against_lab_material,generated_distractors_unreviewed
 S06-Q15,6,15,D,reference_answer_not_official,generated_distractors_unreviewed
 S06-Q16,6,16,C,reference_answer_not_official,generated_distractors_unreviewed
 S06-Q17,6,17,B,reference_answer_not_official,generated_distractors_unreviewed
@@ -213,10 +213,10 @@ S06-Q26,6,26,A,reference_answer_not_official,generated_distractors_unreviewed
 S06-Q27,6,27,D,reference_answer_not_official,generated_distractors_unreviewed
 S06-Q28,6,28,C,reference_answer_not_official,generated_distractors_unreviewed
 S06-Q29,6,29,B,reference_answer_not_official,generated_distractors_unreviewed
-S06-Q30,6,30,A,needs_lab_confirmation,generated_distractors_unreviewed
+S06-Q30,6,30,A,verified_against_lab_material,generated_distractors_unreviewed
 S06-Q31,6,31,D,reference_answer_not_official,generated_distractors_unreviewed
 S06-Q32,6,32,C,needs_lab_confirmation,generated_distractors_unreviewed
-S06-Q33,6,33,B,needs_lab_confirmation,generated_distractors_unreviewed
+S06-Q33,6,33,B,verified_against_lab_material,generated_distractors_unreviewed
 S06-Q34,6,34,A,reference_answer_not_official,generated_distractors_unreviewed
 S06-Q35,6,35,D,reference_answer_not_official,generated_distractors_unreviewed
 S06-Q36,6,36,C,reference_answer_not_official,generated_distractors_unreviewed
@@ -542,7 +542,7 @@ S12-Q35,12,35,B,reference_answer_not_official,generated_distractors_unreviewed
 S12-Q36,12,36,A,reference_answer_not_official,generated_distractors_unreviewed
 S12-Q37,12,37,D,reference_answer_not_official,generated_distractors_unreviewed
 S12-Q38,12,38,C,reference_answer_not_official,generated_distractors_unreviewed
-S12-Q39,12,39,B,needs_lab_confirmation,generated_distractors_unreviewed
+S12-Q39,12,39,B,verified_against_lab_material,generated_distractors_unreviewed
 S12-Q40,12,40,A,reference_answer_not_official,generated_distractors_unreviewed
 S12-Q41,12,41,D,reference_answer_not_official,generated_distractors_unreviewed
 S12-Q42,12,42,C,reference_answer_not_official,generated_distractors_unreviewed

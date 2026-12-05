@@ -217,6 +217,7 @@ progress::-moz-progress-bar { background: var(--primary); }
 .badges:empty { display: none; }
 .badge { background: var(--surface-card); padding: 4px 12px; border-radius: var(--r-pill); font-size: .8125rem; font-weight: 500; }
 .warning { background: var(--warning-tint); color: var(--warning); }
+.badge.verified { background: var(--success-tint); color: var(--success); }
 .options, .analysis { padding: 0; list-style: none; display: grid; gap: 8px; }
 .options { margin-top: 20px; }
 .option { display: flex; align-items: flex-start; gap: 14px; width: 100%; min-height: 48px; border: 1px solid var(--hairline); border-radius: var(--r-lg); padding: 14px 16px; text-align: left; overflow-wrap: anywhere; background: var(--canvas); font: 400 1rem/1.55 var(--sans); color: var(--body-strong); }

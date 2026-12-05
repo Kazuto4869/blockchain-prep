@@ -3021,7 +3021,7 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
+            "vi": "P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.",
             "en": "[Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29."
           },
           "analysis": {
@@ -3217,7 +3217,7 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
+            "vi": "P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.",
             "en": "[Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29."
           },
           "analysis": {
@@ -3267,8 +3267,8 @@
             "en": "Fully Diluted Valuation (FDV) = token price × max supply (according to the slide's convention)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 37: “FDV là gì? Công thức tính?”. Nó không trả lời yêu cầu hiện tại: “Tính Market Cap, FDV và FDV/MC của LEARN token.”. Điểm đúng cần chọn là: Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
-            "en": "This option describes the topic of Q37: “What is FDV, and how is it calculated?”. It does not answer the current question: “Calculate the Market Cap, FDV and FDV/MC of the LEARN token.”. The relevant answer is: [Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29. The LEARN question does not provide a separate complete set of figures beyond this example."
+            "vi": "Phương án này mô tả nội dung của câu 37: “FDV là gì? Công thức tính?”. Nó không trả lời yêu cầu hiện tại: “Tính Market Cap, FDV và FDV/MC của LEARN token.”. Điểm đúng cần chọn là: P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.",
+            "en": "This option describes the topic of Q37: “What is FDV, and how is it calculated?”. It does not answer the current question: “Calculate the Market Cap, FDV and FDV/MC of the LEARN token.”. The relevant answer is: P = $0.10, circulating supply 70 million, max supply 1 billion → MC = $7 million, FDV = $100 million, FDV/MC ≈ 14.3."
           },
           "id": "A",
           "origin_question_id": "S12-Q37"
@@ -3276,12 +3276,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
-            "en": "[Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29. The LEARN question does not provide a separate complete set of figures beyond this example."
+            "vi": "P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.",
+            "en": "P = $0.10, circulating supply 70 million, max supply 1 billion → MC = $7 million, FDV = $100 million, FDV/MC ≈ 14.3."
           },
           "analysis": {
-            "vi": "Đúng. Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
-            "en": "Correct. [Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29. The LEARN question does not provide a separate complete set of figures beyond this example."
+            "vi": "Đúng. P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.",
+            "en": "Correct. P = $0.10, circulating supply 70 million, max supply 1 billion → MC = $7 million, FDV = $100 million, FDV/MC ≈ 14.3."
           },
           "id": "B",
           "origin_question_id": null
@@ -3293,8 +3293,8 @@
             "en": "Market Cap (MC) = token price × circulating supply."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 36: “Market Cap là gì? Công thức tính?”. Nó không trả lời yêu cầu hiện tại: “Tính Market Cap, FDV và FDV/MC của LEARN token.”. Điểm đúng cần chọn là: Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
-            "en": "This option describes the topic of Q36: “What is Market Cap, and how is it calculated?”. It does not answer the current question: “Calculate the Market Cap, FDV and FDV/MC of the LEARN token.”. The relevant answer is: [Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29. The LEARN question does not provide a separate complete set of figures beyond this example."
+            "vi": "Phương án này mô tả nội dung của câu 36: “Market Cap là gì? Công thức tính?”. Nó không trả lời yêu cầu hiện tại: “Tính Market Cap, FDV và FDV/MC của LEARN token.”. Điểm đúng cần chọn là: P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.",
+            "en": "This option describes the topic of Q36: “What is Market Cap, and how is it calculated?”. It does not answer the current question: “Calculate the Market Cap, FDV and FDV/MC of the LEARN token.”. The relevant answer is: P = $0.10, circulating supply 70 million, max supply 1 billion → MC = $7 million, FDV = $100 million, FDV/MC ≈ 14.3."
           },
           "id": "C",
           "origin_question_id": "S12-Q36"
@@ -3306,8 +3306,8 @@
             "en": "FDV/MC = max supply/circulating supply. It indicates the scale of uncirculated supply and potential dilution; it is not a certain price forecast."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 38: “FDV/MC phản ánh điều gì?”. Nó không trả lời yêu cầu hiện tại: “Tính Market Cap, FDV và FDV/MC của LEARN token.”. Điểm đúng cần chọn là: Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
-            "en": "This option describes the topic of Q38: “What does FDV/MC indicate?”. It does not answer the current question: “Calculate the Market Cap, FDV and FDV/MC of the LEARN token.”. The relevant answer is: [Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29. The LEARN question does not provide a separate complete set of figures beyond this example."
+            "vi": "Phương án này mô tả nội dung của câu 38: “FDV/MC phản ánh điều gì?”. Nó không trả lời yêu cầu hiện tại: “Tính Market Cap, FDV và FDV/MC của LEARN token.”. Điểm đúng cần chọn là: P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.",
+            "en": "This option describes the topic of Q38: “What does FDV/MC indicate?”. It does not answer the current question: “Calculate the Market Cap, FDV and FDV/MC of the LEARN token.”. The relevant answer is: P = $0.10, circulating supply 70 million, max supply 1 billion → MC = $7 million, FDV = $100 million, FDV/MC ≈ 14.3."
           },
           "id": "D",
           "origin_question_id": "S12-Q38"
@@ -3315,14 +3315,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
-        "en": "[Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29. The LEARN question does not provide a separate complete set of figures beyond this example."
+        "vi": "P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.\n\nĐã đối chiếu: Tài liệu tổng hợp Buổi 12, mục 17–19 (ví dụ LEARN token).",
+        "en": "P = $0.10, circulating supply 70 million, max supply 1 billion → MC = $7 million, FDV = $100 million, FDV/MC ≈ 14.3.\n\nChecked against: Session 12 summary, sections 17–19 (LEARN token example)."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Tài liệu tổng hợp Buổi 12, mục 17–19 (ví dụ LEARN token)",
+          "en": "Session 12 summary, sections 17–19 (LEARN token example)"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",

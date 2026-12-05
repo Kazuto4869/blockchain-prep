@@ -11,7 +11,8 @@ export const answered = (attempt: Attempt, id: string) => Boolean(attempt.answer
 
 export function Setup({ bank, store, t }: PageProps) {
   const [duration, setDuration] = useState<Duration>(config.exam.duration_minutes)
-  const [includeLabFlags, setInclude] = useState(false)
+  // Lab-flagged questions are part of the tested bank by default (owner's choice); the toggle can still drop them.
+  const [includeLabFlags, setInclude] = useState(true)
   const navigate = useNavigate()
   const active = store.state['exam-attempt'] && !store.state['exam-attempt'].submitted
   function start() {

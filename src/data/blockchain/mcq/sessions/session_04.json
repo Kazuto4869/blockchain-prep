@@ -386,8 +386,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Nó không trả lời yêu cầu hiện tại: “Block header Bitcoin dài bao nhiêu byte và gồm những trường nào?”. Điểm đúng cần chọn là: 80 byte: version (4), previous block hash (32), Merkle root (32), timestamp (4), nBits (4), nonce (4).",
@@ -2502,8 +2502,8 @@
             "en": "The selected script, the witness satisfying that script, and a control block containing the internal key and the required Merkle path."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 33: “Trong Taproot/MAST, chi tiêu theo script path cần tiết lộ dữ liệu gì?”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Điểm đúng cần chọn là: Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "This option describes the topic of Q33: “In Taproot/MAST, what data must be revealed for a script-path spend?”. It does not answer the current question: “In Lab 4.1, what steps are used to verify the PoW of block 840,000?”. The relevant answer is: Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Phương án này mô tả nội dung của câu 33: “Trong Taproot/MAST, chi tiêu theo script path cần tiết lộ dữ liệu gì?”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Điểm đúng cần chọn là: Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "This option describes the topic of Q33: “In Taproot/MAST, what data must be revealed for a script-path spend?”. It does not answer the current question: “In Lab 4.1, what steps are used to verify the PoW of block 840,000?”. The relevant answer is: Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "id": "A",
           "origin_question_id": "S04-Q33"
@@ -2515,8 +2515,8 @@
             "en": "80 bytes: version (4), previous block hash (32), Merkle root (32), timestamp (4), nBits (4) and nonce (4)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 5: “Block header Bitcoin dài bao nhiêu byte và gồm những trường nào?”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Điểm đúng cần chọn là: Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "This option describes the topic of Q5: “How long is a Bitcoin block header, and what fields does it contain?”. It does not answer the current question: “In Lab 4.1, what steps are used to verify the PoW of block 840,000?”. The relevant answer is: Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Phương án này mô tả nội dung của câu 5: “Block header Bitcoin dài bao nhiêu byte và gồm những trường nào?”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Điểm đúng cần chọn là: Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "This option describes the topic of Q5: “How long is a Bitcoin block header, and what fields does it contain?”. It does not answer the current question: “In Lab 4.1, what steps are used to verify the PoW of block 840,000?”. The relevant answer is: Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "id": "B",
           "origin_question_id": "S04-Q05"
@@ -2524,12 +2524,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "analysis": {
-            "vi": "Đúng. Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "Correct. Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Đúng. Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "Correct. Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "id": "C",
           "origin_question_id": null
@@ -2541,8 +2541,8 @@
             "en": "Reverse displayed txid byte order to internal order if required; concatenate hashes in transaction order; double-SHA256 each pair; duplicate the final node if the number is odd;"
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 50: “Trong Lab 4.3, cần lưu ý gì khi dựng Merkle root từ txid Bitcoin?”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Điểm đúng cần chọn là: Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "This option describes the topic of Q50: “What should be considered when constructing a Merkle root from Bitcoin txids in Lab 4.3?”. It does not answer the current question: “In Lab 4.1, what steps are used to verify the PoW of block 840,000?”. The relevant answer is: Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Phương án này mô tả nội dung của câu 50: “Trong Lab 4.3, cần lưu ý gì khi dựng Merkle root từ txid Bitcoin?”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Điểm đúng cần chọn là: Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "This option describes the topic of Q50: “What should be considered when constructing a Merkle root from Bitcoin txids in Lab 4.3?”. It does not answer the current question: “In Lab 4.1, what steps are used to verify the PoW of block 840,000?”. The relevant answer is: Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "id": "D",
           "origin_question_id": "S04-Q50"
@@ -2550,14 +2550,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-        "en": "Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+        "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.\n\nĐã đối chiếu: Lab 04 (lab4.py), Task 4.1 – Verify Proof of Work.",
+        "en": "Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target.\n\nChecked against: Lab 04 (lab4.py), Task 4.1 – Verify Proof of Work."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Lab 04 (lab4.py), Task 4.1 – Verify Proof of Work",
+          "en": "Lab 04 (lab4.py), Task 4.1 – Verify Proof of Work"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2923,8 +2927,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Nó không trả lời yêu cầu hiện tại: “Nếu 2.016 block được đào chậm hơn dự kiến, target và độ khó thay đổi thế nào?”. Điểm đúng cần chọn là: Target tăng (hash dễ đạt hơn); difficulty giảm.",
@@ -4198,8 +4202,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.3, cần lưu ý gì khi dựng Merkle root từ txid Bitcoin?”. Điểm đúng cần chọn là: Đảo byte txid hiển thị sang dạng nội bộ nếu cần, nối theo thứ tự giao dịch, double-SHA256 từng cặp; nhân đôi nút lẻ, đảo byte root khi so với hex hiển thị.",

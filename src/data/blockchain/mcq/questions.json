@@ -913,13 +913,13 @@
         {
           "id": "C",
           "text": {
-            "vi": "RPC URL, Chain ID và ký hiệu native coin (ngoài ra ví cần tên mạng).",
-            "en": "RPC URL, Chain ID and native-coin symbol (the wallet also needs a network name)."
+            "vi": "RPC URL, Chain ID và ký hiệu coin (Currency symbol), kèm tên mạng; ví dụ TrustKeys TestNet – https://l1testnet.trustkeys.network – Chain ID 11968.",
+            "en": "RPC URL, Chain ID and currency symbol, plus a network name; e.g. TrustKeys TestNet – https://l1testnet.trustkeys.network – Chain ID 11968."
           },
           "is_correct": true,
           "analysis": {
-            "vi": "Đúng. RPC URL, Chain ID và ký hiệu native coin (ngoài ra ví cần tên mạng).",
-            "en": "Correct. RPC URL, Chain ID and native-coin symbol (the wallet also needs a network name)."
+            "vi": "Đúng. RPC URL, Chain ID và ký hiệu coin (Currency symbol), kèm tên mạng; ví dụ TrustKeys TestNet – https://l1testnet.trustkeys.network – Chain ID 11968.",
+            "en": "Correct. RPC URL, Chain ID and currency symbol, plus a network name; e.g. TrustKeys TestNet – https://l1testnet.trustkeys.network – Chain ID 11968."
           },
           "origin_question_id": null
         },
@@ -939,14 +939,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "RPC URL, Chain ID và ký hiệu native coin (ngoài ra ví cần tên mạng).",
-        "en": "RPC URL, Chain ID and native-coin symbol (the wallet also needs a network name)."
+        "vi": "RPC URL, Chain ID và ký hiệu coin (Currency symbol), kèm tên mạng; ví dụ TrustKeys TestNet – https://l1testnet.trustkeys.network – Chain ID 11968.\n\nĐã đối chiếu: Phiếu Lab 01 (Bước 6) và Lab 05 (Lab 5.1): bảng Add a network.",
+        "en": "RPC URL, Chain ID and currency symbol, plus a network name; e.g. TrustKeys TestNet – https://l1testnet.trustkeys.network – Chain ID 11968.\n\nChecked against: Lab 01 worksheet (Step 6) and Lab 05 (Lab 5.1): the Add a network table."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Phiếu Lab 01 (Bước 6) và Lab 05 (Lab 5.1): bảng Add a network",
+          "en": "Lab 01 worksheet (Step 6) and Lab 05 (Lab 5.1): the Add a network table"
+        }
       },
       "review_note": {
         "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
@@ -2005,13 +2009,13 @@
         {
           "id": "B",
           "text": {
-            "vi": "Chứng chỉ/văn bằng và vé sự kiện (ví dụ trong tài liệu Buổi 12; chưa có slide thực hành Buổi 1 riêng).",
-            "en": "Certificates/diplomas and event tickets (examples in Session 12 material; no separate Session 1 lab slides were provided)."
+            "vi": "Vé sự kiện và chứng chỉ/văn bằng (ví dụ trong tài liệu ứng dụng NFT).",
+            "en": "Event tickets and certificates/diplomas (examples from the NFT applications material)."
           },
           "is_correct": true,
           "analysis": {
-            "vi": "Đúng. Chứng chỉ/văn bằng và vé sự kiện (ví dụ trong tài liệu Buổi 12; chưa có slide thực hành Buổi 1 riêng).",
-            "en": "Correct. Certificates/diplomas and event tickets (examples in Session 12 material; no separate Session 1 lab slides were provided)."
+            "vi": "Đúng. Vé sự kiện và chứng chỉ/văn bằng (ví dụ trong tài liệu ứng dụng NFT).",
+            "en": "Correct. Event tickets and certificates/diplomas (examples from the NFT applications material)."
           },
           "origin_question_id": null
         },
@@ -2044,14 +2048,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Chứng chỉ/văn bằng và vé sự kiện (ví dụ trong tài liệu Buổi 12; chưa có slide thực hành Buổi 1 riêng).",
-        "en": "Certificates/diplomas and event tickets (examples in Session 12 material; no separate Session 1 lab slides were provided)."
+        "vi": "Vé sự kiện và chứng chỉ/văn bằng (ví dụ trong tài liệu ứng dụng NFT).\n\nĐã đối chiếu: Tài liệu tổng hợp Buổi 12, mục 1 (NFT: vé sự kiện, chứng chỉ do trường phát hành); không có slide Buổi 1 trong thư mục.",
+        "en": "Event tickets and certificates/diplomas (examples from the NFT applications material).\n\nChecked against: Session 12 summary, section 1 (NFT: event tickets, university-issued certificates); no Session 1 slides were in the folder."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Tài liệu tổng hợp Buổi 12, mục 1 (NFT: vé sự kiện, chứng chỉ do trường phát hành); không có slide Buổi 1 trong thư mục",
+          "en": "Session 12 summary, section 1 (NFT: event tickets, university-issued certificates); no Session 1 slides were in the folder"
+        }
       },
       "review_note": {
         "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
@@ -2162,13 +2170,13 @@
         {
           "id": "A",
           "text": {
-            "vi": "Phân phối token miễn phí đến các địa chỉ đáp ứng điều kiện; trong bài thực hành có thể là token testnet dùng để thử nghiệm.",
-            "en": "Distributing tokens to eligible addresses; in the practical exercise, this may refer to testnet tokens used for testing."
+            "vi": "Phân phối token miễn phí đến các địa chỉ đủ điều kiện; trong Lab 01, giảng viên airdrop coin testnet TrustKeys (không có giá trị thật) cho từng thành viên đã được duyệt vào nhóm lớp.",
+            "en": "A free distribution of tokens to eligible addresses; in Lab 01 the instructor airdrops valueless TrustKeys testnet coin to each member approved into the class group."
           },
           "is_correct": true,
           "analysis": {
-            "vi": "Đúng. Airdrop là phân phối token đến địa chỉ đủ điều kiện; cần phân biệt với faucet, vốn thường cấp token testnet để thử nghiệm.",
-            "en": "Correct. An airdrop distributes tokens to eligible addresses; distinguish it from a faucet, which commonly supplies testnet tokens for testing."
+            "vi": "Đúng. Phân phối token miễn phí đến các địa chỉ đủ điều kiện; trong Lab 01, giảng viên airdrop coin testnet TrustKeys (không có giá trị thật) cho từng thành viên đã được duyệt vào nhóm lớp.",
+            "en": "Correct. A free distribution of tokens to eligible addresses; in Lab 01 the instructor airdrops valueless TrustKeys testnet coin to each member approved into the class group."
           },
           "origin_question_id": null
         },
@@ -2214,14 +2222,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Phân phối token miễn phí cho địa chỉ đáp ứng điều kiện, ví dụ token testnet dùng thực hành.",
-        "en": "A free distribution of tokens to eligible addresses, for example testnet tokens used in a lab."
+        "vi": "Phân phối token miễn phí đến các địa chỉ đủ điều kiện; trong Lab 01, giảng viên airdrop coin testnet TrustKeys (không có giá trị thật) cho từng thành viên đã được duyệt vào nhóm lớp.\n\nĐã đối chiếu: Phiếu Lab 01, Bước 4 – Receive the airdrop.",
+        "en": "A free distribution of tokens to eligible addresses; in Lab 01 the instructor airdrops valueless TrustKeys testnet coin to each member approved into the class group.\n\nChecked against: Lab 01 worksheet, Step 4 – Receive the airdrop."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Phiếu Lab 01, Bước 4 – Receive the airdrop",
+          "en": "Lab 01 worksheet, Step 4 – Receive the airdrop"
+        }
       },
       "review_note": {
         "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
@@ -8040,8 +8052,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Nó không trả lời yêu cầu hiện tại: “Block header Bitcoin dài bao nhiêu byte và gồm những trường nào?”. Điểm đúng cần chọn là: 80 byte: version (4), previous block hash (32), Merkle root (32), timestamp (4), nBits (4), nonce (4).",
@@ -10156,8 +10168,8 @@
             "en": "The selected script, the witness satisfying that script, and a control block containing the internal key and the required Merkle path."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 33: “Trong Taproot/MAST, chi tiêu theo script path cần tiết lộ dữ liệu gì?”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Điểm đúng cần chọn là: Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "This option describes the topic of Q33: “In Taproot/MAST, what data must be revealed for a script-path spend?”. It does not answer the current question: “In Lab 4.1, what steps are used to verify the PoW of block 840,000?”. The relevant answer is: Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Phương án này mô tả nội dung của câu 33: “Trong Taproot/MAST, chi tiêu theo script path cần tiết lộ dữ liệu gì?”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Điểm đúng cần chọn là: Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "This option describes the topic of Q33: “In Taproot/MAST, what data must be revealed for a script-path spend?”. It does not answer the current question: “In Lab 4.1, what steps are used to verify the PoW of block 840,000?”. The relevant answer is: Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "id": "A",
           "origin_question_id": "S04-Q33"
@@ -10169,8 +10181,8 @@
             "en": "80 bytes: version (4), previous block hash (32), Merkle root (32), timestamp (4), nBits (4) and nonce (4)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 5: “Block header Bitcoin dài bao nhiêu byte và gồm những trường nào?”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Điểm đúng cần chọn là: Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "This option describes the topic of Q5: “How long is a Bitcoin block header, and what fields does it contain?”. It does not answer the current question: “In Lab 4.1, what steps are used to verify the PoW of block 840,000?”. The relevant answer is: Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Phương án này mô tả nội dung của câu 5: “Block header Bitcoin dài bao nhiêu byte và gồm những trường nào?”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Điểm đúng cần chọn là: Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "This option describes the topic of Q5: “How long is a Bitcoin block header, and what fields does it contain?”. It does not answer the current question: “In Lab 4.1, what steps are used to verify the PoW of block 840,000?”. The relevant answer is: Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "id": "B",
           "origin_question_id": "S04-Q05"
@@ -10178,12 +10190,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "analysis": {
-            "vi": "Đúng. Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "Correct. Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Đúng. Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "Correct. Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "id": "C",
           "origin_question_id": null
@@ -10195,8 +10207,8 @@
             "en": "Reverse displayed txid byte order to internal order if required; concatenate hashes in transaction order; double-SHA256 each pair; duplicate the final node if the number is odd;"
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 50: “Trong Lab 4.3, cần lưu ý gì khi dựng Merkle root từ txid Bitcoin?”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Điểm đúng cần chọn là: Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "This option describes the topic of Q50: “What should be considered when constructing a Merkle root from Bitcoin txids in Lab 4.3?”. It does not answer the current question: “In Lab 4.1, what steps are used to verify the PoW of block 840,000?”. The relevant answer is: Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Phương án này mô tả nội dung của câu 50: “Trong Lab 4.3, cần lưu ý gì khi dựng Merkle root từ txid Bitcoin?”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Điểm đúng cần chọn là: Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "This option describes the topic of Q50: “What should be considered when constructing a Merkle root from Bitcoin txids in Lab 4.3?”. It does not answer the current question: “In Lab 4.1, what steps are used to verify the PoW of block 840,000?”. The relevant answer is: Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "id": "D",
           "origin_question_id": "S04-Q50"
@@ -10204,14 +10216,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-        "en": "Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+        "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.\n\nĐã đối chiếu: Lab 04 (lab4.py), Task 4.1 – Verify Proof of Work.",
+        "en": "Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target.\n\nChecked against: Lab 04 (lab4.py), Task 4.1 – Verify Proof of Work."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi4_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Lab 04 (lab4.py), Task 4.1 – Verify Proof of Work",
+          "en": "Lab 04 (lab4.py), Task 4.1 – Verify Proof of Work"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -10577,8 +10593,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Nó không trả lời yêu cầu hiện tại: “Nếu 2.016 block được đào chậm hơn dự kiến, target và độ khó thay đổi thế nào?”. Điểm đúng cần chọn là: Target tăng (hash dễ đạt hơn); difficulty giảm.",
@@ -11852,8 +11868,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256, giải mã nBits thành target; diễn giải byte đúng thứ tự và kiểm tra hash ≤ target. Chi tiết dữ liệu lab chưa có.",
-            "en": "Obtain the 80-byte header of block 840,000; calculate double-SHA256; decode nBits into the target; interpret the byte order correctly; and check whether the hash is ≤ target. The lab's exact data was not available."
+            "vi": "Lấy header 80 byte của block 840.000; tính double-SHA256 rồi đảo thứ tự byte để khớp block hash; giải mã bits thành target (0x…0342190000…); kiểm tra hash < target.",
+            "en": "Fetch the 80-byte header of block 840,000; double-SHA256 it and reverse the bytes to match the block hash; decode bits into the target (0x…0342190000…); check hash < target."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Trong Lab 4.1, nêu các bước xác minh PoW của block 840.000.”. Nó không trả lời yêu cầu hiện tại: “Trong Lab 4.3, cần lưu ý gì khi dựng Merkle root từ txid Bitcoin?”. Điểm đúng cần chọn là: Đảo byte txid hiển thị sang dạng nội bộ nếu cần, nối theo thứ tự giao dịch, double-SHA256 từng cặp; nhân đôi nút lẻ, đảo byte root khi so với hex hiển thị.",
@@ -12366,8 +12382,8 @@
             "en": "ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Điểm đúng cần chọn là: Lệnh thường dùng: pip install web3 (chưa xác minh phiên bản/gói bổ sung của phiếu Lab 5.2).",
-            "en": "This option describes the topic of Q9: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. It does not answer the current question: “What is the Python library installation command used in Lab 5.2?”. The relevant answer is: The commonly used command is pip install web3. The exact version and any additional packages required by Lab 5.2 were not verified."
+            "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Điểm đúng cần chọn là: pip install web3 (web3.py phiên bản 6 hoặc 7).",
+            "en": "This option describes the topic of Q9: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. It does not answer the current question: “What is the Python library installation command used in Lab 5.2?”. The relevant answer is: pip install web3 (web3.py version 6 or 7)."
           },
           "id": "A",
           "origin_question_id": "S05-Q09"
@@ -12375,12 +12391,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Lệnh thường dùng: pip install web3 (chưa xác minh phiên bản/gói bổ sung của phiếu Lab 5.2).",
-            "en": "The commonly used command is pip install web3. The exact version and any additional packages required by Lab 5.2 were not verified."
+            "vi": "pip install web3 (web3.py phiên bản 6 hoặc 7).",
+            "en": "pip install web3 (web3.py version 6 or 7)."
           },
           "analysis": {
-            "vi": "Đúng. Lệnh thường dùng: pip install web3 (chưa xác minh phiên bản/gói bổ sung của phiếu Lab 5.2).",
-            "en": "Correct. The commonly used command is pip install web3. The exact version and any additional packages required by Lab 5.2 were not verified."
+            "vi": "Đúng. pip install web3 (web3.py phiên bản 6 hoặc 7).",
+            "en": "Correct. pip install web3 (web3.py version 6 or 7)."
           },
           "id": "B",
           "origin_question_id": null
@@ -12392,8 +12408,8 @@
             "en": "Total fee = burned + tip."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 29: “Đẳng thức kiểm tra phân rã phí trong Lab 5.3 là gì?”. Nó không trả lời yêu cầu hiện tại: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Điểm đúng cần chọn là: Lệnh thường dùng: pip install web3 (chưa xác minh phiên bản/gói bổ sung của phiếu Lab 5.2).",
-            "en": "This option describes the topic of Q29: “What equation checks the fee breakdown in Lab 5.3?”. It does not answer the current question: “What is the Python library installation command used in Lab 5.2?”. The relevant answer is: The commonly used command is pip install web3. The exact version and any additional packages required by Lab 5.2 were not verified."
+            "vi": "Phương án này mô tả nội dung của câu 29: “Đẳng thức kiểm tra phân rã phí trong Lab 5.3 là gì?”. Nó không trả lời yêu cầu hiện tại: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Điểm đúng cần chọn là: pip install web3 (web3.py phiên bản 6 hoặc 7).",
+            "en": "This option describes the topic of Q29: “What equation checks the fee breakdown in Lab 5.3?”. It does not answer the current question: “What is the Python library installation command used in Lab 5.2?”. The relevant answer is: pip install web3 (web3.py version 6 or 7)."
           },
           "id": "C",
           "origin_question_id": "S05-Q29"
@@ -12405,8 +12421,8 @@
             "en": "The predicted base fee of the next block."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 18: “Phần tử bổ sung cuối baseFeePerGas trong eth_feeHistory là gì?”. Nó không trả lời yêu cầu hiện tại: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Điểm đúng cần chọn là: Lệnh thường dùng: pip install web3 (chưa xác minh phiên bản/gói bổ sung của phiếu Lab 5.2).",
-            "en": "This option describes the topic of Q18: “What does the additional final element of `baseFeePerGas` in `eth_feeHistory` represent?”. It does not answer the current question: “What is the Python library installation command used in Lab 5.2?”. The relevant answer is: The commonly used command is pip install web3. The exact version and any additional packages required by Lab 5.2 were not verified."
+            "vi": "Phương án này mô tả nội dung của câu 18: “Phần tử bổ sung cuối baseFeePerGas trong eth_feeHistory là gì?”. Nó không trả lời yêu cầu hiện tại: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Điểm đúng cần chọn là: pip install web3 (web3.py phiên bản 6 hoặc 7).",
+            "en": "This option describes the topic of Q18: “What does the additional final element of `baseFeePerGas` in `eth_feeHistory` represent?”. It does not answer the current question: “What is the Python library installation command used in Lab 5.2?”. The relevant answer is: pip install web3 (web3.py version 6 or 7)."
           },
           "id": "D",
           "origin_question_id": "S05-Q18"
@@ -12414,14 +12430,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Lệnh thường dùng: pip install web3 (chưa xác minh phiên bản/gói bổ sung của phiếu Lab 5.2).",
-        "en": "The commonly used command is pip install web3. The exact version and any additional packages required by Lab 5.2 were not verified."
+        "vi": "pip install web3 (web3.py phiên bản 6 hoặc 7).\n\nĐã đối chiếu: Phiếu Lab 05, phần Setup.",
+        "en": "pip install web3 (web3.py version 6 or 7).\n\nChecked against: Lab 05 worksheet, Setup section."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Phiếu Lab 05, phần Setup",
+          "en": "Lab 05 worksheet, Setup section"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -12617,8 +12637,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lệnh thường dùng: pip install web3 (chưa xác minh phiên bản/gói bổ sung của phiếu Lab 5.2).",
-            "en": "The commonly used command is pip install web3. The exact version and any additional packages required by Lab 5.2 were not verified."
+            "vi": "pip install web3 (web3.py phiên bản 6 hoặc 7).",
+            "en": "pip install web3 (web3.py version 6 or 7)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 6: “Lệnh cài đặt thư viện Python dùng trong Lab 5.2 là gì?”. Nó không trả lời yêu cầu hiện tại: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Điểm đúng cần chọn là: ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
@@ -12630,8 +12650,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-            "en": "They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+            "vi": "(a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
+            "en": "(a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 44: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Nó không trả lời yêu cầu hiện tại: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Điểm đúng cần chọn là: ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
@@ -12656,8 +12676,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 10: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Nó không trả lời yêu cầu hiện tại: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Điểm đúng cần chọn là: ExtraDataToPOAMiddleware (web3.py v7) hoặc geth_poa_middleware (v6); inject ở layer=0. Phiếu lab không có để xác minh tên phiên bản.",
@@ -12706,8 +12726,8 @@
             "en": "4 bytes (8 hexadecimal digits)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 36: “Function selector của hàm Solidity thường dài bao nhiêu?”. Nó không trả lời yêu cầu hiện tại: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Điểm đúng cần chọn là: 97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "This option describes the topic of Q36: “How long is a Solidity function selector?”. It does not answer the current question: “According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?”. The relevant answer is: 97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 36: “Function selector của hàm Solidity thường dài bao nhiêu?”. Nó không trả lời yêu cầu hiện tại: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Điểm đúng cần chọn là: 97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "This option describes the topic of Q36: “How long is a Solidity function selector?”. It does not answer the current question: “According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?”. The relevant answer is: 97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "id": "A",
           "origin_question_id": "S05-Q36"
@@ -12715,12 +12735,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "analysis": {
-            "vi": "Đúng. 97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "Correct. 97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "Đúng. 97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "Correct. 97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "id": "B",
           "origin_question_id": null
@@ -12732,8 +12752,8 @@
             "en": "ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Điểm đúng cần chọn là: 97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "This option describes the topic of Q9: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. It does not answer the current question: “According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?”. The relevant answer is: 97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Điểm đúng cần chọn là: 97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "This option describes the topic of Q9: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. It does not answer the current question: “According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?”. The relevant answer is: 97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "id": "C",
           "origin_question_id": "S05-Q09"
@@ -12745,8 +12765,8 @@
             "en": "The testnet has low demand, and gas usage is often below the target, causing the base fee to decrease."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 14: “Vì sao base fee quan sát trên TrustKeys rất thấp?”. Nó không trả lời yêu cầu hiện tại: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Điểm đúng cần chọn là: 97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "This option describes the topic of Q14: “Why is the observed base fee on TrustKeys very low?”. It does not answer the current question: “According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?”. The relevant answer is: 97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 14: “Vì sao base fee quan sát trên TrustKeys rất thấp?”. Nó không trả lời yêu cầu hiện tại: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Điểm đúng cần chọn là: 97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "This option describes the topic of Q14: “Why is the observed base fee on TrustKeys very low?”. It does not answer the current question: “According to the lab handout, how many bytes long is the `extraData` field in TrustKeys Clique?”. The relevant answer is: 97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "id": "D",
           "origin_question_id": "S05-Q14"
@@ -12754,14 +12774,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-        "en": "97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+        "vi": "97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.\n\nĐã đối chiếu: Phiếu Lab 05, Lab 5.2 – mục Gotcha.",
+        "en": "97 bytes (32-byte vanity + 65-byte seal), not 32.\n\nChecked against: Lab 05 worksheet, Lab 5.2 – Gotcha note."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Phiếu Lab 05, Lab 5.2 – mục Gotcha",
+          "en": "Lab 05 worksheet, Lab 5.2 – Gotcha note"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -13068,8 +13092,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 10: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Nó không trả lời yêu cầu hiện tại: “Vì sao base fee quan sát trên TrustKeys rất thấp?”. Điểm đúng cần chọn là: Testnet ít nhu cầu, gasUsed thường dưới target nên base fee giảm.",
@@ -14912,8 +14936,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "97 byte ở block Clique thông thường (32 byte vanity + 65 byte seal); checkpoint có thể dài hơn. Giá trị quan sát cụ thể trong phiếu lab chưa xác minh.",
-            "en": "97 bytes for an ordinary Clique block (32-byte vanity field + 65-byte seal); checkpoint blocks may be longer. The exact observed value in the lab was not verified."
+            "vi": "97 byte (32 byte vanity + 65 byte seal), không phải 32 byte.",
+            "en": "97 bytes (32-byte vanity + 65-byte seal), not 32."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 10: “Theo phiếu lab, extraData của TrustKeys clique dài bao nhiêu byte?”. Nó không trả lời yêu cầu hiện tại: “Function selector của hàm Solidity thường dài bao nhiêu?”. Điểm đúng cần chọn là: 4 byte (8 chữ số hex).",
@@ -15596,8 +15620,8 @@
             "en": "ExtraDataToPOAMiddleware in web3.py v7, or geth_poa_middleware in v6; inject it at layer 0. The lab handout was unavailable, so the version-specific name could not be confirmed."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Điểm đúng cần chọn là: Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-            "en": "This option describes the topic of Q9: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. It does not answer the current question: “Which two screenshots does Lab 5.4 require?”. The relevant answer is: They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 9: “TrustKeys PoA clique cần middleware nào để tránh ExtraDataLengthError?”. Nó không trả lời yêu cầu hiện tại: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Điểm đúng cần chọn là: (a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
+            "en": "This option describes the topic of Q9: “Which middleware is required for TrustKeys PoA Clique to avoid `ExtraDataLengthError`?”. It does not answer the current question: “Which two screenshots does Lab 5.4 require?”. The relevant answer is: (a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "id": "A",
           "origin_question_id": "S05-Q09"
@@ -15609,8 +15633,8 @@
             "en": "The ABI specifies function names, parameter types and layout, allowing calldata to be decoded correctly."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 40: “Vì sao Etherscan cần ABI để giải mã tham số input?”. Nó không trả lời yêu cầu hiện tại: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Điểm đúng cần chọn là: Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-            "en": "This option describes the topic of Q40: “Why does Etherscan need an ABI to decode input parameters?”. It does not answer the current question: “Which two screenshots does Lab 5.4 require?”. The relevant answer is: They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 40: “Vì sao Etherscan cần ABI để giải mã tham số input?”. Nó không trả lời yêu cầu hiện tại: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Điểm đúng cần chọn là: (a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
+            "en": "This option describes the topic of Q40: “Why does Etherscan need an ABI to decode input parameters?”. It does not answer the current question: “Which two screenshots does Lab 5.4 require?”. The relevant answer is: (a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "id": "B",
           "origin_question_id": "S05-Q40"
@@ -15622,8 +15646,8 @@
             "en": "Open the transaction → Input Data → Decode Input Data (when an ABI is available), then inspect the selector and arguments."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 45: “Để phân tích selector và tham số trên Etherscan, dùng thao tác nào?”. Nó không trả lời yêu cầu hiện tại: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Điểm đúng cần chọn là: Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-            "en": "This option describes the topic of Q45: “Which action should be used to analyze a selector and parameters on Etherscan?”. It does not answer the current question: “Which two screenshots does Lab 5.4 require?”. The relevant answer is: They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 45: “Để phân tích selector và tham số trên Etherscan, dùng thao tác nào?”. Nó không trả lời yêu cầu hiện tại: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Điểm đúng cần chọn là: (a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
+            "en": "This option describes the topic of Q45: “Which action should be used to analyze a selector and parameters on Etherscan?”. It does not answer the current question: “Which two screenshots does Lab 5.4 require?”. The relevant answer is: (a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "id": "C",
           "origin_question_id": "S05-Q45"
@@ -15631,12 +15655,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-            "en": "They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+            "vi": "(a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
+            "en": "(a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "analysis": {
-            "vi": "Đúng. Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-            "en": "Correct. They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+            "vi": "Đúng. (a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
+            "en": "Correct. (a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "id": "D",
           "origin_question_id": null
@@ -15644,14 +15668,18 @@
       ],
       "correct_option": "D",
       "answer_explanation": {
-        "vi": "Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-        "en": "They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+        "vi": "(a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.\n\nĐã đối chiếu: Phiếu Lab 05, Lab 5.4 – Deliverable.",
+        "en": "(a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event.\n\nChecked against: Lab 05 worksheet, Lab 5.4 – Deliverable."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi5_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Phiếu Lab 05, Lab 5.4 – Deliverable",
+          "en": "Lab 05 worksheet, Lab 5.4 – Deliverable"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -15690,8 +15718,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Thông thường là ảnh input data đã decode và ảnh Logs/Transfer event; yêu cầu chính xác của phiếu Lab 5.4 chưa xác minh.",
-            "en": "They are commonly a screenshot of decoded input data and a screenshot of the Logs/Transfer event. The exact Lab 5.4 requirement was not verified."
+            "vi": "(a) Input Data đã decode, thấy selector 4 byte và các tham số; (b) tab Logs với một event đã phát ra.",
+            "en": "(a) the decoded Input Data showing the 4-byte selector and arguments; (b) the Logs tab with an emitted event."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 44: “Lab 5.4 yêu cầu chụp hai ảnh màn hình nào?”. Nó không trả lời yêu cầu hiện tại: “Để phân tích selector và tham số trên Etherscan, dùng thao tác nào?”. Điểm đúng cần chọn là: Mở transaction → Input Data → Decode Input Data (khi ABI khả dụng), xem selector và các đối số.",
@@ -15801,8 +15829,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Phiên bản Node.js tối thiểu theo phiếu Lab 06 là gì?”. Điểm đúng cần chọn là: Node.js ≥ 18 (slide Buổi 6, số 28).",
@@ -16030,8 +16058,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Ai được phép gọi deregister(address who)?”. Điểm đúng cần chọn là: Chỉ owner (hoặc vai trò được cấp quyền theo thiết kế).",
@@ -16821,8 +16849,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Địa chỉ đăng ký lần thứ hai sẽ gặp lỗi gì?”. Điểm đúng cần chọn là: AlreadyRegistered().",
@@ -16867,12 +16895,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
-            "vi": "Đúng. Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "Correct. An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "Đúng. NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "Correct. NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "id": "A",
           "origin_question_id": null
@@ -16884,8 +16912,8 @@
             "en": "A registration script, for example npx hardhat run scripts/register.js --network trustkeys; the exact filename was not verified."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 18: “Lệnh đăng ký sau deploy sử dụng script nào?”. Nó không trả lời yêu cầu hiện tại: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Điểm đúng cần chọn là: Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "This option describes the topic of Q18: “Which script is used for registration after deployment?”. It does not answer the current question: “What error occurs when an account other than the owner calls `deregister`?”. The relevant answer is: An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 18: “Lệnh đăng ký sau deploy sử dụng script nào?”. Nó không trả lời yêu cầu hiện tại: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Điểm đúng cần chọn là: NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "This option describes the topic of Q18: “Which script is used for registration after deployment?”. It does not answer the current question: “What error occurs when an account other than the owner calls `deregister`?”. The relevant answer is: NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "id": "B",
           "origin_question_id": "S06-Q18"
@@ -16897,8 +16925,8 @@
             "en": "Only the owner (or a role authorized by the contract design)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 4: “Ai được phép gọi deregister(address who)?”. Nó không trả lời yêu cầu hiện tại: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Điểm đúng cần chọn là: Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "This option describes the topic of Q4: “Who is allowed to call `deregister(address who)`?”. It does not answer the current question: “What error occurs when an account other than the owner calls `deregister`?”. The relevant answer is: An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 4: “Ai được phép gọi deregister(address who)?”. Nó không trả lời yêu cầu hiện tại: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Điểm đúng cần chọn là: NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "This option describes the topic of Q4: “Who is allowed to call `deregister(address who)`?”. It does not answer the current question: “What error occurs when an account other than the owner calls `deregister`?”. The relevant answer is: NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "id": "C",
           "origin_question_id": "S06-Q04"
@@ -16906,12 +16934,12 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "function register(string calldata name) external",
+            "en": "function register(string calldata name) external"
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 33: “Hàm register nhận tham số theo khai báo nào?”. Nó không trả lời yêu cầu hiện tại: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Điểm đúng cần chọn là: Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "This option describes the topic of Q33: “What is the parameter declaration of the `register` function?”. It does not answer the current question: “What error occurs when an account other than the owner calls `deregister`?”. The relevant answer is: An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 33: “Hàm register nhận tham số theo khai báo nào?”. Nó không trả lời yêu cầu hiện tại: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Điểm đúng cần chọn là: NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "This option describes the topic of Q33: “What is the parameter declaration of the `register` function?”. It does not answer the current question: “What error occurs when an account other than the owner calls `deregister`?”. The relevant answer is: NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "id": "D",
           "origin_question_id": "S06-Q33"
@@ -16919,14 +16947,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-        "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+        "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.\n\nĐã đối chiếu: Slide Buổi 6, slide 21 (Modifiers).",
+        "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner.\n\nChecked against: Session 6 slides, slide 21 (Modifiers)."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi6_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 6, slide 21 (Modifiers)",
+          "en": "Session 6 slides, slide 21 (Modifiers)"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -17220,8 +17252,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Lệnh đăng ký sau deploy sử dụng script nào?”. Điểm đúng cần chọn là: Script register, ví dụ npx hardhat run scripts/register.js --network trustkeys; tên file chính xác chưa xác minh.",
@@ -17233,8 +17265,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "function register(string calldata name) external",
+            "en": "function register(string calldata name) external"
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 33: “Hàm register nhận tham số theo khai báo nào?”. Nó không trả lời yêu cầu hiện tại: “Lệnh đăng ký sau deploy sử dụng script nào?”. Điểm đúng cần chọn là: Script register, ví dụ npx hardhat run scripts/register.js --network trustkeys; tên file chính xác chưa xác minh.",
@@ -17246,8 +17278,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Lệnh đăng ký sau deploy sử dụng script nào?”. Điểm đúng cần chọn là: Script register, ví dụ npx hardhat run scripts/register.js --network trustkeys; tên file chính xác chưa xác minh.",
@@ -17926,8 +17958,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “getSigners() trong bài test tạo các vai trò ví dụ nào?”. Điểm đúng cần chọn là: owner, alice, bob; getSigners() cung cấp 20 tài khoản test có sẵn tiền (slide 31).",
@@ -17985,8 +18017,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “PRIVATE_KEY trong cấu hình được lấy từ đâu?”. Điểm đúng cần chọn là: Private key của ví testnet do sinh viên kiểm soát (ví dụ export từ MetaMask), lưu an toàn trong .env; không dùng khóa ví chính.",
@@ -18227,12 +18259,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
-            "vi": "Đúng. Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Correct. Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Đúng. Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Correct. Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "id": "A",
           "origin_question_id": null
@@ -18244,8 +18276,8 @@
             "en": "Node.js ≥ 18 (Session 6, slide 28)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 1: “Phiên bản Node.js tối thiểu theo phiếu Lab 06 là gì?”. Nó không trả lời yêu cầu hiện tại: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Điểm đúng cần chọn là: Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "This option describes the topic of Q1: “What is the minimum Node.js version required by Lab 06?”. It does not answer the current question: “Which Solidity version does the handout require in the Hardhat configuration?”. The relevant answer is: Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 1: “Phiên bản Node.js tối thiểu theo phiếu Lab 06 là gì?”. Nó không trả lời yêu cầu hiện tại: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Điểm đúng cần chọn là: Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "This option describes the topic of Q1: “What is the minimum Node.js version required by Lab 06?”. It does not answer the current question: “Which Solidity version does the handout require in the Hardhat configuration?”. The relevant answer is: Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "id": "B",
           "origin_question_id": "S06-Q01"
@@ -18257,8 +18289,8 @@
             "en": "REPORT_GAS=true npx hardhat test if the configuration reads REPORT_GAS; in PowerShell: $env:REPORT_GAS='true'; npx hardhat test. The handout was not available for verification."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 32: “Trình bày lệnh bật báo cáo gas khi chạy test theo phiếu?”. Nó không trả lời yêu cầu hiện tại: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Điểm đúng cần chọn là: Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "This option describes the topic of Q32: “What command enables the gas report when running tests according to the handout?”. It does not answer the current question: “Which Solidity version does the handout require in the Hardhat configuration?”. The relevant answer is: Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 32: “Trình bày lệnh bật báo cáo gas khi chạy test theo phiếu?”. Nó không trả lời yêu cầu hiện tại: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Điểm đúng cần chọn là: Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "This option describes the topic of Q32: “What command enables the gas report when running tests according to the handout?”. It does not answer the current question: “Which Solidity version does the handout require in the Hardhat configuration?”. The relevant answer is: Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "id": "C",
           "origin_question_id": "S06-Q32"
@@ -18270,8 +18302,8 @@
             "en": "A registration script, for example npx hardhat run scripts/register.js --network trustkeys; the exact filename was not verified."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 18: “Lệnh đăng ký sau deploy sử dụng script nào?”. Nó không trả lời yêu cầu hiện tại: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Điểm đúng cần chọn là: Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "This option describes the topic of Q18: “Which script is used for registration after deployment?”. It does not answer the current question: “Which Solidity version does the handout require in the Hardhat configuration?”. The relevant answer is: Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 18: “Lệnh đăng ký sau deploy sử dụng script nào?”. Nó không trả lời yêu cầu hiện tại: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Điểm đúng cần chọn là: Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "This option describes the topic of Q18: “Which script is used for registration after deployment?”. It does not answer the current question: “Which Solidity version does the handout require in the Hardhat configuration?”. The relevant answer is: Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "id": "D",
           "origin_question_id": "S06-Q18"
@@ -18279,14 +18311,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-        "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+        "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).\n\nĐã đối chiếu: Slide Buổi 6, slide 8 (pragma solidity ^0.8.24) và slide 27 (compiler 0.8.24+).",
+        "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0).\n\nChecked against: Session 6 slides, slide 8 (pragma solidity ^0.8.24) and slide 27 (compiler 0.8.24+)."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi6_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 6, slide 8 (pragma solidity ^0.8.24) và slide 27 (compiler 0.8.24+)",
+          "en": "Session 6 slides, slide 8 (pragma solidity ^0.8.24) and slide 27 (compiler 0.8.24+)"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -18312,8 +18348,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Gói nào được cài cùng Hardhat và toolbox trong phiếu?”. Điểm đúng cần chọn là: dotenv (slide 28).",
@@ -18397,8 +18433,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Trình bày lệnh bật báo cáo gas khi chạy test theo phiếu?”. Điểm đúng cần chọn là: REPORT_GAS=true npx hardhat test (nếu cấu hình đọc biến REPORT_GAS); trên PowerShell: $env:REPORT_GAS='true'; npx hardhat test. Phiếu chưa xác minh.",
@@ -18486,8 +18522,8 @@
             "en": "A registration script, for example npx hardhat run scripts/register.js --network trustkeys; the exact filename was not verified."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 18: “Lệnh đăng ký sau deploy sử dụng script nào?”. Nó không trả lời yêu cầu hiện tại: “Hàm register nhận tham số theo khai báo nào?”. Điểm đúng cần chọn là: Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "This option describes the topic of Q18: “Which script is used for registration after deployment?”. It does not answer the current question: “What is the parameter declaration of the `register` function?”. The relevant answer is: For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 18: “Lệnh đăng ký sau deploy sử dụng script nào?”. Nó không trả lời yêu cầu hiện tại: “Hàm register nhận tham số theo khai báo nào?”. Điểm đúng cần chọn là: function register(string calldata name) external",
+            "en": "This option describes the topic of Q18: “Which script is used for registration after deployment?”. It does not answer the current question: “What is the parameter declaration of the `register` function?”. The relevant answer is: function register(string calldata name) external"
           },
           "id": "A",
           "origin_question_id": "S06-Q18"
@@ -18495,12 +18531,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "function register(string calldata name) external",
+            "en": "function register(string calldata name) external"
           },
           "analysis": {
-            "vi": "Đúng. Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "Correct. For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "Đúng. function register(string calldata name) external",
+            "en": "Correct. function register(string calldata name) external"
           },
           "id": "B",
           "origin_question_id": null
@@ -18508,12 +18544,12 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Hàm register nhận tham số theo khai báo nào?”. Điểm đúng cần chọn là: Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "This option describes the topic of Q30: “Which Solidity version does the handout require in the Hardhat configuration?”. It does not answer the current question: “What is the parameter declaration of the `register` function?”. The relevant answer is: For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Hàm register nhận tham số theo khai báo nào?”. Điểm đúng cần chọn là: function register(string calldata name) external",
+            "en": "This option describes the topic of Q30: “Which Solidity version does the handout require in the Hardhat configuration?”. It does not answer the current question: “What is the parameter declaration of the `register` function?”. The relevant answer is: function register(string calldata name) external"
           },
           "id": "C",
           "origin_question_id": "S06-Q30"
@@ -18521,12 +18557,12 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Hàm register nhận tham số theo khai báo nào?”. Điểm đúng cần chọn là: Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "This option describes the topic of Q14: “What error occurs when an account other than the owner calls `deregister`?”. It does not answer the current question: “What is the parameter declaration of the `register` function?”. The relevant answer is: For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Hàm register nhận tham số theo khai báo nào?”. Điểm đúng cần chọn là: function register(string calldata name) external",
+            "en": "This option describes the topic of Q14: “What error occurs when an account other than the owner calls `deregister`?”. It does not answer the current question: “What is the parameter declaration of the `register` function?”. The relevant answer is: function register(string calldata name) external"
           },
           "id": "D",
           "origin_question_id": "S06-Q14"
@@ -18534,14 +18570,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-        "en": "For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+        "vi": "function register(string calldata name) external\n\nĐã đối chiếu: Slide Buổi 6, slide 18 (calldata vs memory).",
+        "en": "function register(string calldata name) external\n\nChecked against: Session 6 slides, slide 18 (calldata vs memory)."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi6_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 6, slide 18 (calldata vs memory)",
+          "en": "Session 6 slides, slide 18 (calldata vs memory)"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -18593,8 +18633,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Owner được thiết lập tại đâu theo phiếu?”. Điểm đúng cần chọn là: Constructor, thường gán owner = msg.sender (hoặc truyền initialOwner vào Ownable).",
@@ -19116,8 +19156,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "function register(string calldata name) external",
+            "en": "function register(string calldata name) external"
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 33: “Hàm register nhận tham số theo khai báo nào?”. Nó không trả lời yêu cầu hiện tại: “Bài nộp cần kèm thông tin on-chain nào?”. Điểm đúng cần chọn là: Thông thường là địa chỉ contract đã deploy và transaction hash (kèm mạng/chain ID); checklist phiếu chưa xác minh.",
@@ -19162,8 +19202,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Khi khởi tạo dự án, phiếu yêu cầu chọn loại nào?”. Điểm đúng cần chọn là: JavaScript project (slide 28).",
@@ -19456,8 +19496,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Cơ chế nào được đề xuất để chặn người không có quyền deregister?”. Điểm đúng cần chọn là: Modifier onlyOwner hoặc kiểm tra msg.sender với owner và revert nếu không có quyền.",
@@ -19528,8 +19568,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "function register(string calldata name) external",
+            "en": "function register(string calldata name) external"
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 33: “Hàm register nhận tham số theo khai báo nào?”. Nó không trả lời yêu cầu hiện tại: “Hàm nào trong ví dụ console cho biết số thành viên?”. Điểm đúng cần chọn là: memberCount(), ví dụ await r.memberCount() (slide 37).",
@@ -19757,8 +19797,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Điều kiện đạt lab bao gồm nội dung nào?”. Điểm đúng cần chọn là: Test các hành vi đúng/sai đều pass, deploy testnet, register và kiểm tra state/log; tiêu chí chính xác trong phiếu chưa xác minh.",
@@ -19966,8 +20006,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Khi đẩy dự án lên Git, cần loại trừ gì?”. Điểm đúng cần chọn là: Loại .env/private key và secret. Slide 35 yêu cầu chỉ commit .env.example, không commit .env.",
@@ -45950,7 +45990,7 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
+            "vi": "P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.",
             "en": "[Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29."
           },
           "analysis": {
@@ -46146,7 +46186,7 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
+            "vi": "P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.",
             "en": "[Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29."
           },
           "analysis": {
@@ -46196,8 +46236,8 @@
             "en": "Fully Diluted Valuation (FDV) = token price × max supply (according to the slide's convention)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 37: “FDV là gì? Công thức tính?”. Nó không trả lời yêu cầu hiện tại: “Tính Market Cap, FDV và FDV/MC của LEARN token.”. Điểm đúng cần chọn là: Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
-            "en": "This option describes the topic of Q37: “What is FDV, and how is it calculated?”. It does not answer the current question: “Calculate the Market Cap, FDV and FDV/MC of the LEARN token.”. The relevant answer is: [Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29. The LEARN question does not provide a separate complete set of figures beyond this example."
+            "vi": "Phương án này mô tả nội dung của câu 37: “FDV là gì? Công thức tính?”. Nó không trả lời yêu cầu hiện tại: “Tính Market Cap, FDV và FDV/MC của LEARN token.”. Điểm đúng cần chọn là: P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.",
+            "en": "This option describes the topic of Q37: “What is FDV, and how is it calculated?”. It does not answer the current question: “Calculate the Market Cap, FDV and FDV/MC of the LEARN token.”. The relevant answer is: P = $0.10, circulating supply 70 million, max supply 1 billion → MC = $7 million, FDV = $100 million, FDV/MC ≈ 14.3."
           },
           "id": "A",
           "origin_question_id": "S12-Q37"
@@ -46205,12 +46245,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
-            "en": "[Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29. The LEARN question does not provide a separate complete set of figures beyond this example."
+            "vi": "P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.",
+            "en": "P = $0.10, circulating supply 70 million, max supply 1 billion → MC = $7 million, FDV = $100 million, FDV/MC ≈ 14.3."
           },
           "analysis": {
-            "vi": "Đúng. Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
-            "en": "Correct. [Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29. The LEARN question does not provide a separate complete set of figures beyond this example."
+            "vi": "Đúng. P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.",
+            "en": "Correct. P = $0.10, circulating supply 70 million, max supply 1 billion → MC = $7 million, FDV = $100 million, FDV/MC ≈ 14.3."
           },
           "id": "B",
           "origin_question_id": null
@@ -46222,8 +46262,8 @@
             "en": "Market Cap (MC) = token price × circulating supply."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 36: “Market Cap là gì? Công thức tính?”. Nó không trả lời yêu cầu hiện tại: “Tính Market Cap, FDV và FDV/MC của LEARN token.”. Điểm đúng cần chọn là: Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
-            "en": "This option describes the topic of Q36: “What is Market Cap, and how is it calculated?”. It does not answer the current question: “Calculate the Market Cap, FDV and FDV/MC of the LEARN token.”. The relevant answer is: [Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29. The LEARN question does not provide a separate complete set of figures beyond this example."
+            "vi": "Phương án này mô tả nội dung của câu 36: “Market Cap là gì? Công thức tính?”. Nó không trả lời yêu cầu hiện tại: “Tính Market Cap, FDV và FDV/MC của LEARN token.”. Điểm đúng cần chọn là: P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.",
+            "en": "This option describes the topic of Q36: “What is Market Cap, and how is it calculated?”. It does not answer the current question: “Calculate the Market Cap, FDV and FDV/MC of the LEARN token.”. The relevant answer is: P = $0.10, circulating supply 70 million, max supply 1 billion → MC = $7 million, FDV = $100 million, FDV/MC ≈ 14.3."
           },
           "id": "C",
           "origin_question_id": "S12-Q36"
@@ -46235,8 +46275,8 @@
             "en": "FDV/MC = max supply/circulating supply. It indicates the scale of uncirculated supply and potential dilution; it is not a certain price forecast."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 38: “FDV/MC phản ánh điều gì?”. Nó không trả lời yêu cầu hiện tại: “Tính Market Cap, FDV và FDV/MC của LEARN token.”. Điểm đúng cần chọn là: Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
-            "en": "This option describes the topic of Q38: “What does FDV/MC indicate?”. It does not answer the current question: “Calculate the Market Cap, FDV and FDV/MC of the LEARN token.”. The relevant answer is: [Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29. The LEARN question does not provide a separate complete set of figures beyond this example."
+            "vi": "Phương án này mô tả nội dung của câu 38: “FDV/MC phản ánh điều gì?”. Nó không trả lời yêu cầu hiện tại: “Tính Market Cap, FDV và FDV/MC của LEARN token.”. Điểm đúng cần chọn là: P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.",
+            "en": "This option describes the topic of Q38: “What does FDV/MC indicate?”. It does not answer the current question: “Calculate the Market Cap, FDV and FDV/MC of the LEARN token.”. The relevant answer is: P = $0.10, circulating supply 70 million, max supply 1 billion → MC = $7 million, FDV = $100 million, FDV/MC ≈ 14.3."
           },
           "id": "D",
           "origin_question_id": "S12-Q38"
@@ -46244,14 +46284,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Theo ví dụ trong tài liệu: P=0,10 USD, circulating=70 triệu, max=1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,29. Tên LEARN không kèm đủ bộ số liệu riêng ngoài ví dụ này.",
-        "en": "[Check against lesson material] Using the example in the document: price = $0.10, circulating supply = 70 million and max supply = 1 billion → MC = $7 million, FDV = $100 million and FDV/MC ≈ 14.29. The LEARN question does not provide a separate complete set of figures beyond this example."
+        "vi": "P=0,10 USD, cung lưu hành 70 triệu, cung tối đa 1 tỷ → MC=7 triệu USD, FDV=100 triệu USD, FDV/MC≈14,3.\n\nĐã đối chiếu: Tài liệu tổng hợp Buổi 12, mục 17–19 (ví dụ LEARN token).",
+        "en": "P = $0.10, circulating supply 70 million, max supply 1 billion → MC = $7 million, FDV = $100 million, FDV/MC ≈ 14.3.\n\nChecked against: Session 12 summary, sections 17–19 (LEARN token example)."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "TổngHợpLýThuyết_Slide12.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Tài liệu tổng hợp Buổi 12, mục 17–19 (ví dụ LEARN token)",
+          "en": "Session 12 summary, sections 17–19 (LEARN token example)"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",

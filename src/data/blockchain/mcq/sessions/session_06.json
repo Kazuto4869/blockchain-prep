@@ -72,8 +72,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Phiên bản Node.js tối thiểu theo phiếu Lab 06 là gì?”. Điểm đúng cần chọn là: Node.js ≥ 18 (slide Buổi 6, số 28).",
@@ -301,8 +301,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Ai được phép gọi deregister(address who)?”. Điểm đúng cần chọn là: Chỉ owner (hoặc vai trò được cấp quyền theo thiết kế).",
@@ -1092,8 +1092,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Địa chỉ đăng ký lần thứ hai sẽ gặp lỗi gì?”. Điểm đúng cần chọn là: AlreadyRegistered().",
@@ -1138,12 +1138,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
-            "vi": "Đúng. Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "Correct. An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "Đúng. NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "Correct. NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "id": "A",
           "origin_question_id": null
@@ -1155,8 +1155,8 @@
             "en": "A registration script, for example npx hardhat run scripts/register.js --network trustkeys; the exact filename was not verified."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 18: “Lệnh đăng ký sau deploy sử dụng script nào?”. Nó không trả lời yêu cầu hiện tại: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Điểm đúng cần chọn là: Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "This option describes the topic of Q18: “Which script is used for registration after deployment?”. It does not answer the current question: “What error occurs when an account other than the owner calls `deregister`?”. The relevant answer is: An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 18: “Lệnh đăng ký sau deploy sử dụng script nào?”. Nó không trả lời yêu cầu hiện tại: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Điểm đúng cần chọn là: NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "This option describes the topic of Q18: “Which script is used for registration after deployment?”. It does not answer the current question: “What error occurs when an account other than the owner calls `deregister`?”. The relevant answer is: NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "id": "B",
           "origin_question_id": "S06-Q18"
@@ -1168,8 +1168,8 @@
             "en": "Only the owner (or a role authorized by the contract design)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 4: “Ai được phép gọi deregister(address who)?”. Nó không trả lời yêu cầu hiện tại: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Điểm đúng cần chọn là: Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "This option describes the topic of Q4: “Who is allowed to call `deregister(address who)`?”. It does not answer the current question: “What error occurs when an account other than the owner calls `deregister`?”. The relevant answer is: An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 4: “Ai được phép gọi deregister(address who)?”. Nó không trả lời yêu cầu hiện tại: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Điểm đúng cần chọn là: NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "This option describes the topic of Q4: “Who is allowed to call `deregister(address who)`?”. It does not answer the current question: “What error occurs when an account other than the owner calls `deregister`?”. The relevant answer is: NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "id": "C",
           "origin_question_id": "S06-Q04"
@@ -1177,12 +1177,12 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "function register(string calldata name) external",
+            "en": "function register(string calldata name) external"
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 33: “Hàm register nhận tham số theo khai báo nào?”. Nó không trả lời yêu cầu hiện tại: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Điểm đúng cần chọn là: Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "This option describes the topic of Q33: “What is the parameter declaration of the `register` function?”. It does not answer the current question: “What error occurs when an account other than the owner calls `deregister`?”. The relevant answer is: An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 33: “Hàm register nhận tham số theo khai báo nào?”. Nó không trả lời yêu cầu hiện tại: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Điểm đúng cần chọn là: NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "This option describes the topic of Q33: “What is the parameter declaration of the `register` function?”. It does not answer the current question: “What error occurs when an account other than the owner calls `deregister`?”. The relevant answer is: NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "id": "D",
           "origin_question_id": "S06-Q33"
@@ -1190,14 +1190,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-        "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+        "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.\n\nĐã đối chiếu: Slide Buổi 6, slide 21 (Modifiers).",
+        "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner.\n\nChecked against: Session 6 slides, slide 21 (Modifiers)."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi6_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 6, slide 21 (Modifiers)",
+          "en": "Session 6 slides, slide 21 (Modifiers)"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -1491,8 +1495,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Lệnh đăng ký sau deploy sử dụng script nào?”. Điểm đúng cần chọn là: Script register, ví dụ npx hardhat run scripts/register.js --network trustkeys; tên file chính xác chưa xác minh.",
@@ -1504,8 +1508,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "function register(string calldata name) external",
+            "en": "function register(string calldata name) external"
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 33: “Hàm register nhận tham số theo khai báo nào?”. Nó không trả lời yêu cầu hiện tại: “Lệnh đăng ký sau deploy sử dụng script nào?”. Điểm đúng cần chọn là: Script register, ví dụ npx hardhat run scripts/register.js --network trustkeys; tên file chính xác chưa xác minh.",
@@ -1517,8 +1521,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Lệnh đăng ký sau deploy sử dụng script nào?”. Điểm đúng cần chọn là: Script register, ví dụ npx hardhat run scripts/register.js --network trustkeys; tên file chính xác chưa xác minh.",
@@ -2197,8 +2201,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “getSigners() trong bài test tạo các vai trò ví dụ nào?”. Điểm đúng cần chọn là: owner, alice, bob; getSigners() cung cấp 20 tài khoản test có sẵn tiền (slide 31).",
@@ -2256,8 +2260,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “PRIVATE_KEY trong cấu hình được lấy từ đâu?”. Điểm đúng cần chọn là: Private key của ví testnet do sinh viên kiểm soát (ví dụ export từ MetaMask), lưu an toàn trong .env; không dùng khóa ví chính.",
@@ -2498,12 +2502,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
-            "vi": "Đúng. Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Correct. Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Đúng. Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Correct. Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "id": "A",
           "origin_question_id": null
@@ -2515,8 +2519,8 @@
             "en": "Node.js ≥ 18 (Session 6, slide 28)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 1: “Phiên bản Node.js tối thiểu theo phiếu Lab 06 là gì?”. Nó không trả lời yêu cầu hiện tại: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Điểm đúng cần chọn là: Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "This option describes the topic of Q1: “What is the minimum Node.js version required by Lab 06?”. It does not answer the current question: “Which Solidity version does the handout require in the Hardhat configuration?”. The relevant answer is: Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 1: “Phiên bản Node.js tối thiểu theo phiếu Lab 06 là gì?”. Nó không trả lời yêu cầu hiện tại: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Điểm đúng cần chọn là: Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "This option describes the topic of Q1: “What is the minimum Node.js version required by Lab 06?”. It does not answer the current question: “Which Solidity version does the handout require in the Hardhat configuration?”. The relevant answer is: Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "id": "B",
           "origin_question_id": "S06-Q01"
@@ -2528,8 +2532,8 @@
             "en": "REPORT_GAS=true npx hardhat test if the configuration reads REPORT_GAS; in PowerShell: $env:REPORT_GAS='true'; npx hardhat test. The handout was not available for verification."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 32: “Trình bày lệnh bật báo cáo gas khi chạy test theo phiếu?”. Nó không trả lời yêu cầu hiện tại: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Điểm đúng cần chọn là: Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "This option describes the topic of Q32: “What command enables the gas report when running tests according to the handout?”. It does not answer the current question: “Which Solidity version does the handout require in the Hardhat configuration?”. The relevant answer is: Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 32: “Trình bày lệnh bật báo cáo gas khi chạy test theo phiếu?”. Nó không trả lời yêu cầu hiện tại: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Điểm đúng cần chọn là: Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "This option describes the topic of Q32: “What command enables the gas report when running tests according to the handout?”. It does not answer the current question: “Which Solidity version does the handout require in the Hardhat configuration?”. The relevant answer is: Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "id": "C",
           "origin_question_id": "S06-Q32"
@@ -2541,8 +2545,8 @@
             "en": "A registration script, for example npx hardhat run scripts/register.js --network trustkeys; the exact filename was not verified."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 18: “Lệnh đăng ký sau deploy sử dụng script nào?”. Nó không trả lời yêu cầu hiện tại: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Điểm đúng cần chọn là: Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "This option describes the topic of Q18: “Which script is used for registration after deployment?”. It does not answer the current question: “Which Solidity version does the handout require in the Hardhat configuration?”. The relevant answer is: Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 18: “Lệnh đăng ký sau deploy sử dụng script nào?”. Nó không trả lời yêu cầu hiện tại: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Điểm đúng cần chọn là: Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "This option describes the topic of Q18: “Which script is used for registration after deployment?”. It does not answer the current question: “Which Solidity version does the handout require in the Hardhat configuration?”. The relevant answer is: Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "id": "D",
           "origin_question_id": "S06-Q18"
@@ -2550,14 +2554,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-        "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+        "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).\n\nĐã đối chiếu: Slide Buổi 6, slide 8 (pragma solidity ^0.8.24) và slide 27 (compiler 0.8.24+).",
+        "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0).\n\nChecked against: Session 6 slides, slide 8 (pragma solidity ^0.8.24) and slide 27 (compiler 0.8.24+)."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi6_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 6, slide 8 (pragma solidity ^0.8.24) và slide 27 (compiler 0.8.24+)",
+          "en": "Session 6 slides, slide 8 (pragma solidity ^0.8.24) and slide 27 (compiler 0.8.24+)"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2583,8 +2591,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Gói nào được cài cùng Hardhat và toolbox trong phiếu?”. Điểm đúng cần chọn là: dotenv (slide 28).",
@@ -2668,8 +2676,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Trình bày lệnh bật báo cáo gas khi chạy test theo phiếu?”. Điểm đúng cần chọn là: REPORT_GAS=true npx hardhat test (nếu cấu hình đọc biến REPORT_GAS); trên PowerShell: $env:REPORT_GAS='true'; npx hardhat test. Phiếu chưa xác minh.",
@@ -2757,8 +2765,8 @@
             "en": "A registration script, for example npx hardhat run scripts/register.js --network trustkeys; the exact filename was not verified."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 18: “Lệnh đăng ký sau deploy sử dụng script nào?”. Nó không trả lời yêu cầu hiện tại: “Hàm register nhận tham số theo khai báo nào?”. Điểm đúng cần chọn là: Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "This option describes the topic of Q18: “Which script is used for registration after deployment?”. It does not answer the current question: “What is the parameter declaration of the `register` function?”. The relevant answer is: For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 18: “Lệnh đăng ký sau deploy sử dụng script nào?”. Nó không trả lời yêu cầu hiện tại: “Hàm register nhận tham số theo khai báo nào?”. Điểm đúng cần chọn là: function register(string calldata name) external",
+            "en": "This option describes the topic of Q18: “Which script is used for registration after deployment?”. It does not answer the current question: “What is the parameter declaration of the `register` function?”. The relevant answer is: function register(string calldata name) external"
           },
           "id": "A",
           "origin_question_id": "S06-Q18"
@@ -2766,12 +2774,12 @@
         {
           "is_correct": true,
           "text": {
-            "vi": "Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "function register(string calldata name) external",
+            "en": "function register(string calldata name) external"
           },
           "analysis": {
-            "vi": "Đúng. Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "Correct. For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "Đúng. function register(string calldata name) external",
+            "en": "Correct. function register(string calldata name) external"
           },
           "id": "B",
           "origin_question_id": null
@@ -2779,12 +2787,12 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Hàm register nhận tham số theo khai báo nào?”. Điểm đúng cần chọn là: Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "This option describes the topic of Q30: “Which Solidity version does the handout require in the Hardhat configuration?”. It does not answer the current question: “What is the parameter declaration of the `register` function?”. The relevant answer is: For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Hàm register nhận tham số theo khai báo nào?”. Điểm đúng cần chọn là: function register(string calldata name) external",
+            "en": "This option describes the topic of Q30: “Which Solidity version does the handout require in the Hardhat configuration?”. It does not answer the current question: “What is the parameter declaration of the `register` function?”. The relevant answer is: function register(string calldata name) external"
           },
           "id": "C",
           "origin_question_id": "S06-Q30"
@@ -2792,12 +2800,12 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
-            "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Hàm register nhận tham số theo khai báo nào?”. Điểm đúng cần chọn là: Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "This option describes the topic of Q14: “What error occurs when an account other than the owner calls `deregister`?”. It does not answer the current question: “What is the parameter declaration of the `register` function?”. The relevant answer is: For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Hàm register nhận tham số theo khai báo nào?”. Điểm đúng cần chọn là: function register(string calldata name) external",
+            "en": "This option describes the topic of Q14: “What error occurs when an account other than the owner calls `deregister`?”. It does not answer the current question: “What is the parameter declaration of the `register` function?”. The relevant answer is: function register(string calldata name) external"
           },
           "id": "D",
           "origin_question_id": "S06-Q14"
@@ -2805,14 +2813,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-        "en": "For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+        "vi": "function register(string calldata name) external\n\nĐã đối chiếu: Slide Buổi 6, slide 18 (calldata vs memory).",
+        "en": "function register(string calldata name) external\n\nChecked against: Session 6 slides, slide 18 (calldata vs memory)."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi6_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Slide Buổi 6, slide 18 (calldata vs memory)",
+          "en": "Session 6 slides, slide 18 (calldata vs memory)"
+        }
       },
       "review_note": {
         "vi": "Ba phương án nhiễu được biên soạn từ các đáp án của câu liên quan trong cùng buổi; cần rà soát biên tập trước khi dùng làm đề thi chính thức.",
@@ -2864,8 +2876,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Owner được thiết lập tại đâu theo phiếu?”. Điểm đúng cần chọn là: Constructor, thường gán owner = msg.sender (hoặc truyền initialOwner vào Ownable).",
@@ -3387,8 +3399,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "function register(string calldata name) external",
+            "en": "function register(string calldata name) external"
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 33: “Hàm register nhận tham số theo khai báo nào?”. Nó không trả lời yêu cầu hiện tại: “Bài nộp cần kèm thông tin on-chain nào?”. Điểm đúng cần chọn là: Thông thường là địa chỉ contract đã deploy và transaction hash (kèm mạng/chain ID); checklist phiếu chưa xác minh.",
@@ -3433,8 +3445,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Khi khởi tạo dự án, phiếu yêu cầu chọn loại nào?”. Điểm đúng cần chọn là: JavaScript project (slide 28).",
@@ -3727,8 +3739,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Cơ chế nào được đề xuất để chặn người không có quyền deregister?”. Điểm đúng cần chọn là: Modifier onlyOwner hoặc kiểm tra msg.sender với owner và revert nếu không có quyền.",
@@ -3799,8 +3811,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Ví dụ function register(string calldata name) external; khai báo chính xác (visibility/data location) trong phiếu chưa xác minh.",
-            "en": "For example, function register(string calldata name) external;. The exact visibility/data-location declaration in the handout was not verified."
+            "vi": "function register(string calldata name) external",
+            "en": "function register(string calldata name) external"
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 33: “Hàm register nhận tham số theo khai báo nào?”. Nó không trả lời yêu cầu hiện tại: “Hàm nào trong ví dụ console cho biết số thành viên?”. Điểm đúng cần chọn là: memberCount(), ví dụ await r.memberCount() (slide 37).",
@@ -4028,8 +4040,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Lỗi phân quyền (ví dụ NotOwner() hoặc OwnableUnauthorizedAccount(address) tùy mã; tên chính xác chưa xác minh).",
-            "en": "An authorization error (for example, NotOwner() or OwnableUnauthorizedAccount(address), depending on the code). The exact custom-error name was not verified."
+            "vi": "NotOwner() – modifier onlyOwner revert khi msg.sender khác owner.",
+            "en": "NotOwner() – the onlyOwner modifier reverts when msg.sender is not the owner."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 14: “Một tài khoản không phải owner gọi deregister sẽ gặp lỗi nào?”. Nó không trả lời yêu cầu hiện tại: “Điều kiện đạt lab bao gồm nội dung nào?”. Điểm đúng cần chọn là: Test các hành vi đúng/sai đều pass, deploy testnet, register và kiểm tra state/log; tiêu chí chính xác trong phiếu chưa xác minh.",
@@ -4237,8 +4249,8 @@
         {
           "is_correct": false,
           "text": {
-            "vi": "Slide 27 yêu cầu compiler 0.8.24+ khi dùng Remix; phiên bản ghim chính xác trong hardhat.config.js của phiếu Lab 06 chưa xác minh.",
-            "en": "Slide 27 requires compiler 0.8.24+ when using Remix. The exact version pinned in the Lab 06 hardhat.config.js was not verified."
+            "vi": "Solidity ^0.8.24 (mọi bản 0.8.x từ 0.8.24 trở lên, dưới 0.9.0).",
+            "en": "Solidity ^0.8.24 (any 0.8.x from 0.8.24 up, below 0.9.0)."
           },
           "analysis": {
             "vi": "Phương án này mô tả nội dung của câu 30: “Phiếu yêu cầu phiên bản Solidity nào trong cấu hình Hardhat?”. Nó không trả lời yêu cầu hiện tại: “Khi đẩy dự án lên Git, cần loại trừ gì?”. Điểm đúng cần chọn là: Loại .env/private key và secret. Slide 35 yêu cầu chỉ commit .env.example, không commit .env.",

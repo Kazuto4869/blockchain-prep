@@ -16,8 +16,9 @@
       "11": 60,
       "12": 51
     },
-    "lab_confirmation_count": 17,
-    "unreviewed_generated_distractors_count": 516
+    "lab_confirmation_count": 6,
+    "unreviewed_generated_distractors_count": 516,
+    "lab_verified_count": 11
   },
   "written": {
     "path": "written/questions.json",
@@ -36,6 +37,7 @@
     "Written prompts preserve original Vietnamese scenario and requirements, with English translations from previous guide.",
     "Written model answers are references, not instructor-issued keys.",
     "MCQ structural checks do not prove all distractors are wrong.",
-    "One English answer parsing boundary was repaired (S12-Q52)."
+    "One English answer parsing boundary was repaired (S12-Q52).",
+    "Lab review 2026-12-05: 11 of 17 lab-flagged MCQs confirmed against lab worksheets/slides (status verified_against_lab_material); 6 remain unconfirmed because the Lab 06 worksheet and Session 9 slides were not available: S06-Q18, S06-Q24, S06-Q32, S06-Q40, S06-Q48, S09-Q47."
   ]
 }

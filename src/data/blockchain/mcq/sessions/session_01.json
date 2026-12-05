@@ -909,13 +909,13 @@
         {
           "id": "C",
           "text": {
-            "vi": "RPC URL, Chain ID và ký hiệu native coin (ngoài ra ví cần tên mạng).",
-            "en": "RPC URL, Chain ID and native-coin symbol (the wallet also needs a network name)."
+            "vi": "RPC URL, Chain ID và ký hiệu coin (Currency symbol), kèm tên mạng; ví dụ TrustKeys TestNet – https://l1testnet.trustkeys.network – Chain ID 11968.",
+            "en": "RPC URL, Chain ID and currency symbol, plus a network name; e.g. TrustKeys TestNet – https://l1testnet.trustkeys.network – Chain ID 11968."
           },
           "is_correct": true,
           "analysis": {
-            "vi": "Đúng. RPC URL, Chain ID và ký hiệu native coin (ngoài ra ví cần tên mạng).",
-            "en": "Correct. RPC URL, Chain ID and native-coin symbol (the wallet also needs a network name)."
+            "vi": "Đúng. RPC URL, Chain ID và ký hiệu coin (Currency symbol), kèm tên mạng; ví dụ TrustKeys TestNet – https://l1testnet.trustkeys.network – Chain ID 11968.",
+            "en": "Correct. RPC URL, Chain ID and currency symbol, plus a network name; e.g. TrustKeys TestNet – https://l1testnet.trustkeys.network – Chain ID 11968."
           },
           "origin_question_id": null
         },
@@ -935,14 +935,18 @@
       ],
       "correct_option": "C",
       "answer_explanation": {
-        "vi": "RPC URL, Chain ID và ký hiệu native coin (ngoài ra ví cần tên mạng).",
-        "en": "RPC URL, Chain ID and native-coin symbol (the wallet also needs a network name)."
+        "vi": "RPC URL, Chain ID và ký hiệu coin (Currency symbol), kèm tên mạng; ví dụ TrustKeys TestNet – https://l1testnet.trustkeys.network – Chain ID 11968.\n\nĐã đối chiếu: Phiếu Lab 01 (Bước 6) và Lab 05 (Lab 5.1): bảng Add a network.",
+        "en": "RPC URL, Chain ID and currency symbol, plus a network name; e.g. TrustKeys TestNet – https://l1testnet.trustkeys.network – Chain ID 11968.\n\nChecked against: Lab 01 worksheet (Step 6) and Lab 05 (Lab 5.1): the Add a network table."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Phiếu Lab 01 (Bước 6) và Lab 05 (Lab 5.1): bảng Add a network",
+          "en": "Lab 01 worksheet (Step 6) and Lab 05 (Lab 5.1): the Add a network table"
+        }
       },
       "review_note": {
         "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
@@ -2001,13 +2005,13 @@
         {
           "id": "B",
           "text": {
-            "vi": "Chứng chỉ/văn bằng và vé sự kiện (ví dụ trong tài liệu Buổi 12; chưa có slide thực hành Buổi 1 riêng).",
-            "en": "Certificates/diplomas and event tickets (examples in Session 12 material; no separate Session 1 lab slides were provided)."
+            "vi": "Vé sự kiện và chứng chỉ/văn bằng (ví dụ trong tài liệu ứng dụng NFT).",
+            "en": "Event tickets and certificates/diplomas (examples from the NFT applications material)."
           },
           "is_correct": true,
           "analysis": {
-            "vi": "Đúng. Chứng chỉ/văn bằng và vé sự kiện (ví dụ trong tài liệu Buổi 12; chưa có slide thực hành Buổi 1 riêng).",
-            "en": "Correct. Certificates/diplomas and event tickets (examples in Session 12 material; no separate Session 1 lab slides were provided)."
+            "vi": "Đúng. Vé sự kiện và chứng chỉ/văn bằng (ví dụ trong tài liệu ứng dụng NFT).",
+            "en": "Correct. Event tickets and certificates/diplomas (examples from the NFT applications material)."
           },
           "origin_question_id": null
         },
@@ -2040,14 +2044,18 @@
       ],
       "correct_option": "B",
       "answer_explanation": {
-        "vi": "Chứng chỉ/văn bằng và vé sự kiện (ví dụ trong tài liệu Buổi 12; chưa có slide thực hành Buổi 1 riêng).",
-        "en": "Certificates/diplomas and event tickets (examples in Session 12 material; no separate Session 1 lab slides were provided)."
+        "vi": "Vé sự kiện và chứng chỉ/văn bằng (ví dụ trong tài liệu ứng dụng NFT).\n\nĐã đối chiếu: Tài liệu tổng hợp Buổi 12, mục 1 (NFT: vé sự kiện, chứng chỉ do trường phát hành); không có slide Buổi 1 trong thư mục.",
+        "en": "Event tickets and certificates/diplomas (examples from the NFT applications material).\n\nChecked against: Session 12 summary, section 1 (NFT: event tickets, university-issued certificates); no Session 1 slides were in the folder."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Tài liệu tổng hợp Buổi 12, mục 1 (NFT: vé sự kiện, chứng chỉ do trường phát hành); không có slide Buổi 1 trong thư mục",
+          "en": "Session 12 summary, section 1 (NFT: event tickets, university-issued certificates); no Session 1 slides were in the folder"
+        }
       },
       "review_note": {
         "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",
@@ -2158,13 +2166,13 @@
         {
           "id": "A",
           "text": {
-            "vi": "Phân phối token miễn phí đến các địa chỉ đáp ứng điều kiện; trong bài thực hành có thể là token testnet dùng để thử nghiệm.",
-            "en": "Distributing tokens to eligible addresses; in the practical exercise, this may refer to testnet tokens used for testing."
+            "vi": "Phân phối token miễn phí đến các địa chỉ đủ điều kiện; trong Lab 01, giảng viên airdrop coin testnet TrustKeys (không có giá trị thật) cho từng thành viên đã được duyệt vào nhóm lớp.",
+            "en": "A free distribution of tokens to eligible addresses; in Lab 01 the instructor airdrops valueless TrustKeys testnet coin to each member approved into the class group."
           },
           "is_correct": true,
           "analysis": {
-            "vi": "Đúng. Airdrop là phân phối token đến địa chỉ đủ điều kiện; cần phân biệt với faucet, vốn thường cấp token testnet để thử nghiệm.",
-            "en": "Correct. An airdrop distributes tokens to eligible addresses; distinguish it from a faucet, which commonly supplies testnet tokens for testing."
+            "vi": "Đúng. Phân phối token miễn phí đến các địa chỉ đủ điều kiện; trong Lab 01, giảng viên airdrop coin testnet TrustKeys (không có giá trị thật) cho từng thành viên đã được duyệt vào nhóm lớp.",
+            "en": "Correct. A free distribution of tokens to eligible addresses; in Lab 01 the instructor airdrops valueless TrustKeys testnet coin to each member approved into the class group."
           },
           "origin_question_id": null
         },
@@ -2210,14 +2218,18 @@
       ],
       "correct_option": "A",
       "answer_explanation": {
-        "vi": "Phân phối token miễn phí cho địa chỉ đáp ứng điều kiện, ví dụ token testnet dùng thực hành.",
-        "en": "A free distribution of tokens to eligible addresses, for example testnet tokens used in a lab."
+        "vi": "Phân phối token miễn phí đến các địa chỉ đủ điều kiện; trong Lab 01, giảng viên airdrop coin testnet TrustKeys (không có giá trị thật) cho từng thành viên đã được duyệt vào nhóm lớp.\n\nĐã đối chiếu: Phiếu Lab 01, Bước 4 – Receive the airdrop.",
+        "en": "A free distribution of tokens to eligible addresses; in Lab 01 the instructor airdrops valueless TrustKeys testnet coin to each member approved into the class group.\n\nChecked against: Lab 01 worksheet, Step 4 – Receive the airdrop."
       },
-      "source_status": "needs_lab_confirmation",
+      "source_status": "verified_against_lab_material",
       "source": {
         "question_file": "Bo50CauHoiOnTap_Buoi1_SV.docx",
         "answer_guide": "Blockchain_556_cau_trac_nghiem.md",
-        "english_reference": "Blockchain_618_Questions_English.md"
+        "english_reference": "Blockchain_618_Questions_English.md",
+        "lab_reference": {
+          "vi": "Phiếu Lab 01, Bước 4 – Receive the airdrop",
+          "en": "Lab 01 worksheet, Step 4 – Receive the airdrop"
+        }
       },
       "review_note": {
         "vi": "Các phương án A–D được biên soạn cho bản ôn tập; đáp án đúng lấy từ đáp án tham khảo trong ngân hàng gốc.",

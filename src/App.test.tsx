@@ -52,13 +52,30 @@ describe('question banks', () => {
     expect(mcq).toHaveLength(556)
     expect(written).toHaveLength(62)
     expect(new Set([...mcq, ...written].map(q => q.id)).size).toBe(618)
-    expect(mcq.filter(q => q.source_status === 'needs_lab_confirmation')).toHaveLength(17)
+    expect(mcq.filter(q => q.source_status === 'needs_lab_confirmation').map(q => q.id))
+      .toEqual(['S06-Q18', 'S06-Q24', 'S06-Q32', 'S06-Q40', 'S06-Q48', 'S09-Q47'])
+    expect(mcq.filter(q => q.source_status === 'verified_against_lab_material')).toHaveLength(11)
     expect(mcq.some(q => q.session === 2 || q.id === 'S12-Q46')).toBe(false)
     expect(['theory', 'application', 'smart_contract_design'].map(category =>
       written.filter(q => q.category === category).length)).toEqual([25, 25, 12])
   })
 
-  it('creates a 40+2+1 exam without duplicates or lab questions by default', () => {
+  it('lets lab-flagged questions into mock exams (on by default in the setup screen)', () => {
+    const flagged = new Set(bank.mcq.questions.filter(q => q.source_status === 'needs_lab_confirmation').map(q => q.id))
+    const seen = new Set<string>()
+    for (let i = 0; i < 300; i++) createExam(bank.mcq, bank.written, { includeLabFlags: true }).mcq
+      .forEach((q: { id: string }) => { if (flagged.has(q.id)) seen.add(q.id) })
+    expect(seen.size).toBe(flagged.size)
+  })
+
+  it('setup screen includes the lab-flagged questions by default', async () => {
+    setEnglish()
+    open('/exam')
+    const box = await screen.findByLabelText<HTMLInputElement>('Include the 6 questions not yet checked against a lab')
+    expect(box.checked).toBe(true)
+  })
+
+  it('creates a 40+2+1 exam without duplicates (helper excludes lab questions when asked)', () => {
     const { exam } = makeAttempt()
     expect([exam.mcq.length, exam.written.length, exam.design.length]).toEqual([40, 2, 1])
     expect(new Set([...exam.mcq, ...exam.written, ...exam.design].map(q => q.id)).size).toBe(43)
