@@ -311,3 +311,28 @@ describe('distractor quality', () => {
     }
   })
 })
+
+describe('rewritten distractors (Sessions 3–12)', () => {
+  it('no question still borrows another question\'s answer as a wrong option', () => {
+    const mcq = bank.mcq.questions
+    expect(mcq.filter(q => q.session >= 3).every(q => q.editorial_status === 'authored_distractors_reviewed')).toBe(true)
+    expect(mcq.some(q => q.options.some(o => o.id !== q.correct_option && /^Phương án này mô tả nội dung của câu/.test(o.analysis.vi)))).toBe(false)
+    // every wrong option explains itself, in both languages
+    for (const q of mcq.filter(q => q.session >= 3)) for (const o of q.options.filter(o => o.id !== q.correct_option)) {
+      expect(o.analysis.vi.startsWith('Sai.')).toBe(true)
+      expect(o.analysis.en.startsWith('Incorrect.')).toBe(true)
+    }
+  })
+
+  it('wrong options are unique within each session and never equal the correct answer', () => {
+    for (const session of [...new Set(bank.mcq.questions.map(q => q.session))]) {
+      const qs = bank.mcq.questions.filter(q => q.session === session)
+      const wrong = qs.flatMap(q => q.options.filter(o => o.id !== q.correct_option).map(o => o.text.vi.trim().toLowerCase()))
+      expect(new Set(wrong).size).toBe(wrong.length)
+      for (const q of qs) {
+        const correct = q.options.find(o => o.id === q.correct_option)!.text.vi.trim().toLowerCase()
+        expect(q.options.filter(o => o.id !== q.correct_option).some(o => o.text.vi.trim().toLowerCase() === correct)).toBe(false)
+      }
+    }
+  })
+})
