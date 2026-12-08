@@ -148,7 +148,7 @@ export function StudyFlashcards({ bank, lang, t }: PageProps) {
     setRevealed(false)
   }
 
-  return <section className="narrow">
+  return <section className="narrow flashcards">
     <div className="question-top">
       <h1>{t('flashcards')}</h1>
       <Link className="button" to="/study/mcq">← {t('backToMcq')}</Link>
@@ -167,16 +167,23 @@ export function StudyFlashcards({ bank, lang, t }: PageProps) {
         <p className="meta">{t('session')} {card.session} · {t('question')} {card.number}</p>
         <small>{index + 1} / {cards.length}</small>
       </div>
-      <h2>{card.question[lang]}</h2>
-      <QuestionFlags q={card} t={t} />
-      <button className="primary" aria-expanded={revealed} onClick={() => setRevealed(!revealed)}>
+      <div className="flashcard-scene">
+        <div className="flashcard-faces" data-revealed={revealed} key={card.id}>
+          <div className="flashcard-face" aria-hidden={revealed} inert={revealed}>
+            <h2>{card.question[lang]}</h2>
+            <QuestionFlags q={card} t={t} />
+          </div>
+          <section className="flashcard-face flashcard-answer" id="flashcard-answer" aria-labelledby="flashcard-answer-title"
+            aria-hidden={!revealed} inert={!revealed}>
+            <h3 id="flashcard-answer-title">{t('correctAnswer')}</h3>
+            <p><strong>{card.options.find(option => option.id === card.correct_option)?.text[lang]}</strong></p>
+            <Prose>{card.answer_explanation[lang]}</Prose>
+          </section>
+        </div>
+      </div>
+      <button className="primary" aria-expanded={revealed} aria-controls="flashcard-answer" onClick={() => setRevealed(!revealed)}>
         {t(revealed ? 'hideFlashcardAnswer' : 'showFlashcardAnswer')}
       </button>
-      {revealed && <section className="feedback" aria-labelledby="flashcard-answer">
-        <h3 id="flashcard-answer">{t('correctAnswer')}</h3>
-        <p><strong>{card.options.find(option => option.id === card.correct_option)?.text[lang]}</strong></p>
-        <Prose>{card.answer_explanation[lang]}</Prose>
-      </section>}
       <Pager previous={index > 0 ? () => move(index - 1) : undefined}
         next={index < cards.length - 1 ? () => move(index + 1) : undefined} t={t} />
     </article> : <p>{t('empty')}</p>}

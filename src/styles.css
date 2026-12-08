@@ -217,6 +217,12 @@ progress::-moz-progress-bar { background: var(--primary); }
 .sidebar, .reading, .narrow, .review-body { min-width: 0; overflow-wrap: anywhere; }
 .reading { max-width: 780px; }
 .narrow { max-width: 780px; }
+.flashcards { margin-inline: auto; }
+.flashcard-scene { perspective: 1400px; overflow: clip; margin-bottom: 20px; }
+.flashcard-faces { position: relative; transform-style: preserve-3d; transition: transform 360ms ease; }
+.flashcard-faces[data-revealed=true], .flashcard-answer { transform: rotateY(180deg); }
+.flashcard-face { backface-visibility: hidden; display: flow-root; }
+.flashcard-face[aria-hidden=true] { position: absolute; inset: 0 0 auto; }
 .sidebar { background: var(--surface-soft); border-radius: var(--r-lg); }
 .sidebar summary, .answer-toggle summary { padding: 14px 18px; color: var(--ink); font-weight: 500; font-size: .9375rem; cursor: pointer; }
 .sidebar-body { display: grid; gap: 12px; padding: 0 18px 18px; }

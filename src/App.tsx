@@ -11,10 +11,6 @@ const studyLinks = [
   ['/study/mcq', 'mcq', 'mcqIntro'],
   ['/study/written', 'written', 'writtenIntro'],
   ['/exam', 'mockExam', 'examIntro'],
-] as const
-
-const dashboardLinks = [
-  ...studyLinks,
   ['/study/mcq/flashcards', 'flashcards', 'flashcardsIntro'],
 ] as const
 
@@ -43,7 +39,7 @@ function Dashboard({ bank, store: { state }, lang, t }: PageProps) {
         <p className="meta">{t('counts')}</p>
         <h1>{t('hero')}</h1>
         <p className="hero-lede">{t('heroLede')}</p>
-        <div className="entry-grid">{dashboardLinks.map(([path, label, description]) =>
+        <div className="entry-grid">{studyLinks.map(([path, label, description]) =>
           <Link className="entry" to={path} key={path}>
             <h2>{t(label)}</h2><p>{t(description)}</p><span className="entry-arrow" aria-hidden="true">↗</span>
           </Link>)}</div>
@@ -142,7 +138,7 @@ function Workspace({ bank }: { bank: Banks }) {
       <button className="menu-button" aria-expanded={menu} aria-controls="site-nav" onClick={() => setMenu(!menu)}>{t('menu')}</button>
       <nav id="site-nav" aria-label={t('menu')} data-open={menu}>
         <NavLink to="/" end onClick={() => setMenu(false)}>{t('home')}</NavLink>
-        {studyLinks.map(([path, label]) => <NavLink to={path} key={path} onClick={() => setMenu(false)}>{t(label)}</NavLink>)}
+        {studyLinks.map(([path, label]) => <NavLink to={path} key={path} end={path === '/study/mcq'} onClick={() => setMenu(false)}>{t(label)}</NavLink>)}
         {/* Clears all study progress on this device (asks for confirmation first). */}
         <button type="button" className="nav-reset" onClick={reset}>{t('reset')}</button>
       </nav>

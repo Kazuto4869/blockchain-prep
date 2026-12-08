@@ -39,14 +39,26 @@ function setEnglish() {
 
 it('opens flashcards directly from the Vietnamese dashboard', async () => {
   open('/')
-  fireEvent.click(await screen.findByRole('link', { name: /^Flashcard/ }))
+  const main = await screen.findByRole('main', { busy: false })
+  fireEvent.click(await within(main).findByRole('link', { name: /^Flashcard/ }))
   expect(await screen.findByRole('heading', { name: 'Flashcard' })).toBeTruthy()
+})
+
+it('opens flashcards from the main navigation and marks it as the current page', async () => {
+  setEnglish()
+  open('/')
+  const nav = within(await screen.findByRole('navigation'))
+  fireEvent.click(nav.getByRole('link', { name: 'Flashcards' }))
+  expect(await screen.findByRole('heading', { name: 'Flashcards' })).toBeTruthy()
+  expect(nav.getByRole('link', { name: 'Flashcards' }).getAttribute('aria-current')).toBe('page')
+  expect(nav.getByRole('link', { name: 'Multiple Choice' }).hasAttribute('aria-current')).toBe(false)
 })
 
 it('reviews MCQ flashcards by session without recording quiz answers', async () => {
   setEnglish()
   open('/study/mcq')
-  fireEvent.click(await screen.findByRole('link', { name: 'Flashcards' }))
+  const main = await screen.findByRole('main', { busy: false })
+  fireEvent.click(within(main).getByRole('link', { name: 'Flashcards' }))
   await screen.findByRole('heading', { name: 'Flashcards' })
 
   fireEvent.change(screen.getByLabelText('Session'), { target: { value: '3' } })
@@ -57,6 +69,10 @@ it('reviews MCQ flashcards by session without recording quiz answers', async () 
   fireEvent.click(screen.getByRole('button', { name: 'Show answer' }))
   const answer = first.options.find(option => option.id === first.correct_option)!
   expect(screen.getByRole('region', { name: 'Correct answer' }).textContent).toContain(answer.text.en)
+  expect(screen.queryByRole('heading', { name: first.question.en })).toBeNull()
+  fireEvent.click(screen.getByRole('button', { name: 'Hide answer' }))
+  expect(screen.getByRole('heading', { name: first.question.en })).toBeTruthy()
+  fireEvent.click(screen.getByRole('button', { name: 'Show answer' }))
 
   fireEvent.click(screen.getByRole('button', { name: /Next/ }))
   expect(screen.getByRole('heading', { name: second.question.en })).toBeTruthy()
