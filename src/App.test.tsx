@@ -37,6 +37,12 @@ function setEnglish() {
   localStorage.setItem(storageKey('settings'), JSON.stringify({ language: 'en' }))
 }
 
+it('opens flashcards directly from the Vietnamese dashboard', async () => {
+  open('/')
+  fireEvent.click(await screen.findByRole('link', { name: /^Flashcard/ }))
+  expect(await screen.findByRole('heading', { name: 'Flashcard' })).toBeTruthy()
+})
+
 it('reviews MCQ flashcards by session without recording quiz answers', async () => {
   setEnglish()
   open('/study/mcq')

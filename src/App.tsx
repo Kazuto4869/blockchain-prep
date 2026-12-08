@@ -13,6 +13,11 @@ const studyLinks = [
   ['/exam', 'mockExam', 'examIntro'],
 ] as const
 
+const dashboardLinks = [
+  ...studyLinks,
+  ['/study/mcq/flashcards', 'flashcards', 'flashcardsIntro'],
+] as const
+
 function Dashboard({ bank, store: { state }, lang, t }: PageProps) {
   const date = new Date()
   const dateKey = [date.getFullYear(), date.getMonth() + 1, date.getDate()]
@@ -38,7 +43,7 @@ function Dashboard({ bank, store: { state }, lang, t }: PageProps) {
         <p className="meta">{t('counts')}</p>
         <h1>{t('hero')}</h1>
         <p className="hero-lede">{t('heroLede')}</p>
-        <div className="entry-grid">{studyLinks.map(([path, label, description]) =>
+        <div className="entry-grid">{dashboardLinks.map(([path, label, description]) =>
           <Link className="entry" to={path} key={path}>
             <h2>{t(label)}</h2><p>{t(description)}</p><span className="entry-arrow" aria-hidden="true">↗</span>
           </Link>)}</div>

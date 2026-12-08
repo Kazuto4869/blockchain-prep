@@ -21,6 +21,7 @@ const extra = {
   counts: ['556 câu trắc nghiệm · 62 câu tự luận', '556 multiple-choice questions · 62 written questions'],
   mcqIntro: ['Lọc theo buổi và xem giải thích từng phương án.', 'Browse by session and review every option.'],
   flashcards: ['Flashcard', 'Flashcards'],
+  flashcardsIntro: ['Tự nhớ đáp án rồi lật thẻ để xem lời giải.', 'Recall the answer, then flip the card to review the explanation.'],
   backToMcq: ['Về trắc nghiệm', 'Back to multiple choice'],
   showFlashcardAnswer: ['Xem đáp án', 'Show answer'],
   hideFlashcardAnswer: ['Ẩn đáp án', 'Hide answer'],
