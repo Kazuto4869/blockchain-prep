@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { shuffle } from './data/blockchain/integration/exam.mjs'
 import { McqOptions, Pager, Prose, QuestionBoard, QuestionFlags, Reference, Rubric, Sidebar, type BoardState } from './components'
 import type { Banks, Lang } from './data'
@@ -82,7 +82,10 @@ export function StudyMcq({ bank, store: { state, save }, lang, t }: PageProps) {
   })
 
   return <>
-    <h1>{t('mcq')}</h1>
+    <div className="question-top">
+      <h1>{t('mcq')}</h1>
+      <Link className="button" to="/study/mcq/flashcards">{t('flashcards')}</Link>
+    </div>
     <div className="split study-layout">
       <Sidebar title={t('filters')} className="filters">
         {retryIds && <button onClick={() => {
@@ -130,6 +133,54 @@ export function StudyMcq({ bank, store: { state, save }, lang, t }: PageProps) {
         .filter(group => group.items.length)} />
     </div>
   </>
+}
+
+export function StudyFlashcards({ bank, lang, t }: PageProps) {
+  const [session, setSession] = useState('')
+  const [index, setIndex] = useState(0)
+  const [revealed, setRevealed] = useState(false)
+  const sessions = [...new Set(bank.mcq.questions.map(q => q.session))]
+  const cards = bank.mcq.questions.filter(q => !session || String(q.session) === session)
+  const card = cards[index]
+
+  function move(to: number) {
+    setIndex(to)
+    setRevealed(false)
+  }
+
+  return <section className="narrow">
+    <div className="question-top">
+      <h1>{t('flashcards')}</h1>
+      <Link className="button" to="/study/mcq">← {t('backToMcq')}</Link>
+    </div>
+    <div className="actions">
+      <label>{t('session')} <select value={session} onChange={event => {
+        setSession(event.target.value)
+        move(0)
+      }}>
+        <option value="">{t('all')}</option>
+        {sessions.map(value => <option key={value} value={value}>{t('session')} {value}</option>)}
+      </select></label>
+    </div>
+    {card ? <article className="panel reading">
+      <div className="question-top">
+        <p className="meta">{t('session')} {card.session} · {t('question')} {card.number}</p>
+        <small>{index + 1} / {cards.length}</small>
+      </div>
+      <h2>{card.question[lang]}</h2>
+      <QuestionFlags q={card} t={t} />
+      <button className="primary" aria-expanded={revealed} onClick={() => setRevealed(!revealed)}>
+        {t(revealed ? 'hideFlashcardAnswer' : 'showFlashcardAnswer')}
+      </button>
+      {revealed && <section className="feedback" aria-labelledby="flashcard-answer">
+        <h3 id="flashcard-answer">{t('correctAnswer')}</h3>
+        <p><strong>{card.options.find(option => option.id === card.correct_option)?.text[lang]}</strong></p>
+        <Prose>{card.answer_explanation[lang]}</Prose>
+      </section>}
+      <Pager previous={index > 0 ? () => move(index - 1) : undefined}
+        next={index < cards.length - 1 ? () => move(index + 1) : undefined} t={t} />
+    </article> : <p>{t('empty')}</p>}
+  </section>
 }
 
 export function StudyWritten({ bank, store: { state, save }, lang, t }: PageProps) {

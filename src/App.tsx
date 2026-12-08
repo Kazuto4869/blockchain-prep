@@ -4,7 +4,7 @@ import { loadBanks, type Banks } from './data'
 import { McqOptions } from './components'
 import { translate } from './i18n'
 import { useStorage } from './storage'
-import { StudyMcq, StudyWritten, type PageProps } from './study'
+import { StudyFlashcards, StudyMcq, StudyWritten, type PageProps } from './study'
 import { ExamAttempt, Results, Setup } from './exam'
 
 const studyLinks = [
@@ -161,6 +161,7 @@ function Workspace({ bank }: { bank: Banks }) {
       <Routes>
         <Route path="/" element={<Dashboard {...props} />} />
         <Route path="/study/mcq" element={<StudyMcq {...props} />} />
+        <Route path="/study/mcq/flashcards" element={<StudyFlashcards {...props} />} />
         <Route path="/study/written" element={<StudyWritten {...props} />} />
         <Route path="/exam" element={<Setup {...props} />} />
         <Route path="/exam/attempt" element={<ExamAttempt {...props} seconds={seconds} />} />

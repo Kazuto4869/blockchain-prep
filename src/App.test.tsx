@@ -37,6 +37,31 @@ function setEnglish() {
   localStorage.setItem(storageKey('settings'), JSON.stringify({ language: 'en' }))
 }
 
+it('reviews MCQ flashcards by session without recording quiz answers', async () => {
+  setEnglish()
+  open('/study/mcq')
+  fireEvent.click(await screen.findByRole('link', { name: 'Flashcards' }))
+  await screen.findByRole('heading', { name: 'Flashcards' })
+
+  fireEvent.change(screen.getByLabelText('Session'), { target: { value: '3' } })
+  const [first, second] = bank.mcq.questions.filter(q => q.session === 3)
+  expect(screen.getByRole('heading', { name: first.question.en })).toBeTruthy()
+  expect(screen.queryByRole('heading', { name: 'Correct answer' })).toBeNull()
+
+  fireEvent.click(screen.getByRole('button', { name: 'Show answer' }))
+  const answer = first.options.find(option => option.id === first.correct_option)!
+  expect(screen.getByRole('region', { name: 'Correct answer' }).textContent).toContain(answer.text.en)
+
+  fireEvent.click(screen.getByRole('button', { name: /Next/ }))
+  expect(screen.getByRole('heading', { name: second.question.en })).toBeTruthy()
+  expect(screen.queryByRole('heading', { name: 'Correct answer' })).toBeNull()
+  fireEvent.click(screen.getByRole('button', { name: /Previous/ }))
+  expect(screen.getByRole('heading', { name: first.question.en })).toBeTruthy()
+  expect(screen.queryByRole('heading', { name: 'Correct answer' })).toBeNull()
+  const progress = JSON.parse(localStorage.getItem(storageKey('mcq-progress')) ?? '{}')
+  expect(Object.values(progress)).toEqual([expect.objectContaining({ selected: null })])
+})
+
 function makeAttempt(): Attempt {
   const exam = createExam(bank.mcq, bank.written)
   return {
