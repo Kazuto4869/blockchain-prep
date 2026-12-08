@@ -3,6 +3,8 @@ import type { Banks, Exam, Lang, Mcq } from './data'
 import config from './data/blockchain/config/exam_config.json'
 
 export type Duration = 60 | 90 | 120 | null
+export type Theme = 'light' | 'dark'
+export type Settings = { language: Lang; theme?: Theme } // no theme saved = follow the OS setting
 export type McqEntry = { option_order: string[]; selected: string | null; retry?: boolean }
 export type Draft = { text: string; viewed: boolean; scores: Record<string, number> }
 export type Attempt = {
@@ -18,7 +20,7 @@ export type Attempt = {
 }
 
 const defaults = {
-  settings: { language: config.default_language as Lang },
+  settings: { language: config.default_language as Lang } as Settings,
   'mcq-progress': {} as Record<string, McqEntry>,
   bookmarks: [] as string[],
   'wrong-questions': [] as string[],
@@ -77,7 +79,8 @@ function optionExists(bank: Banks, id: string, optionId: unknown) {
 
 function restore(bank: Banks) {
   const validators: Record<Key, (value: unknown) => boolean> = {
-    settings: value => object(value) && (value.language === 'vi' || value.language === 'en'),
+    settings: value => object(value) && (value.language === 'vi' || value.language === 'en') &&
+      (value.theme === undefined || value.theme === 'light' || value.theme === 'dark'),
     'mcq-progress': value => entries(value, (id, entry) => {
       const q = bank.mcqById.get(id)
       return !!q && object(entry) && order(entry.option_order, q) &&

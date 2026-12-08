@@ -29,6 +29,11 @@
   --primary-soft: #5db8a6;
   --primary-tint: rgba(43, 107, 100, .12);
   --on-primary: #ffffff;
+  --on-status: #ffffff;          /* text on solid success/error chips */
+  --top-bar: rgb(250 249 245 / 92%);
+  --backdrop: rgb(24 23 21 / 60%);
+  --shadow: rgba(20, 20, 19, .08);
+  color-scheme: light;
   /* semantic — always paired with an icon and a word */
   --success: #2f7a45;
   --success-tint: #e4efe3;
@@ -49,6 +54,46 @@
   -webkit-font-smoothing: antialiased;
   font-variant-numeric: lining-nums; /* Cormorant defaults to old-style figures: 0 reads as o */
 }
+/*
+ * Dark mode: same structure, warm near-black surfaces from DESIGN.md's dark palette,
+ * lighter teal so links/buttons keep AA contrast; dark text sits on the teal buttons.
+ */
+:root[data-theme=dark] {
+  --canvas: #1a1917;
+  --surface-soft: #211f1d;
+  --surface-card: #292724;
+  --surface-strong: #34312d;
+  --hairline: #38352f;
+  --hairline-soft: #2e2c28;
+  --surface-dark: #121110;
+  --surface-dark-elevated: #23211e;
+  --surface-dark-soft: #181715;
+  --ink: #f3efe6;
+  --body-strong: #e4dfd4;
+  --body: #cdc8bc;
+  --muted: #a39f96;
+  --muted-soft: #8b877e;
+  --on-dark: #f3efe6;
+  --on-dark-soft: #a39f96;
+  --primary: #6cc0b2;
+  --primary-active: #93d6ca;
+  --primary-soft: #5db8a6;
+  --primary-tint: rgba(108, 192, 178, .16);
+  --on-primary: #0f1d1b;
+  --success: #74c489;
+  --success-tint: rgba(116, 196, 137, .15);
+  --error: #ec8b82;
+  --error-tint: rgba(236, 139, 130, .15);
+  --warning: #e0c15a;
+  --warning-tint: rgba(224, 193, 90, .15);
+  --on-status: #10130f;
+  --top-bar: rgb(26 25 23 / 90%);
+  --backdrop: rgb(0 0 0 / 70%);
+  --shadow: rgba(0, 0, 0, .4);
+  color-scheme: dark;
+}
+/* dark surfaces sit close to the dark canvas: outline them so the panels stay distinct */
+:root[data-theme=dark] :is(.daily-question, .reference, .prose pre) { box-shadow: inset 0 0 0 1px var(--hairline); }
 * { box-sizing: border-box; }
 body { margin: 0; }
 #root { min-height: 100dvh; display: flex; flex-direction: column; }
@@ -100,7 +145,7 @@ main.container { flex: 1; padding-block: 48px 96px; }
 main.container > h1 { margin-bottom: 24px; }
 
 /* top-nav: cream, 64px, hairline under */
-.top { position: sticky; top: 0; z-index: 5; background: rgb(250 249 245 / 92%); backdrop-filter: saturate(1.2) blur(8px); border-bottom: 1px solid var(--hairline); }
+.top { position: sticky; top: 0; z-index: 5; background: var(--top-bar); backdrop-filter: saturate(1.2) blur(8px); border-bottom: 1px solid var(--hairline); }
 .top-inner { display: flex; align-items: center; gap: 24px; min-height: 64px; }
 .wordmark { display: flex; align-items: center; gap: 10px; color: var(--ink); font: 600 1.6rem/1 var(--display); letter-spacing: -0.01em; text-decoration: none; white-space: nowrap; }
 .wordmark svg { color: var(--primary); flex: none; }
@@ -113,6 +158,9 @@ nav a.active { background: var(--surface-card); color: var(--ink); }
 .nav-reset:hover:not(:disabled) { background: var(--error-tint); border-color: var(--error); color: var(--error); }
 .nav-reset:focus-visible { outline-color: var(--error); }
 .language { flex: 0 0 auto; }
+/* light/dark switch: top-right corner, after the language picker */
+.theme-toggle { flex: 0 0 auto; display: grid; place-items: center; width: 40px; min-height: 40px; padding: 0; border-radius: var(--r-md); color: var(--ink); }
+.theme-toggle svg { display: block; }
 .language select { margin: 0 !important; font-size: .875rem; font-weight: 500; }
 .menu-button, .mobile-submit { display: none; }
 
@@ -131,7 +179,7 @@ footer a { color: var(--on-dark); }
 .daily-question .meta { color: var(--on-dark-soft); }
 .daily-question .option { border-color: var(--surface-dark-elevated); background: var(--surface-dark-soft); color: var(--on-dark); }
 .daily-question .letter { background: var(--surface-dark-elevated); color: var(--on-dark-soft); }
-.daily-question .primary { background: var(--on-dark); border-color: var(--on-dark); color: var(--ink); }
+.daily-question .primary { background: var(--on-dark); border-color: var(--on-dark); color: var(--surface-dark); }
 .daily-question .primary:hover { background: var(--surface-card); color: var(--ink); }
 .start-session { text-decoration-color: currentColor; font-weight: 500; }
 
@@ -193,7 +241,7 @@ progress::-moz-progress-bar { background: var(--primary); }
 .board-count { font-size: .8125rem; color: var(--muted); font-weight: 500; }
 .segmented { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; border-radius: var(--r-md); background: var(--surface-card); }
 .segmented button { min-height: 32px; padding: 4px 8px; border: 0; background: transparent; color: var(--muted); }
-.segmented button[aria-pressed=true] { background: var(--canvas); color: var(--ink); box-shadow: 0 1px 3px rgba(20, 20, 19, .08); }
+.segmented button[aria-pressed=true] { background: var(--canvas); color: var(--ink); box-shadow: 0 1px 3px var(--shadow); }
 .board-scroll { position: relative; max-height: calc(100dvh - 320px); min-height: 120px; overflow-y: auto; overscroll-behavior: contain; padding-right: 4px; display: grid; gap: 14px; align-content: start; }
 .board-group h3 { margin: 0 0 6px; font-size: .75rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); }
 .board-grid, .navigator { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 4px; }
@@ -232,9 +280,9 @@ button.option:hover:not(:disabled) { background: var(--surface-soft); border-col
 .options button.option[aria-pressed=true] { background: var(--primary-tint); border-color: var(--primary); }
 .options button.option[aria-pressed=true] .letter { background: var(--primary); color: var(--on-primary); }
 .option[data-state=correct] { background: var(--success-tint); border-color: var(--success); }
-.option[data-state=correct] .letter { background: var(--success); color: #fff; }
+.option[data-state=correct] .letter { background: var(--success); color: var(--on-status); }
 .option[data-state=wrong] { background: var(--error-tint); border-color: var(--error); }
-.option[data-state=wrong] .letter { background: var(--error); color: #fff; }
+.option[data-state=wrong] .letter { background: var(--error); color: var(--on-status); }
 .option[data-state=correct] small { color: var(--success); }
 .option[data-state=wrong] small { color: var(--error); }
 .option[data-state=muted] { color: var(--muted); }
@@ -277,7 +325,7 @@ button.option:hover:not(:disabled) { background: var(--surface-soft); border-col
 .timer { font: 500 1rem/1 var(--mono); color: var(--primary-active); background: var(--surface-card); padding: 10px 14px; border-radius: var(--r-md); }
 .score { font: 500 4rem/1 var(--display); color: var(--primary); letter-spacing: -0.02em; }
 dialog { width: min(480px, calc(100% - 32px)); padding: 28px; border: 0; border-radius: var(--r-xl); background: var(--canvas); color: var(--body); box-shadow: 0 24px 64px rgba(20, 20, 19, .24); }
-dialog::backdrop { background: rgb(24 23 21 / 60%); }
+dialog::backdrop { background: var(--backdrop); }
 .score-panel { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; margin-bottom: 40px; background: var(--surface-card); padding: 32px; }
 .score-counts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
 .score-counts div { padding: 10px 14px; border-radius: var(--r-md); background: var(--canvas); }
@@ -304,7 +352,8 @@ dialog::backdrop { background: rgb(24 23 21 / 60%); }
   .board-scroll { max-height: 50dvh; }
   .reading, .narrow { max-width: none; }
   /* header: below 1024px the links + Reset button no longer fit one row, so use the Menu button */
-  .top-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; padding-block: 10px; }
+  .top-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; gap: 8px; padding-block: 10px; }
+  .theme-toggle { grid-column: 4; grid-row: 1; }
   .menu-button { display: block; }
   .language { grid-column: 3; grid-row: 1; }
   nav { grid-column: 1 / -1; margin: 0; display: none; }

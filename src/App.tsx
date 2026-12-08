@@ -74,7 +74,9 @@ function Dashboard({ bank, store: { state }, lang, t }: PageProps) {
 
 function Workspace({ bank }: { bank: Banks }) {
   const store = useStorage(bank)
-  const lang = store.state.settings.language
+  const settings = store.state.settings
+  const lang = settings.language
+  const theme = settings.theme ?? (window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
   const t: PageProps['t'] = key => translate(lang, key)
   const props = { bank, store, lang, t }
   const [menu, setMenu] = useState(false)
@@ -86,6 +88,11 @@ function Workspace({ bank }: { bank: Banks }) {
   const deadline = active && attempt.duration !== null ? attempt.startedAt + attempt.duration * 60_000 : null
   const seconds = deadline === null ? null : Math.max(0, Math.ceil((deadline - now) / 1000))
 
+  useEffect(() => {
+    // index.html applies the saved theme before first paint; this keeps it in sync afterwards
+    document.documentElement.dataset.theme = theme
+    document.querySelector('meta[name=theme-color]')?.setAttribute('content', theme === 'dark' ? '#1a1917' : '#faf9f5')
+  }, [theme])
   useEffect(() => {
     document.documentElement.lang = lang
     document.title = t('appTitle')
@@ -135,9 +142,16 @@ function Workspace({ bank }: { bank: Banks }) {
         <button type="button" className="nav-reset" onClick={reset}>{t('reset')}</button>
       </nav>
       <label className="language"><span className="sr-only">{t('language')}</span>
-        <select value={lang} onChange={e => store.save('settings', { language: e.target.value === 'en' ? 'en' : 'vi' })}>
+        <select value={lang} onChange={e => store.save('settings', { ...settings, language: e.target.value === 'en' ? 'en' : 'vi' })}>
           <option value="vi">VI</option><option value="en">EN</option>
         </select></label>
+      <button type="button" className="theme-toggle" aria-pressed={theme === 'dark'}
+        aria-label={t(theme === 'dark' ? 'themeToLight' : 'themeToDark')} title={t(theme === 'dark' ? 'themeToLight' : 'themeToDark')}
+        onClick={() => store.save('settings', { ...settings, theme: theme === 'dark' ? 'light' : 'dark' })}>
+        {theme === 'dark'
+          ? <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
+          : <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" /></svg>}
+      </button>
     </div></header>
     <main id="main" tabIndex={-1} className="container">
       {store.damaged && <div className="notice" role="alert"><p>{t('corrupt')}</p><div className="actions">

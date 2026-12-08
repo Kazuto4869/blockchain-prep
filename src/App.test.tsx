@@ -336,3 +336,26 @@ describe('rewritten distractors (Sessions 3–12)', () => {
     }
   })
 })
+
+describe('dark mode', () => {
+  it('toggles from the top bar, is saved, and survives a language change', async () => {
+    localStorage.setItem(storageKey('settings'), JSON.stringify({ language: 'vi', theme: 'light' }))
+    open('/')
+    const toDark = await screen.findByRole('button', { name: 'Chuyển sang chế độ tối' })
+    expect(document.documentElement.dataset.theme).toBe('light')
+    fireEvent.click(toDark)
+    await waitFor(() => expect(document.documentElement.dataset.theme).toBe('dark'))
+    expect(JSON.parse(localStorage.getItem(storageKey('settings'))!).theme).toBe('dark')
+    expect(screen.getByRole('button', { name: 'Chuyển sang chế độ sáng' }).getAttribute('aria-pressed')).toBe('true')
+
+    fireEvent.change(screen.getByLabelText('Ngôn ngữ'), { target: { value: 'en' } })
+    await screen.findByRole('button', { name: 'Switch to light mode' })
+    expect(JSON.parse(localStorage.getItem(storageKey('settings'))!)).toEqual({ language: 'en', theme: 'dark' })
+  })
+
+  it('rejects an invalid saved theme instead of crashing', async () => {
+    localStorage.setItem(storageKey('settings'), JSON.stringify({ language: 'vi', theme: 'purple' }))
+    open('/')
+    expect(await screen.findByRole('alert')).toBeTruthy()
+  })
+})

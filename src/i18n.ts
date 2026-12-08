@@ -9,6 +9,8 @@ const extra = {
   answerDaily: ['Trả lời câu này', 'Answer this question'],
   startSession: ['Bắt đầu với Buổi 1', 'Start with Session 1'],
   home: ['Trang chủ', 'Home'],
+  themeToDark: ['Chuyển sang chế độ tối', 'Switch to dark mode'],
+  themeToLight: ['Chuyển sang chế độ sáng', 'Switch to light mode'],
   board: ['Bảng câu hỏi', 'Question board'],
   remaining: ['Còn lại', 'Remaining'],
   todo: ['Chưa làm', 'Not done'],
