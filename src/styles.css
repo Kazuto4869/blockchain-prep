@@ -153,10 +153,6 @@ nav { display: flex; align-items: center; gap: 2px; margin-left: auto; }
 nav a { color: var(--body); font-size: .875rem; font-weight: 500; padding: 8px 14px; border-radius: var(--r-md); min-height: 40px; display: flex; align-items: center; }
 nav a:hover { color: var(--ink); text-decoration-color: transparent; background: var(--surface-soft); }
 nav a.active { background: var(--surface-card); color: var(--ink); }
-/* Reset all questions: last item in the top nav, outlined in the error colour so it reads as destructive */
-.nav-reset { margin-left: 8px; min-height: 40px; padding: 8px 14px; border-color: var(--error); background: transparent; color: var(--error); font-size: .875rem; }
-.nav-reset:hover:not(:disabled) { background: var(--error-tint); border-color: var(--error); color: var(--error); }
-.nav-reset:focus-visible { outline-color: var(--error); }
 .language { flex: 0 0 auto; }
 /* light/dark switch: top-right corner, after the language picker */
 .theme-toggle { flex: 0 0 auto; display: grid; place-items: center; width: 40px; min-height: 40px; padding: 0; border-radius: var(--r-md); color: var(--ink); }
@@ -235,6 +231,9 @@ progress::-moz-progress-bar { background: var(--primary); }
 .filters .sidebar-body { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 20px; }
 .filters .sidebar-body > label:not(.check) { flex: 1 1 200px; max-width: 280px; }
 .filters .sidebar-body > small { margin-left: auto; align-self: center; }
+.session-reset:not(:disabled) { border-color: var(--error); background: transparent; color: var(--error); }
+.session-reset:hover:not(:disabled) { background: var(--error-tint); }
+.session-reset:focus-visible { outline-color: var(--error); }
 
 /* exam: question left, navigator RIGHT */
 .exam-layout { grid-template-columns: minmax(0, 1fr) 320px; grid-template-areas: "reading nav"; column-gap: 40px; }
@@ -357,7 +356,7 @@ dialog::backdrop { background: var(--backdrop); }
   .board, .exam-nav { position: static; }
   .board-scroll { max-height: 50dvh; }
   .reading, .narrow { max-width: none; }
-  /* header: below 1024px the links + Reset button no longer fit one row, so use the Menu button */
+  /* Use the compact header menu below 1024px. */
   .top-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; gap: 8px; padding-block: 10px; }
   .theme-toggle { grid-column: 4; grid-row: 1; }
   .menu-button { display: block; }
@@ -365,7 +364,6 @@ dialog::backdrop { background: var(--backdrop); }
   nav { grid-column: 1 / -1; margin: 0; display: none; }
   nav[data-open=true] { display: grid; }
   nav a { min-height: 44px; }
-  .nav-reset { margin: 8px 0 4px; min-height: 44px; width: 100%; }
 }
 /* phone */
 @media (max-width: 767px) {

@@ -311,39 +311,59 @@ describe('study and exam routes', () => {
     expect(JSON.parse(localStorage.getItem(storageKey('exam-attempt'))!).submitted).toBe(true)
   })
 
-  it('falls back for invalid JSON and invalid saved shapes and can reset them', async () => {
+  it('falls back for invalid saved data and lets the user dismiss the notice', async () => {
     localStorage.setItem(storageKey('settings'), '{broken')
     localStorage.setItem(storageKey('bookmarks'), '["invalid"]')
     localStorage.setItem(storageKey('exam-attempt'), '{"exam":{"mcq":[]}}')
-    vi.spyOn(window, 'confirm').mockReturnValue(true)
     open('/')
     const alert = await screen.findByRole('alert')
-    fireEvent.click(within(alert).getByRole('button', { name: 'Reset all questions' }))
+    fireEvent.click(within(alert).getByRole('button', { name: 'Đóng thông báo' }))
     await waitFor(() => expect(screen.queryByRole('alert')).toBeNull())
-    expect(localStorage.getItem(storageKey('settings'))).toBeNull()
-    expect(localStorage.getItem(storageKey('exam-attempt'))).toBeNull()
   })
 })
 
+it('resets only the chosen MCQ session after confirmation', async () => {
+  setEnglish()
+  const [first, second] = bank.mcq.questions.filter(q => q.session === 1)
+  const other = bank.mcq.questions.find(q => q.session === 3)!
+  const progress = Object.fromEntries([first, second, other].map(q => [q.id, {
+    option_order: q.options.map(option => option.id), selected: q.options.find(option => option.id !== q.correct_option)!.id,
+  }]))
+  const original = {
+    'mcq-progress': progress,
+    bookmarks: [first.id, second.id, other.id],
+    'wrong-questions': [first.id, second.id, other.id],
+    'written-drafts': { [bank.written.questions[0].id]: { text: 'Draft', viewed: true, scores: {} } },
+    'exam-attempt': { ...makeAttempt(), submitted: true },
+    settings: { language: 'en' },
+  } as const
+  const keys = Object.keys(original) as (keyof typeof original)[]
+  for (const key of keys) localStorage.setItem(storageKey(key), JSON.stringify(original[key]))
 
-describe('reset all questions', () => {
-  it('lives in the top navigation and clears study progress after confirmation', async () => {
-    localStorage.setItem(storageKey('bookmarks'), JSON.stringify([bank.mcq.questions[0].id]))
-    localStorage.setItem(storageKey('wrong-questions'), JSON.stringify([bank.mcq.questions[1].id]))
-    open('/')
-    const nav = await screen.findByRole('navigation')
-    const button = within(nav).getByRole('button', { name: 'Reset all questions' })
+  open('/study/mcq')
+  const button = await screen.findByRole<HTMLButtonElement>('button', { name: 'Reset this session' })
+  expect(button.disabled).toBe(true)
+  expect(screen.queryByRole('button', { name: 'Reset all questions' })).toBeNull()
+  fireEvent.change(screen.getByLabelText('Session'), { target: { value: '1' } })
+  expect(button.disabled).toBe(false)
+  fireEvent.change(screen.getByRole('searchbox'), { target: { value: first.id } })
 
-    const confirm = vi.spyOn(window, 'confirm').mockReturnValueOnce(false)
-    fireEvent.click(button)
-    expect(confirm).toHaveBeenCalledTimes(1)
-    expect(localStorage.getItem(storageKey('bookmarks'))).not.toBeNull()
+  const confirm = vi.spyOn(window, 'confirm').mockReturnValueOnce(false).mockReturnValueOnce(true)
+  fireEvent.click(button)
+  expect(confirm).toHaveBeenCalledWith(expect.stringContaining('Session 1'))
+  for (const key of keys) expect(localStorage.getItem(storageKey(key))).toBe(JSON.stringify(original[key]))
 
-    confirm.mockReturnValueOnce(true)
-    fireEvent.click(button)
-    expect(localStorage.getItem(storageKey('bookmarks'))).toBeNull()
-    expect(localStorage.getItem(storageKey('wrong-questions'))).toBeNull()
-  })
+  fireEvent.click(button)
+  const saved = JSON.parse(localStorage.getItem(storageKey('mcq-progress'))!)
+  expect(saved[first.id].selected).toBeNull()
+  expect(saved[second.id]).toBeUndefined()
+  expect(saved[other.id]).toEqual(progress[other.id])
+  for (const key of ['bookmarks', 'wrong-questions'] as const) {
+    expect(JSON.parse(localStorage.getItem(storageKey(key))!)).toEqual([other.id])
+  }
+  for (const key of ['written-drafts', 'exam-attempt', 'settings'] as const) {
+    expect(localStorage.getItem(storageKey(key))).toBe(JSON.stringify(original[key]))
+  }
 })
 
 describe('distractor quality', () => {

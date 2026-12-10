@@ -51,5 +51,5 @@ Chạy `npm ci` và `npm run build` trong `blockchain-prep/`, sau đó dùng `di
 - 62 câu tự luận gồm 25 lý thuyết, 25 phân tích và vận dụng, 12 thiết kế Smart Contract. Đáp án trắc nghiệm và lời giải tự luận mang tính tham khảo. Mã minh họa của W-Q42 chưa được biên dịch. Tài liệu nguồn ghi nhận ranh giới phần tiếng Anh của S12-Q52 đã được sửa trước khi đóng gói.
 - Mỗi đề thi có 40 câu trắc nghiệm tự chấm trên 40, hai câu tự luận để tự đánh giá và một câu thiết kế với sáu tiêu chí tổng 1.5. Q1–50 chưa có barem chính thức. Ứng dụng không quy đổi điểm toàn đề sang thang 10.
 - Bản build chứa đáp án trong dữ liệu trình duyệt. Việc ẩn lời giải trước khi nộp phục vụ luyện tập.
-- Nút đặt lại trong trang **Về ngân hàng câu hỏi** xóa dữ liệu học tập trên trình duyệt sau khi xác nhận.
+- Trong **Trắc nghiệm**, chọn một buổi rồi bấm **Làm lại buổi này**. Sau khi xác nhận, web xóa đáp án đã chọn, danh sách câu sai và dấu trang của buổi đó trên thiết bị hiện tại.
 

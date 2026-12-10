@@ -122,11 +122,6 @@ function Workspace({ bank }: { bank: Banks }) {
     }
   }, [attempt, seconds, navigate, store])
 
-  function reset() {
-    if (!window.confirm(t('resetConfirm'))) return
-    store.reset()
-    setMenu(false)
-  }
   return <>
     <a className="skip" href="#main" onClick={event => { event.preventDefault(); document.getElementById('main')?.focus() }}>{t('skip')}</a>
     <header className="top"><div className="top-inner">
@@ -139,8 +134,6 @@ function Workspace({ bank }: { bank: Banks }) {
       <nav id="site-nav" aria-label={t('menu')} data-open={menu}>
         <NavLink to="/" end onClick={() => setMenu(false)}>{t('home')}</NavLink>
         {studyLinks.map(([path, label]) => <NavLink to={path} key={path} end={path === '/study/mcq'} onClick={() => setMenu(false)}>{t(label)}</NavLink>)}
-        {/* Clears all study progress on this device (asks for confirmation first). */}
-        <button type="button" className="nav-reset" onClick={reset}>{t('reset')}</button>
       </nav>
       <label className="language"><span className="sr-only">{t('language')}</span>
         <select value={lang} onChange={e => store.save('settings', { ...settings, language: e.target.value === 'en' ? 'en' : 'vi' })}>
@@ -156,7 +149,7 @@ function Workspace({ bank }: { bank: Banks }) {
     </div></header>
     <main id="main" tabIndex={-1} className="container">
       {store.damaged && <div className="notice" role="alert"><p>{t('corrupt')}</p><div className="actions">
-        <button onClick={reset}>{t('reset')}</button><button onClick={store.dismiss}>{t('dismiss')}</button>
+        <button onClick={store.dismiss}>{t('dismiss')}</button>
       </div></div>}
       {store.saveError && <p className="notice" role="alert">{t('saveError')}</p>}
       <Routes>
@@ -171,7 +164,6 @@ function Workspace({ bank }: { bank: Banks }) {
           <h1>{t('about')}</h1>
           <ul className="limits">{(['coverage', 'labLimit', 'unverifiedLimit', 'scanLimit', 'distractors', 'keys', 'rubricLimit', 'client', 'codeLimit'] as const)
             .map(key => <li key={key}>{t(key)}</li>)}</ul>
-          <button onClick={reset}>{t('reset')}</button>
         </section>} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

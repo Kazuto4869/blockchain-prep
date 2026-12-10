@@ -125,18 +125,7 @@ export function useStorage(bank: Banks) {
     }
   }
 
-  function reset() {
-    setState({ ...defaults })
-    setDamaged(false)
-    try {
-      for (const key of keys) localStorage.removeItem(storageKey(key))
-      setSaveError(false)
-    } catch {
-      setSaveError(true)
-    }
-  }
-
-  return { state, save, reset, damaged, dismiss: () => setDamaged(false), saveError }
+  return { state, save, damaged, dismiss: () => setDamaged(false), saveError }
 }
 export type Storage = ReturnType<typeof useStorage>
 

@@ -35,6 +35,17 @@ export function StudyMcq({ bank, store: { state, save }, lang, t }: PageProps) {
   const progress = state['mcq-progress']
   const wrongIds = state['wrong-questions']
   const bookmarks = state.bookmarks
+
+  function resetSession() {
+    if (!session || !window.confirm(t('resetSessionConfirm').replace('{session}', session))) return
+    const sessionNumber = Number(session)
+    const keep = (id: string) => bank.mcqById.get(id)?.session !== sessionNumber
+    save('mcq-progress', Object.fromEntries(Object.entries(progress).filter(([id]) => keep(id))))
+    save('wrong-questions', wrongIds.filter(keep))
+    save('bookmarks', bookmarks.filter(keep))
+    setKeepFeedback('')
+  }
+
   const query = search.trim().normalize('NFC').toLowerCase()
   const questions = bank.mcq.questions.filter(q =>
     (!session || String(q.session) === session) &&
@@ -97,6 +108,7 @@ export function StudyMcq({ bank, store: { state, save }, lang, t }: PageProps) {
           <option value="">{t('all')}</option>
           {sessions.map(value => <option key={value} value={value}>{t('session')} {value}</option>)}
         </select></label>
+        <button type="button" className="session-reset" disabled={!session} onClick={resetSession}>{t('resetSession')}</button>
         <label>{t('search')}<input type="search" value={search} onChange={e => setSearch(e.target.value)} /></label>
         <label className="check"><input type="checkbox" checked={wrong} onChange={e => { setWrong(e.target.checked); setKeepFeedback('') }} />{t('onlyWrong')}</label>
         <label className="check"><input type="checkbox" checked={bookmarked} onChange={e => setBookmarked(e.target.checked)} />{t('onlyBookmarks')}</label>
